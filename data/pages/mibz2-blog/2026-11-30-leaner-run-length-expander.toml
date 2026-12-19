@@ -2,3 +2,5 @@ schema = 1
 url = "https://lmmx.github.io/mibz2/blog/2026-11-30-leaner-run-length-expander/"
 text = "github:lmmx/mibz2@master:docs/site/blog/2026-11-30-leaner-run-length-expander.md"
 title = "A leaner expander for bzip2's first run-length step"
+mentions = []
+mined = 2026-12-19
