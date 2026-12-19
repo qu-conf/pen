@@ -1,0 +1,25 @@
+{"title": "A survey of recent results on algorithmic teaching.", "authors": ["Ziyuan Gao"], "kind": "invited-talk", "session": "Special session: Algorithmic Learning Theory"}
+{"title": "Learning algebraic structures.", "authors": ["Luca San Mauro"], "kind": "invited-talk", "session": "Special session: Algorithmic Learning Theory"}
+{"title": "On the perceptron’s compression.", "authors": ["Amir Yehudayoff"], "kind": "invited-talk", "session": "Special session: Algorithmic Learning Theory", "links": {"doi": "10.1007/978-3-030-51466-2_29"}}
+{"title": "On the Interplay Between Inductive Inference of Recursive Functions, Complexity Theory and Recursive Numberings.", "authors": ["Thomas Zeugmann"], "kind": "invited-talk", "session": "Special session: Algorithmic Learning Theory", "links": {"doi": "10.1007/978-3-030-51466-2_11"}}
+{"title": "Tree Compression with Top Trees.", "authors": ["Inge Li Gørtz"], "kind": "invited-talk", "session": "Special session: Combinatorial String Matching"}
+{"title": "Balancing Straight-Line Programs for Strings and Trees.", "authors": ["Markus Lohrey"], "kind": "invited-talk", "session": "Special session: Combinatorial String Matching", "links": {"doi": "10.1007/978-3-030-51466-2_26"}}
+{"title": "Advances in k-mer and spaced-seeds counting for alignment-free methods.", "authors": ["Cinzia Pizzi"], "kind": "invited-talk", "session": "Special session: Combinatorial String Matching"}
+{"title": "Recent advances in text-to-pattern distance algorithms.", "authors": ["Przemek Uznanski"], "kind": "invited-talk", "session": "Special session: Combinatorial String Matching", "links": {"doi": "10.1007/978-3-030-51466-2_32"}}
+{"title": "Degrees of non-computability of homeomorphism types of Polish spaces.", "authors": ["Takayuki Kihara"], "kind": "invited-talk", "session": "Special session: Computable Topology", "links": {"doi": "10.1007/978-3-030-51466-2_16"}}
+{"title": "Computable analysis and classification problems.", "authors": ["Alexander Melnikov"], "kind": "invited-talk", "session": "Special session: Computable Topology", "links": {"doi": "10.1007/978-3-030-51466-2_9"}}
+{"title": "Topological spaces in Computable Analysis.", "authors": ["Matthias Schröder"], "kind": "invited-talk", "session": "Special session: Computable Topology"}
+{"title": "The enumeration degree zoo.", "authors": ["Mariya Soskova"], "kind": "invited-talk", "session": "Special session: Computable Topology"}
+{"title": "(title not listed)", "authors": ["Krishna Gummadi"], "kind": "invited-talk", "session": "Special session: HAPOC session on Fairness in Algorithms"}
+{"title": "(title not listed)", "authors": ["Christoph Heitz"], "kind": "invited-talk", "session": "Special session: HAPOC session on Fairness in Algorithms"}
+{"title": "(title not listed)", "authors": ["Teresa Scantamburlo"], "kind": "invited-talk", "session": "Special session: HAPOC session on Fairness in Algorithms"}
+{"title": "(title not listed)", "authors": ["Anouk Ruhaak"], "kind": "invited-talk", "session": "Special session: HAPOC session on Fairness in Algorithms"}
+{"title": "StreamFlow: cross-breeding cloud with HPC", "authors": ["Marco Aldinucci"], "kind": "invited-talk", "session": "Special session: Large Scale Bioinformatics and Computational Sciences"}
+{"title": "Acceleration of read mapping through hardware/software co-design.", "authors": ["Can Alkan"], "kind": "invited-talk", "session": "Special session: Large Scale Bioinformatics and Computational Sciences"}
+{"title": "(title not listed)", "authors": ["Valentina Boeva"], "kind": "invited-talk", "session": "Special session: Large Scale Bioinformatics and Computational Sciences"}
+{"title": "Precise pangenomic methods using genome variation graphs.", "authors": ["Erik Garrison"], "kind": "invited-talk", "session": "Special session: Large Scale Bioinformatics and Computational Sciences"}
+{"title": "Hard Problems for Simple Word Equations: Understanding the Structure of Solution Sets in Restricted Cases.", "authors": ["Joel D. Day"], "kind": "invited-talk", "session": "Special session: Modern Aspects of Formal Languages"}
+{"title": "Theoretical and Implementation Aspects of the Formal Language Server (LaSer).", "authors": ["Stavros Konstantinidis"], "kind": "invited-talk", "session": "Special session: Modern Aspects of Formal Languages"}
+{"title": "Two-dimensional codes.", "authors": ["Maria Madonia"], "kind": "invited-talk", "session": "Special session: Modern Aspects of Formal Languages", "links": {"doi": "10.1007/978-3-030-51466-2_27"}}
+{"title": "Formal Languages in Graph Databases and Information Extraction.", "authors": ["Wim Martens"], "kind": "invited-talk", "session": "Special session: Modern Aspects of Formal Languages"}
+{"title": "Women in Computability Workshop", "authors": [], "kind": "other", "session": "Women in Computability"}

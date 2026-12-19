@@ -152,10 +152,13 @@ year = 2020
 status = "held"
 ordinal = 16
 start = 2020-06-29
-end = 2020-07-03
+end = 2020-07-02
 place = { city = "Salerno", country = "IT" }
 mode = "virtual"
 url = "https://cie2020.wordpress.com/"
+programme = { count = 72, source = "https://cie2020.wordpress.com/schedule-2/" }
+tags = ["automata-logic-semantics", "theory-of-computation", "computational-complexity", "mathematics"]
+theme = """The 16th CiE, themed "Beyond the horizon of computability", was organised from the University of Salerno (Fisciano campus) but held virtually, 29 June to 2 July 2020, with breaks in spatial.chat rooms. It had 23 accepted papers in the LNCS proceedings (Springer) plus 15 unpublished informal presentations, two tutorials (Martin Ziegler on computable analysis, Virginia Vassilevska Williams on fine-grained complexity), six invited talks (Boldi, Bruyère, Fokina, Pouly, Restivo, Woods) and six special sessions: algorithmic learning theory, combinatorial string matching, computable topology, a HaPoC session on fairness in algorithms, large-scale bioinformatics, and modern aspects of formal languages, plus a Women in Computability workshop. New that year was the inaugural S. Barry Cooper Prize, awarded to Bruno Courcelle, who gave a plenary lecture."""
 
 [[event]]
 year = 2021
