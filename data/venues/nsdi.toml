@@ -44,6 +44,9 @@ end = 2006-05-10
 place = { city = "San Jose", country = "US" }
 mode = "in-person"
 url = "https://www.usenix.org/legacy/events/nsdi06/"
+programme = { count = 29, source = "https://www.usenix.org/legacy/events/nsdi06/tech/tech.html" }
+theme = """The third NSDI, in San Jose, had a keynote by Udi Manber of Google and 28 papers over eight sessions, led by wide-area network services (peer-to-peer reputation, publish-subscribe, large-file distribution, anycast, distributed CiteSeer, multiplayer games). Other sessions covered replication and availability, measurement of correlated failures and open versus closed workloads, tools for emulation and debugging, end-system design, architectures and abstractions (with a cluster on email and spam), wireless and sensor networks, and file and storage systems. Best Paper awards went to the object reputation system for peer-to-peer filesharing and to the paper on availability of multi-object operations."""
+tags = ["networking", "distributed-systems"]
 
 [[event]]
 year = 2007
