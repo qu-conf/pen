@@ -247,6 +247,12 @@ ordinal = 46
 year = 2022
 status = "held"
 ordinal = 47
+start = 2022-08-22
+end = 2022-08-26
+place = { city = "Vienna", country = "AT" }
+mode = "in-person"
+url = "https://www.ac.tuwien.ac.at/mfcs2022/"
+programme = { count = 83, source = "https://easychair.org/smart-program/MFCS2022/" }
 
 [[event]]
 year = 2023
