@@ -1,0 +1,328 @@
+schema = 1
+id = "esscirc"
+kind = "conference"
+frequency = "annual"
+tags = ["integrated-circuits"]
+overview = """
+The European Solid-State Circuits Conference (ESSCIRC) is the European conference on integrated circuit design. Its second edition was held in Toulouse in 1976 and its numbering runs one behind the calendar year from there (the 49th was Lisbon, 2023), which puts the first edition in 1975. Its proceedings cover analog, mixed-signal, RF, memory and digital circuits.
+
+Crossref records its proceedings under varying titles ("Proceedings of the 24th European Solid-State Circuits Conference", "2012 Proceedings of the ESSCIRC", "ESSCIRC 2014 - 40th European Solid State Circuits Conference"); these are one series. It is held in September; ESSDERC, the European Solid-State Device Research Conference, is a separate venue.
+"""
+
+[[names]]
+acronym = "ESSCIRC"
+name = "European Solid-State Circuits Conference"
+from = 1975
+
+[[event]]
+year = 1975
+status = "held"
+ordinal = 1
+
+[[event]]
+year = 1976
+status = "held"
+ordinal = 2
+start = 1976-09-21
+end = 1976-09-24
+place = { city = "Toulouse", country = "FR" }
+
+[[event]]
+year = 1977
+status = "held"
+ordinal = 3
+
+[[event]]
+year = 1978
+status = "held"
+ordinal = 4
+
+[[event]]
+year = 1979
+status = "held"
+ordinal = 5
+
+[[event]]
+year = 1980
+status = "held"
+ordinal = 6
+start = 1980-09-22
+end = 1980-09-25
+place = { city = "Grenoble", country = "FR" }
+
+[[event]]
+year = 1981
+status = "held"
+ordinal = 7
+
+[[event]]
+year = 1982
+status = "held"
+ordinal = 8
+
+[[event]]
+year = 1983
+status = "held"
+ordinal = 9
+
+[[event]]
+year = 1984
+status = "held"
+ordinal = 10
+
+[[event]]
+year = 1985
+status = "held"
+ordinal = 11
+start = 1985-09-16
+end = 1985-09-18
+place = { city = "Toulouse", country = "FR" }
+
+[[event]]
+year = 1986
+status = "held"
+ordinal = 12
+start = 1986-09-16
+end = 1986-09-18
+place = { city = "Delft", country = "NL" }
+
+[[event]]
+year = 1987
+status = "held"
+ordinal = 13
+
+[[event]]
+year = 1988
+status = "held"
+ordinal = 14
+start = 1988-09-21
+end = 1988-09-23
+place = { city = "Manchester", country = "GB" }
+
+[[event]]
+year = 1989
+status = "held"
+ordinal = 15
+start = 1989-09-20
+end = 1989-09-22
+place = { city = "Vienna", country = "AT" }
+
+[[event]]
+year = 1990
+status = "held"
+ordinal = 16
+
+[[event]]
+year = 1991
+status = "held"
+ordinal = 17
+
+[[event]]
+year = 1992
+status = "held"
+ordinal = 18
+start = 1992-09-21
+end = 1992-09-23
+place = { city = "Copenhagen", country = "DK" }
+
+[[event]]
+year = 1993
+status = "held"
+ordinal = 19
+
+[[event]]
+year = 1994
+status = "held"
+ordinal = 20
+
+[[event]]
+year = 1995
+status = "held"
+ordinal = 21
+
+[[event]]
+year = 1996
+status = "held"
+ordinal = 22
+
+[[event]]
+year = 1997
+status = "held"
+ordinal = 23
+
+[[event]]
+year = 1998
+status = "held"
+ordinal = 24
+start = 1998-09-22
+end = 1998-09-24
+place = { city = "The Hague", country = "NL" }
+
+[[event]]
+year = 1999
+status = "held"
+ordinal = 25
+
+[[event]]
+year = 2000
+status = "held"
+ordinal = 26
+
+[[event]]
+year = 2001
+status = "held"
+ordinal = 27
+
+[[event]]
+year = 2002
+status = "held"
+ordinal = 28
+
+[[event]]
+year = 2003
+status = "held"
+ordinal = 29
+start = 2003-09-16
+end = 2003-09-18
+place = { city = "Estoril", country = "PT" }
+
+[[event]]
+year = 2004
+status = "held"
+ordinal = 30
+place = { city = "Leuven", country = "BE" }
+
+[[event]]
+year = 2005
+status = "held"
+ordinal = 31
+start = 2005-09-12
+end = 2005-09-16
+place = { city = "Grenoble", country = "FR" }
+
+[[event]]
+year = 2006
+status = "held"
+ordinal = 32
+start = 2006-09-19
+end = 2006-09-21
+place = { city = "Montreux", country = "CH" }
+
+[[event]]
+year = 2007
+status = "held"
+ordinal = 33
+start = 2007-09-11
+end = 2007-09-13
+place = { city = "Munich", country = "DE" }
+
+[[event]]
+year = 2008
+status = "held"
+ordinal = 34
+start = 2008-09-15
+end = 2008-09-19
+place = { city = "Edinburgh", country = "GB" }
+
+[[event]]
+year = 2009
+status = "held"
+ordinal = 35
+
+[[event]]
+year = 2010
+status = "held"
+ordinal = 36
+
+[[event]]
+year = 2011
+status = "held"
+ordinal = 37
+
+[[event]]
+year = 2012
+status = "held"
+ordinal = 38
+start = 2012-09-17
+end = 2012-09-21
+place = { city = "Bordeaux", country = "FR" }
+
+[[event]]
+year = 2013
+status = "held"
+ordinal = 39
+start = 2013-09-16
+end = 2013-09-20
+place = { city = "Bucharest", country = "RO" }
+
+[[event]]
+year = 2014
+status = "held"
+ordinal = 40
+start = 2014-09-22
+end = 2014-09-26
+place = { city = "Venice Lido", country = "IT" }
+
+[[event]]
+year = 2015
+status = "held"
+ordinal = 41
+start = 2015-09-14
+end = 2015-09-18
+place = { city = "Graz", country = "AT" }
+
+[[event]]
+year = 2016
+status = "held"
+ordinal = 42
+start = 2016-09-12
+end = 2016-09-15
+place = { city = "Lausanne", country = "CH" }
+
+[[event]]
+year = 2017
+status = "held"
+ordinal = 43
+start = 2017-09-11
+end = 2017-09-14
+place = { city = "Leuven", country = "BE" }
+
+[[event]]
+year = 2018
+status = "held"
+ordinal = 44
+start = 2018-09-03
+end = 2018-09-06
+place = { city = "Dresden", country = "DE" }
+
+[[event]]
+year = 2019
+status = "held"
+ordinal = 45
+start = 2019-09-23
+end = 2019-09-26
+place = { city = "Cracow", country = "PL" }
+
+[[event]]
+year = 2021
+status = "held"
+ordinal = 47
+start = 2021-09-13
+end = 2021-09-22
+place = { city = "Grenoble", country = "FR" }
+
+[[event]]
+year = 2022
+status = "held"
+ordinal = 48
+start = 2022-09-19
+end = 2022-09-22
+place = { city = "Milan", country = "IT" }
+
+[[event]]
+year = 2023
+status = "held"
+ordinal = 49
+start = 2023-09-11
+end = 2023-09-14
+place = { city = "Lisbon", country = "PT" }
