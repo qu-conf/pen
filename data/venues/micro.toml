@@ -235,6 +235,16 @@ ordinal = 38
 year = 2006
 status = "held"
 ordinal = 39
+start = 2006-12-09
+end = 2006-12-13
+place = { city = "Orlando", country = "US" }
+mode = "in-person"
+url = "https://microarch.org/micro39/"
+programme = { count = 45, source = "https://microarch.org/micro39/tprogram.html" }
+tags = ["computer-architecture", "integrated-circuits", "performance-analysis"]
+theme = """
+MICRO-39 met at the Walt Disney World Swan in Orlando, with 42 papers, two keynotes and a panel. The programme is dominated by chip multiprocessors: cache partitioning, replication and page-allocation schemes for shared CMP caches, ring and on-chip network coherence, fair memory scheduling, multicore redundancy and streaming support. Alongside it sit the classic core topics of memory-dependence handling without store queues, predication and branch handling, mini-graphs and superscalar performance models, with sessions on reliability, bug detection, security and information-flow tracking, and on power management. The closing session was technology-driven, covering 3D die stacking, the TRIPS prototype, on-chip optical buses and process variation. Keynotes were Wen-mei Hwu on sequential programming models for many-core systems and Sanjay Patel on game physics accelerators; a panel debated nanotechnology's role in future architectures.
+"""
 
 [[event]]
 year = 2007
