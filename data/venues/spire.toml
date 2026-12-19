@@ -164,6 +164,16 @@ ordinal = 29
 year = 2023
 status = "held"
 ordinal = 30
+start = 2023-09-26
+end = 2023-09-28
+place = { city = "Pisa", country = "IT" }
+mode = "in-person"
+url = "https://spire2023.isti.cnr.it/"
+programme = { count = 34, source = "https://spire2023.isti.cnr.it/program/" }
+theme = """
+The 30th SPIRE, hosted by the Department of Computer Science of the University of Pisa, ran for three days in one room with 31 papers (26 long, 5 short) and three keynotes. The programme was overwhelmingly string algorithms and compressed data structures: Lempel-Ziv variants (sublinear-time LZ77, rightmost parsing, LZ-End), Wheeler graphs and automata, BWT-run-bounded indexes, grammar-compressed text, minimal absent words and covers, plus pangenome and k-mer work for bioinformatics (SBWT LCP arrays, MEM chaining in graphs, PBWT). Information retrieval proper was thin, represented mainly by Sebastian Bruch's keynote arguing that IR needs more theoreticians (sketching and maximum-inner-product search for vectors), alongside Jakub Radoszewski on the longest common substring problem and Inge Li Gørtz on density-parameterised regular expression matching. A community meeting replaced a paper session on the second afternoon.
+"""
+tags = ["algorithms", "data-compression", "information-retrieval"]
 
 [[event]]
 year = 2024
