@@ -1,0 +1,428 @@
+schema = 1
+id = "isca"
+kind = "conference"
+organisers = ["ACM SIGARCH", "IEEE-CS TCCA"]
+homepage = "https://www.iscaconf.org/"
+frequency = "annual"
+tags = ["computer-architecture"]
+overview = """
+The International Symposium on Computer Architecture is the long-running flagship conference of computer architecture research, sponsored by ACM SIGARCH and the IEEE Computer Society's Technical Committee on Computer Architecture. The first symposium was held in December 1973 and, after the second in January 1975, it has met every year; the ordinal of each edition is its year minus 1973.
+
+Its scope is the design and evaluation of computing hardware: processor microarchitecture, memory hierarchies, multiprocessors, accelerators, interconnects, and the power, reliability and simulation methods around them. The word "International" entered the title with the tenth symposium (Stockholm, 1983). Proceedings have been published by the ACM and the IEEE Computer Society, and from 2014 the IEEE edition is titled "ACM/IEEE".
+"""
+
+[[names]]
+acronym = "ISCA"
+name = "Annual Symposium on Computer Architecture"
+from = 1973
+to = 1980
+
+[[names]]
+acronym = "ISCA"
+name = "Annual International Symposium on Computer Architecture"
+from = 1983
+
+[[event]]
+year = 1973
+status = "held"
+ordinal = 1
+start = 1973-12-09
+end = 1973-12-11
+mode = "in-person"
+
+[[event]]
+year = 1975
+status = "held"
+ordinal = 2
+start = 1975-01-20
+end = 1975-01-22
+mode = "in-person"
+
+[[event]]
+year = 1976
+status = "held"
+ordinal = 3
+start = 1976-01-19
+end = 1976-01-21
+mode = "in-person"
+
+[[event]]
+year = 1977
+status = "held"
+ordinal = 4
+start = 1977-03-23
+end = 1977-03-25
+mode = "in-person"
+
+[[event]]
+year = 1978
+status = "held"
+ordinal = 5
+start = 1978-04-03
+end = 1978-04-05
+mode = "in-person"
+
+[[event]]
+year = 1979
+status = "held"
+ordinal = 6
+start = 1979-04-23
+end = 1979-04-25
+mode = "in-person"
+
+[[event]]
+year = 1980
+status = "held"
+ordinal = 7
+start = 1980-05-06
+end = 1980-05-08
+place = { city = "La Baule", country = "FR" }
+mode = "in-person"
+
+[[event]]
+year = 1981
+status = "held"
+ordinal = 8
+
+[[event]]
+year = 1982
+status = "held"
+ordinal = 9
+
+[[event]]
+year = 1983
+status = "held"
+ordinal = 10
+start = 1983-06-13
+end = 1983-06-17
+place = { city = "Stockholm", country = "SE" }
+mode = "in-person"
+
+[[event]]
+year = 1984
+status = "held"
+ordinal = 11
+
+[[event]]
+year = 1985
+status = "held"
+ordinal = 12
+
+[[event]]
+year = 1986
+status = "held"
+ordinal = 13
+
+[[event]]
+year = 1987
+status = "held"
+ordinal = 14
+start = 1987-06-02
+end = 1987-06-05
+place = { city = "Pittsburgh", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 1988
+status = "held"
+ordinal = 15
+start = 1988-05-30
+end = 1988-06-02
+place = { city = "Honolulu", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 1989
+status = "held"
+ordinal = 16
+start = 1989-05-28
+end = 1989-06-01
+place = { city = "Jerusalem", country = "IL" }
+mode = "in-person"
+
+[[event]]
+year = 1990
+status = "held"
+ordinal = 17
+start = 1990-05-28
+end = 1990-05-31
+place = { city = "Seattle", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 1991
+status = "held"
+ordinal = 18
+start = 1991-05-27
+end = 1991-05-30
+place = { city = "Toronto", country = "CA" }
+mode = "in-person"
+
+[[event]]
+year = 1992
+status = "held"
+ordinal = 19
+start = 1992-05-19
+end = 1992-05-21
+mode = "in-person"
+
+[[event]]
+year = 1993
+status = "held"
+ordinal = 20
+start = 1993-05-16
+end = 1993-05-19
+place = { city = "San Diego", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 1994
+status = "held"
+ordinal = 21
+start = 1994-04-18
+end = 1994-04-21
+place = { city = "Chicago", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 1995
+status = "held"
+ordinal = 22
+start = 1995-06-22
+end = 1995-06-24
+place = { city = "Santa Margherita Ligure", country = "IT" }
+mode = "in-person"
+
+[[event]]
+year = 1996
+status = "held"
+ordinal = 23
+place = { city = "Philadelphia", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 1997
+status = "held"
+ordinal = 24
+place = { city = "Denver", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 1998
+status = "held"
+ordinal = 25
+place = { city = "Barcelona", country = "ES" }
+mode = "in-person"
+
+[[event]]
+year = 1999
+status = "held"
+ordinal = 26
+place = { city = "Atlanta", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 2000
+status = "held"
+ordinal = 27
+place = { city = "Vancouver", country = "CA" }
+mode = "in-person"
+
+[[event]]
+year = 2001
+status = "held"
+ordinal = 28
+start = 2001-06-30
+end = 2001-07-04
+place = { city = "Göteborg", country = "SE" }
+mode = "in-person"
+
+[[event]]
+year = 2002
+status = "held"
+ordinal = 29
+
+[[event]]
+year = 2003
+status = "held"
+ordinal = 30
+start = 2003-06-09
+end = 2003-06-11
+place = { city = "San Diego", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 2004
+status = "held"
+ordinal = 31
+place = { city = "Munich", country = "DE" }
+mode = "in-person"
+
+[[event]]
+year = 2005
+status = "held"
+ordinal = 32
+start = 2005-06-04
+end = 2005-06-08
+place = { city = "Madison", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 2006
+status = "held"
+ordinal = 33
+start = 2006-06-17
+end = 2006-06-21
+place = { city = "Boston", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 2007
+status = "held"
+ordinal = 34
+place = { city = "San Diego", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 2008
+status = "held"
+ordinal = 35
+start = 2008-06-21
+end = 2008-06-25
+place = { city = "Beijing", country = "CN" }
+mode = "in-person"
+
+[[event]]
+year = 2009
+status = "held"
+ordinal = 36
+place = { city = "Austin", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 2010
+status = "held"
+ordinal = 37
+place = { city = "Saint-Malo", country = "FR" }
+mode = "in-person"
+
+[[event]]
+year = 2011
+status = "held"
+ordinal = 38
+place = { city = "San Jose", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 2012
+status = "held"
+ordinal = 39
+start = 2012-06-09
+end = 2012-06-13
+place = { city = "Portland", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 2013
+status = "held"
+ordinal = 40
+place = { city = "Tel Aviv", country = "IL" }
+mode = "in-person"
+
+[[event]]
+year = 2014
+status = "held"
+ordinal = 41
+start = 2014-06-14
+end = 2014-06-18
+place = { city = "Minneapolis", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 2015
+status = "held"
+ordinal = 42
+place = { city = "Portland", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 2016
+status = "held"
+ordinal = 43
+start = 2016-06-18
+end = 2016-06-22
+place = { city = "Seoul", country = "KR" }
+mode = "in-person"
+
+[[event]]
+year = 2017
+status = "held"
+ordinal = 44
+place = { city = "Toronto", country = "CA" }
+mode = "in-person"
+
+[[event]]
+year = 2018
+status = "held"
+ordinal = 45
+start = 2018-06-01
+end = 2018-06-06
+place = { city = "Los Angeles", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 2019
+status = "held"
+ordinal = 46
+place = { city = "Phoenix", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 2020
+status = "held"
+ordinal = 47
+start = 2020-05-30
+end = 2020-06-03
+place = { city = "Valencia", country = "ES" }
+
+[[event]]
+year = 2021
+status = "held"
+ordinal = 48
+start = 2021-06-14
+end = 2021-06-18
+place = { city = "Valencia", country = "ES" }
+
+[[event]]
+year = 2022
+status = "held"
+ordinal = 49
+place = { city = "New York", country = "US" }
+
+[[event]]
+year = 2023
+status = "held"
+ordinal = 50
+place = { city = "Orlando", country = "US" }
+
+[[event]]
+year = 2024
+status = "held"
+ordinal = 51
+start = 2024-06-29
+end = 2024-07-03
+place = { city = "Buenos Aires", country = "AR" }
+
+[[event]]
+year = 2025
+status = "held"
+ordinal = 52
+place = { city = "Tokyo", country = "JP" }
+
+[[event]]
+year = 2026
+status = "held"
+ordinal = 53
+start = 2026-06-27
+end = 2026-07-01
+place = { city = "Raleigh", country = "US" }
