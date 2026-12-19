@@ -1,0 +1,256 @@
+schema = 1
+id = "sea"
+kind = "symposium"
+names = [
+  { acronym = "WEA", name = "International Workshop on Experimental and Efficient Algorithms", from = 2003, to = 2005 },
+  { acronym = "WEA", name = "International Workshop on Experimental Algorithms", from = 2006, to = 2008 },
+  { acronym = "SEA", name = "International Symposium on Experimental Algorithms", from = 2009 },
+]
+homepage = "unknown"
+dblp = "conf/wea"
+frequency = "annual"
+tags = ["algorithms"]
+overview = """
+The Symposium on Experimental Algorithms is a conference on algorithm engineering: the role of experimentation, implementation and empirical evaluation in the design and analysis of algorithms and data structures. Its call for papers has covered graph, string and geometric algorithms, combinatorial optimisation, data structures and indexing, and work on algorithm libraries and benchmarks.
+
+It began as the Workshop on Experimental and Efficient Algorithms (WEA), titled "Experimental and Efficient Algorithms" in the Springer proceedings of 2003 to 2005 (the 2003 volume calls itself the second workshop; no earlier edition is recorded here) and "Experimental Algorithms" from 2006, and became a symposium, SEA, with its 8th edition in 2009. Proceedings appeared in Springer's Lecture Notes in Computer Science up to 2016 and in Dagstuhl's LIPIcs from 2017. There was no edition numbered for 2019: the 2018 symposium is the 17th and the 2020 one the 18th, while in June 2019 a separate special event, SEA² 2019, was held in Kalamata (Greece) and published as "Analysis of Experimental Algorithms". The 2020 and 2021 editions were held online.
+"""
+
+[[event]]
+year = 2003
+status = "held"
+ordinal = 2
+start = 2003-05-26
+end = 2003-05-28
+place = { city = "Ascona", country = "CH" }
+mode = "in-person"
+url = "unknown"
+
+[[event]]
+year = 2004
+status = "held"
+ordinal = 3
+start = 2004-05-25
+end = 2004-05-28
+place = { city = "Angra dos Reis", country = "BR" }
+mode = "in-person"
+url = "unknown"
+
+[[event]]
+year = 2005
+status = "held"
+ordinal = 4
+start = 2005-05-10
+end = 2005-05-13
+place = { city = "Santorini Island", country = "GR" }
+mode = "in-person"
+url = "unknown"
+
+[[event]]
+year = 2006
+status = "held"
+ordinal = 5
+start = 2006-05-24
+end = 2006-05-27
+place = { city = "Cala Galdana", country = "ES" }
+mode = "in-person"
+url = "unknown"
+
+[[event]]
+year = 2007
+status = "held"
+ordinal = 6
+start = 2007-06-06
+end = 2007-06-08
+place = { city = "Rome", country = "IT" }
+mode = "in-person"
+url = "unknown"
+
+[[event]]
+year = 2008
+status = "held"
+ordinal = 7
+start = 2008-05-30
+end = 2008-06-01
+place = { city = "Provincetown", country = "US" }
+mode = "in-person"
+url = "unknown"
+
+[[event]]
+year = 2009
+status = "held"
+ordinal = 8
+start = 2009-06-04
+end = 2009-06-06
+place = { city = "Dortmund", country = "DE" }
+mode = "in-person"
+url = "unknown"
+
+[[event]]
+year = 2010
+status = "held"
+ordinal = 9
+start = 2010-05-20
+end = 2010-05-22
+place = { city = "Ischia Island", country = "IT" }
+mode = "in-person"
+url = "unknown"
+
+[[event]]
+year = 2011
+status = "held"
+ordinal = 10
+start = 2011-05-05
+end = 2011-05-07
+place = { city = "Kolimpari", country = "GR" }
+mode = "in-person"
+url = "unknown"
+
+[[event]]
+year = 2012
+status = "held"
+ordinal = 11
+start = 2012-06-07
+end = 2012-06-09
+place = { city = "Bordeaux", country = "FR" }
+mode = "in-person"
+url = "https://sea2012.labri.fr/"
+
+[[event]]
+year = 2013
+status = "held"
+ordinal = 12
+start = 2013-06-05
+end = 2013-06-07
+place = { city = "Rome", country = "IT" }
+mode = "in-person"
+url = "http://sea2013.dis.uniroma1.it/"
+
+[[event]]
+year = 2014
+status = "held"
+ordinal = 13
+start = 2014-06-29
+end = 2014-07-01
+place = { city = "Copenhagen", country = "DK" }
+mode = "in-person"
+url = "https://di.ku.dk/sea2014/"
+
+[[event]]
+year = 2015
+status = "held"
+ordinal = 14
+start = 2015-06-29
+end = 2015-07-01
+place = { city = "Paris", country = "FR" }
+mode = "in-person"
+url = "unknown"
+
+[[event]]
+year = 2016
+status = "held"
+ordinal = 15
+start = 2016-06-05
+end = 2016-06-08
+place = { city = "St. Petersburg", country = "RU" }
+mode = "in-person"
+url = "https://logic.pdmi.ras.ru/sea2016/"
+
+[[event]]
+year = 2017
+status = "held"
+ordinal = 16
+start = 2017-06-21
+end = 2017-06-23
+place = { city = "London", country = "GB" }
+mode = "in-person"
+url = "unknown"
+
+[[event]]
+year = 2018
+status = "held"
+ordinal = 17
+start = 2018-06-27
+end = 2018-06-29
+place = { city = "L'Aquila", country = "IT" }
+mode = "in-person"
+url = "https://cs.gssi.it/sea2018/"
+
+[[event]]
+year = 2020
+status = "held"
+ordinal = 18
+start = 2020-06-16
+end = 2020-06-18
+place = { city = "Catania", country = "IT" }
+mode = "virtual"
+url = "http://www.sea2020.dmi.unict.it/"
+
+[[event]]
+year = 2021
+status = "held"
+ordinal = 19
+start = 2021-06-07
+end = 2021-06-09
+place = { city = "Nice", country = "FR" }
+mode = "virtual"
+url = "https://sea2021.i3s.unice.fr/"
+
+[[event]]
+year = 2022
+status = "held"
+ordinal = 20
+start = 2022-07-25
+end = 2022-07-27
+place = { city = "Heidelberg", country = "DE" }
+mode = "in-person"
+url = "https://sea2022.ifi.uni-heidelberg.de/"
+
+[[event]]
+year = 2023
+status = "held"
+ordinal = 21
+start = 2023-07-24
+end = 2023-07-26
+place = { city = "Barcelona", country = "ES" }
+mode = "in-person"
+url = "https://www.sea2023.cs.upc.edu/"
+
+[[event]]
+year = 2024
+status = "held"
+ordinal = 22
+start = 2024-07-24
+end = 2024-07-26
+place = { city = "Vienna", country = "AT" }
+mode = "in-person"
+url = "https://sea2024.univie.ac.at/"
+
+[[event]]
+year = 2025
+status = "held"
+ordinal = 23
+start = 2025-07-22
+end = 2025-07-24
+place = { city = "Venice", country = "IT" }
+mode = "in-person"
+url = "https://regindex.github.io/sea2025.github.io/"
+
+[[event]]
+year = 2026
+status = "held"
+ordinal = 24
+start = 2026-06-22
+end = 2026-06-24
+place = { city = "Copenhagen", country = "DK" }
+mode = "in-person"
+url = "https://sea2026.github.io/"
+
+[[event]]
+year = 2027
+status = "planned"
+ordinal = 25
+start = 2027-07-21
+end = 2027-07-23
+place = { city = "Karlsruhe", country = "DE" }
+url = "https://sea2027.iti.kit.edu/"
