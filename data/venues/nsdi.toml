@@ -208,6 +208,8 @@ place = { city = "Renton", country = "US" }
 mode = "hybrid"
 url = "https://www.usenix.org/conference/nsdi22"
 programme = { count = 78, source = "https://www.usenix.org/conference/nsdi22/technical-sessions" }
+theme = """The 19th NSDI, held in Renton and open to both in-person and virtual attendees, had 78 papers in 24 sessions, two of them labelled as an Operational Systems Track. Programmable data planes were the largest thread: four sessions on programmable switches and hardware (virtual register memory, runtime-reprogrammable switches, inline floating point, NIC-based traffic analysis) beside sketch-based telemetry and software switching. Transport and datacenter networking (PowerTCP, RDMA, FlexTOE, backpressure flow control, multitenant isolation) filled several more, and troubleshooting, testing and verification of networks had two sessions of their own. Wireless and backscatter sensing (LoRa, power-line backscatter, battery-free devices), video streaming and analytics with neural codecs, anonymity and privacy systems, Byzantine consensus and accountable ledgers, and cluster and cloud resource management with machine-learning workloads rounded out the programme."""
+tags = ["networking", "distributed-systems"]
 
 [[event]]
 year = 2023
