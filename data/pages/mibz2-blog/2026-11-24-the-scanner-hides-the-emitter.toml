@@ -2,3 +2,5 @@ schema = 1
 url = "https://lmmx.github.io/mibz2/blog/2026-11-24-the-scanner-hides-the-emitter/"
 text = "github:lmmx/mibz2@master:docs/site/blog/2026-11-24-the-scanner-hides-the-emitter.md"
 title = "Masked bottlenecks in a two-stage decoder"
+mentions = []
+mined = 2026-12-19
