@@ -2,3 +2,5 @@ schema = 1
 url = "https://arc.spin.systems/exp/2026/12/online-suffixient-rlbwt/"
 text = "github:appendens/exp@master:2026/12/online-suffixient-rlbwt.md"
 title = "Online Computation of the Longest Repeating Suffix and Smallest Suffixient Sets via Incremental Run-Length BWT-based Indexes"
+mined = 2026-12-19
+mentions = ["cie/2020"]
