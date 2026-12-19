@@ -1,0 +1,251 @@
+schema = 1
+id = "issta"
+kind = "symposium"
+names = [{ acronym = "ISSTA", name = "International Symposium on Software Testing and Analysis", from = 1993 }]
+organisers = ["ACM SIGSOFT"]
+homepage = "https://www.issta.org/"
+dblp = "conf/issta"
+frequency = "annual"
+tags = ["software-testing", "programming-languages"]
+overview = """
+The International Symposium on Software Testing and Analysis is the ACM SIGSOFT symposium on software testing and analysis. Its own pages describe it as the leading research symposium in the field, bringing together academics, industrial researchers and practitioners to exchange ideas, problems and experience on how to analyze and test software systems.
+
+Its proceedings run from 1993, when it met roughly every two years (1993, 1994, 1996, 1998, 2000, 2002, 2004), and annually from 2006. The 2002 edition was co-located with WOSP 2002. The 2018, 2021, 2023 and 2024 editions were held together with ECOOP and the 2026 edition with SPLASH. The 2020, 2021 and 2022 editions, planned for Los Angeles, Aarhus and Daejeon, were moved online because of COVID-19.
+"""
+
+[[event]]
+year = 1993
+status = "held"
+place = { city = "Cambridge", country = "US" }
+
+[[event]]
+year = 1994
+status = "held"
+start = 1994-08-17
+end = 1994-08-19
+place = { city = "Seattle", country = "US" }
+
+[[event]]
+year = 1996
+status = "held"
+place = { city = "San Diego", country = "US" }
+
+[[event]]
+year = 1998
+status = "held"
+place = { city = "Clearwater Beach", country = "US" }
+
+[[event]]
+year = 2000
+status = "held"
+start = 2000-08-22
+end = 2000-08-24
+place = { city = "Portland", country = "US" }
+mode = "in-person"
+url = "https://faculty.cc.gatech.edu/~harrold/issta00/"
+
+[[event]]
+year = 2002
+status = "held"
+place = { city = "Rome", country = "IT" }
+
+[[event]]
+year = 2004
+status = "held"
+place = { city = "Boston", country = "US" }
+
+[[event]]
+year = 2006
+status = "held"
+place = { city = "Portland", country = "US" }
+
+[[event]]
+year = 2007
+status = "held"
+place = { city = "London", country = "GB" }
+
+[[event]]
+year = 2008
+status = "held"
+start = 2008-07-20
+end = 2008-07-24
+place = { city = "Seattle", country = "US" }
+mode = "in-person"
+url = "https://research.cs.vt.edu/issta08/"
+
+[[event]]
+year = 2009
+status = "held"
+ordinal = 18
+place = { city = "Chicago", country = "US" }
+
+[[event]]
+year = 2010
+status = "held"
+ordinal = 19
+place = { city = "Trento", country = "IT" }
+
+[[event]]
+year = 2011
+status = "held"
+ordinal = 20
+start = 2011-07-17
+end = 2011-07-21
+place = { city = "Toronto", country = "CA" }
+mode = "in-person"
+url = "http://issta11.unl.edu/"
+
+[[event]]
+year = 2012
+status = "held"
+ordinal = 21
+start = 2012-07-15
+end = 2012-07-20
+place = { city = "Minneapolis", country = "US" }
+mode = "in-person"
+url = "http://crisys.cs.umn.edu/issta2012/"
+
+[[event]]
+year = 2013
+status = "held"
+ordinal = 22
+start = 2013-07-15
+end = 2013-07-20
+place = { city = "Lugano", country = "CH" }
+mode = "in-person"
+url = "https://issta2013.inf.usi.ch/"
+
+[[event]]
+year = 2014
+status = "held"
+ordinal = 23
+start = 2014-07-21
+end = 2014-07-25
+place = { city = "San Jose", country = "US" }
+mode = "in-person"
+url = "https://mir.cs.illinois.edu/issta2014/index.html"
+
+[[event]]
+year = 2015
+status = "held"
+ordinal = 24
+start = 2015-07-12
+end = 2015-07-17
+place = { city = "Baltimore", country = "US" }
+mode = "in-person"
+url = "https://issta2015.cs.uoregon.edu/"
+
+[[event]]
+year = 2016
+status = "held"
+ordinal = 25
+place = { city = "Saarbrücken", country = "DE" }
+
+[[event]]
+year = 2017
+status = "held"
+ordinal = 26
+start = 2017-07-10
+end = 2017-07-14
+place = { city = "Santa Barbara", country = "US" }
+mode = "in-person"
+url = "https://conf.researchr.org/home/issta-2017"
+
+[[event]]
+year = 2018
+status = "held"
+ordinal = 27
+start = 2018-07-15
+end = 2018-07-21
+place = { city = "Amsterdam", country = "NL" }
+mode = "in-person"
+url = "https://conf.researchr.org/home/issta-2018"
+
+[[event]]
+year = 2019
+status = "held"
+ordinal = 28
+start = 2019-07-15
+end = 2019-07-19
+place = { city = "Beijing", country = "CN" }
+mode = "in-person"
+url = "https://conf.researchr.org/home/issta-2019"
+
+[[event]]
+year = 2020
+status = "held"
+ordinal = 29
+start = 2020-07-18
+end = 2020-07-22
+place = { city = "Los Angeles", country = "US" }
+mode = "virtual"
+url = "https://conf.researchr.org/home/issta-2020"
+
+[[event]]
+year = 2021
+status = "held"
+ordinal = 30
+start = 2021-07-11
+end = 2021-07-17
+place = { city = "Aarhus", country = "DK" }
+mode = "virtual"
+url = "https://conf.researchr.org/home/issta-2021"
+
+[[event]]
+year = 2022
+status = "held"
+ordinal = 31
+start = 2022-07-18
+end = 2022-07-22
+place = { city = "Daejeon", country = "KR" }
+mode = "virtual"
+url = "https://conf.researchr.org/home/issta-2022"
+
+[[event]]
+year = 2023
+status = "held"
+ordinal = 32
+start = 2023-07-17
+end = 2023-07-21
+place = { city = "Seattle", country = "US" }
+mode = "hybrid"
+url = "https://conf.researchr.org/home/issta-2023"
+
+[[event]]
+year = 2024
+status = "held"
+ordinal = 33
+start = 2024-09-16
+end = 2024-09-20
+place = { city = "Vienna", country = "AT" }
+mode = "in-person"
+url = "https://conf.researchr.org/home/issta-ecoop-2024"
+
+[[event]]
+year = 2025
+status = "held"
+ordinal = 34
+start = 2025-06-25
+end = 2025-06-28
+place = { city = "Trondheim", country = "NO" }
+mode = "in-person"
+url = "https://conf.researchr.org/home/issta-2025"
+
+[[event]]
+year = 2026
+status = "held"
+ordinal = 35
+start = 2026-10-04
+end = 2026-10-09
+place = { city = "Oakland", country = "US" }
+mode = "in-person"
+url = "https://conf.researchr.org/home/issta-2026"
+
+[[event]]
+year = 2027
+status = "planned"
+ordinal = 36
+start = 2027-09-07
+end = 2027-09-10
+place = { city = "Singapore", country = "SG" }
+url = "https://conf.researchr.org/home/issta-2027"

@@ -1,0 +1,3 @@
+id = "software-testing"
+label = "Software testing"
+description = "Sessions on finding faults in software and establishing its correctness by running or analysing it: test generation, fuzzing, mutation testing, test oracles and flaky tests, regression testing, fault localisation, debugging, automated program repair, dynamic and static bug-finding, and empirical studies of testing and defects."
