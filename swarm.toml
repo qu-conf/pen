@@ -1,0 +1,25 @@
+# Swarm and claim settings (SWARM.md). Anyone may lower a number; raising one is Louis's call.
+
+# Fresh sibling sessions one `swarm` starts, each told only `take one`.
+swarm_size = 40
+# Claude Code refused sibling 50 in another repository (28 November 2026): stay below it.
+claude_swarm_size = 45
+# While queue items are available, a custodian may start a replacement as each sibling departs,
+# keeping at most max_live running and starting at most max_launches in one run.
+refill = true
+max_live = 40
+max_launches = 400
+# A run's custody ends this many hours after it starts; then no more launches.
+run_hours = 8
+# The custodian's check-in interval.
+checkpoint_minutes = 5
+
+# A claim lapses this long after it was taken, and anyone may take the item.
+lease_minutes = 90
+
+# When set (UTC, e.g. "2026-12-20T23:00Z"), no new claims or launches after it.
+quiet_at = ""
+
+# A source comes back into the queue this many days after it was last enumerated, so pages
+# published since are listed too.
+reenumerate_days = 7
