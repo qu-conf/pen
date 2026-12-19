@@ -2,3 +2,5 @@ schema = 1
 url = "https://lmmx.github.io/mibz2/blog/2026-11-02-revisiting-space-time-tradeoff-bwt-inversion/"
 text = "github:lmmx/mibz2@master:docs/site/blog/2026-11-02-revisiting-space-time-tradeoff-bwt-inversion.md"
 title = "Revisiting the space–time tradeoff in BWT inversion"
+mentions = ["dcc/2001"]
+mined = 2026-12-19
