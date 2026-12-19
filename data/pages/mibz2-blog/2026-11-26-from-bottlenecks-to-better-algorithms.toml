@@ -2,3 +2,5 @@ schema = 1
 url = "https://lmmx.github.io/mibz2/blog/2026-11-26-from-bottlenecks-to-better-algorithms/"
 text = "github:lmmx/mibz2@master:docs/site/blog/2026-11-26-from-bottlenecks-to-better-algorithms.md"
 title = "From bottlenecks to better algorithms: induction schedules, deforestation, forward lanes and a pooled scan"
+mentions = []
+mined = 2026-12-19
