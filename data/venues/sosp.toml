@@ -1,0 +1,341 @@
+schema = 1
+id = "sosp"
+kind = "symposium"
+names = [
+  { acronym = "SOSP", name = "ACM Symposium on Operating Systems Principles", from = 1967 },
+]
+organisers = ["ACM SIGOPS"]
+homepage = "https://sosp.org/"
+frequency = "irregular"
+tags = ["operating-systems", "distributed-systems"]
+overview = """
+The ACM Symposium on Operating Systems Principles is sponsored by ACM SIGOPS and brings together developers and researchers from academia and industry to advance the science and technology of operating systems. Its own site records that the first meeting took place in Gatlinburg, Tennessee, in 1967; it was held once every two years from then until 2021 (every odd year), and has been held annually since 2023. The 2021 meeting was a virtual event, and the proceedings of the early meetings appeared in the ACM SIGOPS Operating Systems Review.
+"""
+
+[[event]]
+year = 1967
+status = "held"
+ordinal = 1
+start = 1967-10-01
+end = 1967-10-04
+place = { city = "Gatlinburg", country = "US" }
+mode = "in-person"
+url = "http://www.sosp.org/1967"
+
+[[event]]
+year = 1969
+status = "held"
+ordinal = 2
+start = 1969-10-20
+end = 1969-10-22
+place = { city = "Princeton", country = "US" }
+mode = "in-person"
+url = "http://www.sosp.org/1969"
+
+[[event]]
+year = 1971
+status = "held"
+ordinal = 3
+start = 1971-10-18
+end = 1971-10-20
+place = { city = "Palo Alto", country = "US" }
+mode = "in-person"
+url = "http://www.sosp.org/1971"
+
+[[event]]
+year = 1973
+status = "held"
+ordinal = 4
+start = 1973-10-15
+end = 1973-10-17
+place = { city = "Yorktown Heights", country = "US" }
+mode = "in-person"
+url = "http://www.sosp.org/1973"
+
+[[event]]
+year = 1975
+status = "held"
+ordinal = 5
+start = 1975-11-19
+end = 1975-11-21
+place = { city = "Austin", country = "US" }
+mode = "in-person"
+url = "http://www.sosp.org/1975"
+
+[[event]]
+year = 1977
+status = "held"
+ordinal = 6
+start = 1977-11-16
+end = 1977-11-18
+place = { city = "West Lafayette", country = "US" }
+mode = "in-person"
+url = "http://www.sosp.org/1977"
+
+[[event]]
+year = 1979
+status = "held"
+ordinal = 7
+start = 1979-12-10
+end = 1979-12-12
+place = { city = "Pacific Grove", country = "US" }
+mode = "in-person"
+url = "http://www.sosp.org/1979"
+
+[[event]]
+year = 1981
+status = "held"
+ordinal = 8
+start = 1981-12-14
+end = 1981-12-16
+place = { city = "Pacific Grove", country = "US" }
+mode = "in-person"
+url = "http://www.sosp.org/1981"
+
+[[event]]
+year = 1983
+status = "held"
+ordinal = 9
+start = 1983-10-10
+end = 1983-10-13
+place = { city = "Bretton Woods", country = "US" }
+mode = "in-person"
+url = "http://www.sosp.org/1983"
+
+[[event]]
+year = 1985
+status = "held"
+ordinal = 10
+start = 1985-12-01
+end = 1985-12-04
+place = { city = "Orcas Island", country = "US" }
+mode = "in-person"
+url = "http://www.sosp.org/1985"
+
+[[event]]
+year = 1987
+status = "held"
+ordinal = 11
+start = 1987-11-08
+end = 1987-11-11
+place = { city = "Austin", country = "US" }
+mode = "in-person"
+url = "http://www.sosp.org/1987"
+
+[[event]]
+year = 1989
+status = "held"
+ordinal = 12
+start = 1989-12-03
+end = 1989-12-06
+place = { city = "Litchfield Park", country = "US" }
+mode = "in-person"
+url = "http://www.sosp.org/1989"
+
+[[event]]
+year = 1991
+status = "held"
+ordinal = 13
+start = 1991-10-13
+end = 1991-10-16
+place = { city = "Pacific Grove", country = "US" }
+mode = "in-person"
+url = "http://www.sosp.org/1991"
+
+[[event]]
+year = 1993
+status = "held"
+ordinal = 14
+start = 1993-12-05
+end = 1993-12-08
+place = { city = "Asheville", country = "US" }
+mode = "in-person"
+url = "http://www.sosp.org/1993"
+
+[[event]]
+year = 1995
+status = "held"
+ordinal = 15
+start = 1995-12-03
+end = 1995-12-06
+place = { city = "Copper Mountain", country = "US" }
+mode = "in-person"
+url = "http://www.sosp.org/1995"
+
+[[event]]
+year = 1997
+status = "held"
+ordinal = 16
+start = 1997-10-05
+end = 1997-10-08
+place = { city = "Saint-Malo", country = "FR" }
+mode = "in-person"
+url = "http://www.sosp.org/1997"
+
+[[event]]
+year = 1999
+status = "held"
+ordinal = 17
+start = 1999-12-12
+end = 1999-12-15
+place = { city = "Kiawah Island", country = "US" }
+mode = "in-person"
+url = "http://www.sosp.org/1999"
+
+[[event]]
+year = 2001
+status = "held"
+ordinal = 18
+start = 2001-10-21
+end = 2001-10-24
+place = { city = "Banff", country = "CA" }
+mode = "in-person"
+url = "http://www.sosp.org/2001/"
+
+[[event]]
+year = 2003
+status = "held"
+ordinal = 19
+start = 2003-10-19
+end = 2003-10-22
+place = { city = "Bolton Landing", country = "US" }
+mode = "in-person"
+url = "http://www.sosp.org/2003"
+
+[[event]]
+year = 2005
+status = "held"
+ordinal = 20
+start = 2005-10-23
+end = 2005-10-26
+place = { city = "Brighton", country = "GB" }
+mode = "in-person"
+url = "http://www.sosp.org/2005"
+
+[[event]]
+year = 2007
+status = "held"
+ordinal = 21
+start = 2007-10-14
+end = 2007-10-17
+place = { city = "Stevenson", country = "US" }
+mode = "in-person"
+url = "http://www.sosp.org/2007"
+
+[[event]]
+year = 2009
+status = "held"
+ordinal = 22
+start = 2009-10-11
+end = 2009-10-14
+place = { city = "Big Sky", country = "US" }
+mode = "in-person"
+url = "http://www.sosp.org/2009"
+
+[[event]]
+year = 2011
+status = "held"
+ordinal = 23
+start = 2011-10-23
+end = 2011-10-26
+place = { city = "Cascais", country = "PT" }
+mode = "in-person"
+url = "http://www.sosp.org/2011"
+
+[[event]]
+year = 2013
+status = "held"
+ordinal = 24
+start = 2013-11-03
+end = 2013-11-06
+place = { city = "Farmington", country = "US" }
+mode = "in-person"
+url = "http://www.sosp.org/2013"
+
+[[event]]
+year = 2015
+status = "held"
+ordinal = 25
+start = 2015-10-04
+end = 2015-10-07
+place = { city = "Monterey", country = "US" }
+mode = "in-person"
+url = "http://www.sosp.org/2015"
+
+[[event]]
+year = 2017
+status = "held"
+ordinal = 26
+start = 2017-10-28
+end = 2017-10-31
+place = { city = "Shanghai", country = "CN" }
+mode = "in-person"
+url = "http://www.sosp.org/2017"
+
+[[event]]
+year = 2019
+status = "held"
+ordinal = 27
+start = 2019-10-27
+end = 2019-10-30
+place = { city = "Huntsville", country = "CA" }
+mode = "in-person"
+url = "http://www.sosp.org/2019"
+
+[[event]]
+year = 2021
+status = "held"
+ordinal = 28
+start = 2021-10-26
+end = 2021-10-29
+place = "unknown"
+mode = "virtual"
+url = "http://www.sosp.org/2021"
+
+[[event]]
+year = 2023
+status = "held"
+ordinal = 29
+start = 2023-10-23
+end = 2023-10-26
+place = { city = "Koblenz", country = "DE" }
+mode = "in-person"
+url = "http://www.sosp.org/2023"
+
+[[event]]
+year = 2024
+status = "held"
+ordinal = 30
+start = 2024-11-04
+end = 2024-11-06
+place = { city = "Austin", country = "US" }
+mode = "in-person"
+url = "http://www.sosp.org/2024"
+
+[[event]]
+year = 2025
+status = "held"
+ordinal = 31
+start = 2025-10-13
+end = 2025-10-16
+place = { city = "Seoul", country = "KR" }
+mode = "in-person"
+url = "http://www.sosp.org/2025"
+
+[[event]]
+year = 2026
+status = "held"
+ordinal = 32
+start = 2026-09-29
+end = 2026-10-02
+place = { city = "Prague", country = "CZ" }
+mode = "in-person"
+url = "http://www.sosp.org/2026"
+
+[[event]]
+year = 2027
+status = "planned"
+ordinal = 33
+start = 2027-11-30
+end = 2027-12-03
+place = { city = "Vancouver", country = "CA" }
