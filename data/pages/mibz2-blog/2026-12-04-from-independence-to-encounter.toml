@@ -2,3 +2,5 @@ schema = 1
 url = "https://lmmx.github.io/mibz2/blog/2026-12-04-from-independence-to-encounter/"
 text = "github:lmmx/mibz2@master:docs/site/blog/2026-12-04-from-independence-to-encounter.md"
 title = "From independence to encounter"
+mentions = []
+mined = 2026-12-19
