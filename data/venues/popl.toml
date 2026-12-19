@@ -483,6 +483,8 @@ place = { city = "Philadelphia", country = "US" }
 mode = "hybrid"
 url = "https://popl22.sigplan.org/"
 programme = { count = 71, source = "https://popl22.sigplan.org/track/POPL-2022-popl-research-papers" }
+tags = ["programming-languages", "automata-logic-semantics", "theory-of-computation"]
+theme = "POPL 2022 was held in hybrid form in Philadelphia, with remote presentation alongside in-person talks. The research track of 65 papers was organised into sessions on type theory, semantics, separation logic, concurrency and weak memory models, automated and algorithmic verification, program analysis, synthesis, metaprogramming, probabilistic programs, and distributed programs. Newer topics were quantum computing and the foundations and verification of machine-learning systems, each with a session of its own. Invited talks were given by Alfred Aho, Armando Solar-Lezama and Alexandra Silva, and a TOPLAS session presented three journal papers."
 
 [[event]]
 year = 2023
