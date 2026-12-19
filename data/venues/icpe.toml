@@ -25,28 +25,40 @@ url = "https://icpe2010.spec.org/"
 year = 2011
 status = "held"
 ordinal = 2
+start = 2011-03-13
+end = 2011-03-16
 place = { city = "Karlsruhe", country = "DE" }
+mode = "in-person"
 url = "https://icpe2011.spec.org/"
 
 [[event]]
 year = 2012
 status = "held"
 ordinal = 3
+start = 2012-04-22
+end = 2012-04-25
 place = { city = "Boston", country = "US" }
+mode = "in-person"
 url = "https://icpe2012.spec.org/"
 
 [[event]]
 year = 2013
 status = "held"
 ordinal = 4
+start = 2013-04-21
+end = 2013-04-24
 place = { city = "Prague", country = "CZ" }
+mode = "in-person"
 url = "https://icpe2013.spec.org/"
 
 [[event]]
 year = 2014
 status = "held"
 ordinal = 5
+start = 2014-03-22
+end = 2014-03-26
 place = { city = "Dublin", country = "IE" }
+mode = "in-person"
 url = "https://icpe2014.spec.org/"
 
 [[event]]
@@ -56,6 +68,7 @@ ordinal = 6
 start = 2015-01-31
 end = 2015-02-04
 place = { city = "Austin", country = "US" }
+mode = "in-person"
 url = "https://icpe2015.spec.org/"
 
 [[event]]
@@ -65,13 +78,17 @@ ordinal = 7
 start = 2016-03-12
 end = 2016-03-16
 place = { city = "Delft", country = "NL" }
+mode = "in-person"
 url = "https://icpe2016.spec.org/"
 
 [[event]]
 year = 2017
 status = "held"
 ordinal = 8
+start = 2017-04-22
+end = 2017-04-26
 place = { city = "L'Aquila", country = "IT" }
+mode = "in-person"
 url = "https://icpe2017.spec.org/"
 
 [[event]]
@@ -81,6 +98,7 @@ ordinal = 9
 start = 2018-04-09
 end = 2018-04-13
 place = { city = "Berlin", country = "DE" }
+mode = "in-person"
 url = "https://icpe2018.spec.org/"
 
 [[event]]
@@ -90,6 +108,7 @@ ordinal = 10
 start = 2019-04-07
 end = 2019-04-11
 place = { city = "Mumbai", country = "IN" }
+mode = "in-person"
 url = "https://icpe2019.spec.org/"
 
 [[event]]
@@ -121,13 +140,17 @@ year = 2023
 status = "held"
 ordinal = 14
 place = { city = "Coimbra", country = "PT" }
+mode = "in-person"
 url = "https://icpe2023.spec.org/"
 
 [[event]]
 year = 2024
 status = "held"
 ordinal = 15
+start = 2024-05-07
+end = 2024-05-11
 place = { city = "London", country = "GB" }
+mode = "in-person"
 url = "https://icpe2024.spec.org/"
 
 [[event]]
@@ -137,13 +160,17 @@ ordinal = 16
 start = 2025-05-05
 end = 2025-05-09
 place = { city = "Toronto", country = "CA" }
+mode = "in-person"
 url = "https://icpe2025.spec.org/"
 
 [[event]]
 year = 2026
 status = "held"
 ordinal = 17
+start = 2026-05-04
+end = 2026-05-08
 place = { city = "Florence", country = "IT" }
+mode = "in-person"
 url = "https://icpe2026.spec.org/"
 
 [[event]]
