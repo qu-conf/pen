@@ -5,7 +5,7 @@ names = [{ acronym = "ICALP", name = "International Colloquium on Automata, Lang
 organisers = ["EATCS"]
 homepage = "http://eatcs.org/index.php/international-colloquium"
 dblp = "conf/icalp"
-frequency = "annual"
+frequency = "irregular"
 tags = ["algorithms", "automata-logic-semantics", "computational-complexity", "theory-of-computation"]
 overview = """
 The International Colloquium on Automata, Languages and Programming is the flagship conference and annual meeting of the European Association for Theoretical Computer Science (EATCS). It was launched in 1972, was held every second year at first (1972, 1974) and has been annual since 1976. It customarily takes place in the second or third week of July, and covers all aspects of theoretical computer science.
@@ -22,6 +22,11 @@ ordinal = 1
 year = 1974
 status = "held"
 ordinal = 2
+start = 1974-07-29
+end = 1974-08-02
+place = { city = "Saarbrücken", country = "DE" }
+mode = "in-person"
+url = "unknown"
 
 [[event]]
 year = 1976
@@ -32,88 +37,131 @@ ordinal = 3
 year = 1977
 status = "held"
 ordinal = 4
+start = 1977-07-18
+end = 1977-07-22
+place = { city = "Turku", country = "FI" }
+mode = "in-person"
+url = "unknown"
 
 [[event]]
 year = 1978
 status = "held"
 ordinal = 5
+start = 1978-07-17
+end = 1978-07-21
+place = { city = "Udine", country = "IT" }
+mode = "in-person"
+url = "unknown"
 
 [[event]]
 year = 1979
 status = "held"
 ordinal = 6
+start = 1979-07-16
+end = 1979-07-20
 place = { city = "Graz", country = "AT" }
 mode = "in-person"
+url = "unknown"
 
 [[event]]
 year = 1980
 status = "held"
 ordinal = 7
+start = 1980-07-14
+end = 1980-07-18
 place = { city = "Noordwijkerhout", country = "NL" }
 mode = "in-person"
+url = "unknown"
 
 [[event]]
 year = 1981
 status = "held"
 ordinal = 8
-place = { city = "Haifa", country = "IL" }
+start = 1981-07-13
+end = 1981-07-17
+place = { city = "Acre", country = "IL" }
 mode = "in-person"
+url = "unknown"
 
 [[event]]
 year = 1982
 status = "held"
 ordinal = 9
+start = 1982-07-12
+end = 1982-07-16
 place = { city = "Aarhus", country = "DK" }
 mode = "in-person"
+url = "unknown"
 
 [[event]]
 year = 1983
 status = "held"
 ordinal = 10
+start = 1983-07-18
+end = 1983-07-22
 place = { city = "Barcelona", country = "ES" }
 mode = "in-person"
+url = "unknown"
 
 [[event]]
 year = 1984
 status = "held"
 ordinal = 11
+start = 1984-07-16
+end = 1984-07-20
 place = { city = "Antwerp", country = "BE" }
 mode = "in-person"
+url = "unknown"
 
 [[event]]
 year = 1985
 status = "held"
 ordinal = 12
+start = 1985-07-15
+end = 1985-07-19
 place = { city = "Nafplion", country = "GR" }
 mode = "in-person"
+url = "unknown"
 
 [[event]]
 year = 1986
 status = "held"
 ordinal = 13
+start = 1986-07-15
+end = 1986-07-19
 place = { city = "Rennes", country = "FR" }
 mode = "in-person"
+url = "unknown"
 
 [[event]]
 year = 1987
 status = "held"
 ordinal = 14
+start = 1987-07-13
+end = 1987-07-17
 place = { city = "Karlsruhe", country = "DE" }
 mode = "in-person"
+url = "unknown"
 
 [[event]]
 year = 1988
 status = "held"
 ordinal = 15
+start = 1988-07-11
+end = 1988-07-15
 place = { city = "Tampere", country = "FI" }
 mode = "in-person"
+url = "unknown"
 
 [[event]]
 year = 1989
 status = "held"
 ordinal = 16
+start = 1989-07-11
+end = 1989-07-15
 place = { city = "Stresa", country = "IT" }
 mode = "in-person"
+url = "unknown"
 
 [[event]]
 year = 1990
@@ -121,32 +169,44 @@ status = "held"
 ordinal = 17
 place = { city = "Warwick", country = "GB" }
 mode = "in-person"
+url = "unknown"
 
 [[event]]
 year = 1991
 status = "held"
 ordinal = 18
+start = 1991-07-08
+end = 1991-07-12
 place = { city = "Madrid", country = "ES" }
 mode = "in-person"
+url = "unknown"
 
 [[event]]
 year = 1992
 status = "held"
 ordinal = 19
+start = 1992-07-13
+end = 1992-07-17
 place = { city = "Vienna", country = "AT" }
 mode = "in-person"
+url = "unknown"
 
 [[event]]
 year = 1993
 status = "held"
 ordinal = 20
+start = 1993-07-05
+end = 1993-07-09
 place = { city = "Lund", country = "SE" }
 mode = "in-person"
+url = "unknown"
 
 [[event]]
 year = 1994
 status = "held"
 ordinal = 21
+start = 1994-07-11
+end = 1994-07-14
 place = { city = "Jerusalem", country = "IL" }
 mode = "in-person"
 
@@ -154,6 +214,8 @@ mode = "in-person"
 year = 1995
 status = "held"
 ordinal = 22
+start = 1995-07-10
+end = 1995-07-14
 place = { city = "Szeged", country = "HU" }
 mode = "in-person"
 url = "http://www.inf.u-szeged.hu/kutatas/konferenciak/icalp95/starten.xml"
@@ -162,6 +224,8 @@ url = "http://www.inf.u-szeged.hu/kutatas/konferenciak/icalp95/starten.xml"
 year = 1996
 status = "held"
 ordinal = 23
+start = 1996-07-08
+end = 1996-07-12
 place = { city = "Paderborn", country = "DE" }
 mode = "in-person"
 
@@ -169,6 +233,8 @@ mode = "in-person"
 year = 1997
 status = "held"
 ordinal = 24
+start = 1997-07-07
+end = 1997-07-11
 place = { city = "Bologna", country = "IT" }
 mode = "in-person"
 url = "http://www.cs.unibo.it/icalp97/"
@@ -177,6 +243,8 @@ url = "http://www.cs.unibo.it/icalp97/"
 year = 1998
 status = "held"
 ordinal = 25
+start = 1998-07-13
+end = 1998-07-17
 place = { city = "Aalborg", country = "DK" }
 mode = "in-person"
 url = "http://www.cs.auc.dk/icalp98/"
@@ -185,6 +253,8 @@ url = "http://www.cs.auc.dk/icalp98/"
 year = 1999
 status = "held"
 ordinal = 26
+start = 1999-07-11
+end = 1999-07-15
 place = { city = "Prague", country = "CZ" }
 mode = "in-person"
 url = "http://www.uivt.cas.cz/ICALP99/"
@@ -193,6 +263,8 @@ url = "http://www.uivt.cas.cz/ICALP99/"
 year = 2000
 status = "held"
 ordinal = 27
+start = 2000-07-09
+end = 2000-07-15
 place = { city = "Geneva", country = "CH" }
 mode = "in-person"
 url = "http://cui.unige.ch/%7Eicalp/"
@@ -201,6 +273,8 @@ url = "http://cui.unige.ch/%7Eicalp/"
 year = 2001
 status = "held"
 ordinal = 28
+start = 2001-07-08
+end = 2001-07-12
 place = { city = "Heraklion", country = "GR" }
 mode = "in-person"
 url = "http://www.cti.gr/engl_v/news/sc_conf/icalp.html"
@@ -209,6 +283,8 @@ url = "http://www.cti.gr/engl_v/news/sc_conf/icalp.html"
 year = 2002
 status = "held"
 ordinal = 29
+start = 2002-07-08
+end = 2002-07-13
 place = { city = "Malaga", country = "ES" }
 mode = "in-person"
 url = "http://sirius.lcc.uma.es/ICALP2002/index.html"
@@ -217,6 +293,8 @@ url = "http://sirius.lcc.uma.es/ICALP2002/index.html"
 year = 2003
 status = "held"
 ordinal = 30
+start = 2003-06-30
+end = 2003-07-04
 place = { city = "Eindhoven", country = "NL" }
 mode = "in-person"
 url = "http://www.win.tue.nl/icalp2003/"
@@ -235,6 +313,8 @@ url = "http://www.math.utu.fi/projects/icalp04/"
 year = 2005
 status = "held"
 ordinal = 32
+start = 2005-07-11
+end = 2005-07-15
 place = { city = "Lisbon", country = "PT" }
 mode = "in-person"
 url = "http://icalp05.di.fct.unl.pt/"
@@ -243,6 +323,8 @@ url = "http://icalp05.di.fct.unl.pt/"
 year = 2006
 status = "held"
 ordinal = 33
+start = 2006-07-10
+end = 2006-07-14
 place = { city = "Venice", country = "IT" }
 mode = "in-person"
 url = "http://icalp06.dsi.unive.it/"
@@ -261,6 +343,8 @@ url = "http://icalp07.ii.uni.wroc.pl/"
 year = 2008
 status = "held"
 ordinal = 35
+start = 2008-07-07
+end = 2008-07-11
 place = { city = "Reykjavik", country = "IS" }
 mode = "in-person"
 url = "http://www.ru.is/icalp08/"
@@ -269,6 +353,8 @@ url = "http://www.ru.is/icalp08/"
 year = 2009
 status = "held"
 ordinal = 36
+start = 2009-07-05
+end = 2009-07-12
 place = { city = "Rhodes", country = "GR" }
 mode = "in-person"
 url = "http://icalp09.cti.gr/"
@@ -277,6 +363,8 @@ url = "http://icalp09.cti.gr/"
 year = 2010
 status = "held"
 ordinal = 37
+start = 2010-07-06
+end = 2010-07-10
 place = { city = "Bordeaux", country = "FR" }
 mode = "in-person"
 url = "http://icalp10.inria.fr/"
