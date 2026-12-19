@@ -17,85 +17,121 @@ The first symposium was held in Boston in 1973; there was none in 1974, and it h
 year = 1973
 status = "held"
 ordinal = 1
+start = 1973-10-01
+end = 1973-10-03
 place = { city = "Boston", country = "US" }
 mode = "in-person"
+url = "https://doi.org/10.1145/512927"
 
 [[event]]
 year = 1975
 status = "held"
 ordinal = 2
+start = 1975-01-20
+end = 1975-01-22
 place = { city = "Palo Alto", country = "US" }
 mode = "in-person"
+url = "https://doi.org/10.1145/512976"
 
 [[event]]
 year = 1976
 status = "held"
 ordinal = 3
+start = 1976-01-19
+end = 1976-01-21
 place = { city = "Atlanta", country = "US" }
 mode = "in-person"
+url = "https://doi.org/10.1145/800168"
 
 [[event]]
 year = 1977
 status = "held"
 ordinal = 4
+start = 1977-01-17
+end = 1977-01-19
 place = { city = "Los Angeles", country = "US" }
 mode = "in-person"
+url = "https://doi.org/10.1145/512950"
 
 [[event]]
 year = 1978
 status = "held"
 ordinal = 5
+start = 1978-01-23
+end = 1978-01-25
 place = { city = "Tucson", country = "US" }
 mode = "in-person"
+url = "https://doi.org/10.1145/512760"
 
 [[event]]
 year = 1979
 status = "held"
 ordinal = 6
+start = 1979-01-29
+end = 1979-01-31
 place = { city = "San Antonio", country = "US" }
 mode = "in-person"
+url = "https://doi.org/10.1145/567752"
 
 [[event]]
 year = 1980
 status = "held"
 ordinal = 7
+start = 1980-01-28
+end = 1980-01-30
 place = { city = "Las Vegas", country = "US" }
 mode = "in-person"
+url = "https://doi.org/10.1145/567446"
 
 [[event]]
 year = 1981
 status = "held"
 ordinal = 8
+start = 1981-01-26
+end = 1981-01-28
 place = { city = "Williamsburg", country = "US" }
 mode = "in-person"
+url = "https://doi.org/10.1145/567532"
 
 [[event]]
 year = 1982
 status = "held"
 ordinal = 9
+start = 1982-01-25
+end = 1982-01-27
 place = { city = "Albuquerque", country = "US" }
 mode = "in-person"
+url = "https://doi.org/10.1145/582153"
 
 [[event]]
 year = 1983
 status = "held"
 ordinal = 10
+start = 1983-01-24
+end = 1983-01-26
 place = { city = "Austin", country = "US" }
 mode = "in-person"
+url = "https://doi.org/10.1145/567067"
 
 [[event]]
 year = 1984
 status = "held"
 ordinal = 11
+start = 1984-01-15
+end = 1984-01-18
 place = { city = "Salt Lake City", country = "US" }
 mode = "in-person"
+url = "https://doi.org/10.1145/800017"
 
 [[event]]
 year = 1985
 status = "held"
 ordinal = 12
+start = 1985-01-14
+end = 1985-01-16
 place = { city = "New Orleans", country = "US" }
 mode = "in-person"
+url = "https://doi.org/10.1145/318593"
 
 [[event]]
 year = 1986
@@ -108,22 +144,31 @@ mode = "in-person"
 year = 1987
 status = "held"
 ordinal = 14
+start = 1987-01-21
+end = 1987-01-23
 place = { city = "Munich", country = "DE" }
 mode = "in-person"
+url = "https://doi.org/10.1145/41625"
 
 [[event]]
 year = 1988
 status = "held"
 ordinal = 15
+start = 1988-01-10
+end = 1988-01-13
 place = { city = "San Diego", country = "US" }
 mode = "in-person"
+url = "https://doi.org/10.1145/73560"
 
 [[event]]
 year = 1989
 status = "held"
 ordinal = 16
+start = 1989-01-11
+end = 1989-01-13
 place = { city = "Austin", country = "US" }
 mode = "in-person"
+url = "https://doi.org/10.1145/75277"
 
 [[event]]
 year = 1990
@@ -136,15 +181,21 @@ mode = "in-person"
 year = 1991
 status = "held"
 ordinal = 18
+start = 1991-01-21
+end = 1991-01-23
 place = { city = "Orlando", country = "US" }
 mode = "in-person"
+url = "https://doi.org/10.1145/99583"
 
 [[event]]
 year = 1992
 status = "held"
 ordinal = 19
+start = 1992-01-19
+end = 1992-01-22
 place = { city = "Albuquerque", country = "US" }
 mode = "in-person"
+url = "https://doi.org/10.1145/143165"
 
 [[event]]
 year = 1993
@@ -157,22 +208,31 @@ mode = "in-person"
 year = 1994
 status = "held"
 ordinal = 21
+start = 1994-01-16
+end = 1994-01-19
 place = { city = "Portland", country = "US" }
 mode = "in-person"
+url = "https://doi.org/10.1145/174675"
 
 [[event]]
 year = 1995
 status = "held"
 ordinal = 22
+start = 1995-01-23
+end = 1995-01-25
 place = { city = "San Francisco", country = "US" }
 mode = "in-person"
+url = "https://doi.org/10.1145/199448"
 
 [[event]]
 year = 1996
 status = "held"
 ordinal = 23
+start = 1996-01-21
+end = 1996-01-24
 place = { city = "St. Petersburg Beach", country = "US" }
 mode = "in-person"
+url = "https://doi.org/10.1145/237721"
 
 [[event]]
 year = 1997
@@ -188,8 +248,11 @@ url = "http://www.cs.umd.edu/~pugh/popl97/"
 year = 1998
 status = "held"
 ordinal = 25
+start = 1998-01-19
+end = 1998-01-21
 place = { city = "San Diego", country = "US" }
 mode = "in-person"
+url = "https://doi.org/10.1145/268946"
 
 [[event]]
 year = 1999
