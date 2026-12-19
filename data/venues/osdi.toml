@@ -194,6 +194,13 @@ end = 2024-07-12
 place = { city = "Santa Clara", country = "US" }
 mode = "in-person"
 url = "https://www.usenix.org/conference/osdi24"
+tags = ["operating-systems", "distributed-systems"]
+theme = """
+The 2024 programme, held jointly with USENIX ATC '24, opened with a joint keynote on the environmental cost of scaling AI. Its fifty-three papers were dominated by machine-learning systems: LLM serving (prefill/decode disaggregation, KV-cache management, LoRA and application-level scheduling), deep-learning compilers and parallelisation, and ML job scheduling at hyperscale. Memory tiering with CXL and far memory, cloud and datacentre operations, data management on disaggregated memory and new flash interfaces, and cloud security each had their own sessions.
+
+Verification had two sessions, formal verification (a verified security module for confidential VMs, the eBPF verifier, file systems, cluster controllers) and analysis of correctness (specification reliability, database logic bugs, off-CPU profiling), with several papers using Rust or Dafny-style tooling to check systems code.
+"""
+programme = { count = 54, source = "https://www.usenix.org/conference/osdi24/technical-sessions" }
 
 [[event]]
 year = 2025
