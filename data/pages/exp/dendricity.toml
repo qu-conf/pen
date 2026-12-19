@@ -2,3 +2,5 @@ schema = 1
 url = "https://arc.spin.systems/exp/2026/12/dendricity/"
 text = "github:appendens/exp@master:2026/12/dendricity.md"
 title = "Algebraic Characterization of Dendricity"
+mined = 2026-12-19
+mentions = []
