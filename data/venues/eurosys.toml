@@ -145,6 +145,9 @@ end = 2020-04-30
 place = { city = "Heraklion", country = "GR" }
 mode = "virtual"
 url = "https://2020.eurosys.org/"
+programme = { count = 43, source = "https://2020.eurosys.org/index.html@p=750.html" }
+tags = ["operating-systems", "distributed-systems", "high-performance-computing", "performance-analysis"]
+theme = """The 15th EuroSys, planned for Heraklion, was held online because of the COVID-19 pandemic, with short and long recorded talks, Slack channels per session and a Discord hallway track. Its 43 papers spanned kernels and verified schedulers (Ipanema), efficient and persistent-memory data structures and locks, trusted execution (Keystone, Autarky), storage and networking, and a strong cloud-and-machine-learning strand covering GPU cluster scheduling, autoscaling at Google and serverless fault tolerance. The programme was also notable for being the first of the series run as a fully virtual event, alongside workshops such as EuroDW, EuroSec, EdgeSys, PaPoC and SPMA."""
 
 [[event]]
 year = 2021
