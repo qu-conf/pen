@@ -1,0 +1,77 @@
+{"title": "Some Optimal Inapproximability Results", "authors": ["Johan Håstad"], "kind": "paper", "session": "Session 1A"}
+{"title": "A Complete Classification of the Approximability of Maximization Problems Derived from Boolean Constraint Satisfaction", "authors": ["Sanjeev Khanna", "Madhu Sudan", "David P. Williamson"], "kind": "paper", "session": "Session 1A"}
+{"title": "When Hamming Meets Euclid: The Approximability of Geometric TSP and MST", "authors": ["Luca Trevisan"], "kind": "paper", "session": "Session 1A"}
+{"title": "Approximate Complex Polynomial Evaluation in Near Constant Work per Point", "authors": ["John H. Reif"], "kind": "paper", "session": "Session 1B"}
+{"title": "Fast and Precise Computations of Discrete Fourier Transforms using Cyclotomic Integers", "authors": ["Joe Buhler", "Amin Shokrollahi", "Volker Stemann"], "kind": "paper", "session": "Session 1B"}
+{"title": "Quantum Computation of Fourier Transforms over Symmetric Groups", "authors": ["Robert Beals"], "kind": "paper", "session": "Session 1B"}
+{"title": "Efficient Algorithms for Comparing Unrooted Evolutionary Trees", "authors": ["Ming-Yang Kao", "Tak Wah Lam", "Teresa Przytycka", "Wing Kin Sung", "Hing Fung Ting"], "kind": "paper", "session": "Session 2A"}
+{"title": "Tree Pattern Matching and Subset Matching in Randomized O(n log^3m) Time", "authors": ["Richard Cole", "Ramesh Hariharan"], "kind": "paper", "session": "Session 2A"}
+{"title": "Randomized Omega (n^2) Lower Bound for Knapsack", "authors": ["Dima Grigoriev", "Marek Karpinski"], "kind": "paper", "session": "Session 2B"}
+{"title": "Exponential Lower Bounds for Depth 3 Boolean Circuits", "authors": ["Ramamohan Paturi", "Michael E. Saks", "Francis Zane"], "kind": "paper", "session": "Session 2B"}
+{"title": "Algorithmic Complexity in Coding Theory", "authors": ["Alexander Vardy"], "kind": "invited-talk"}
+{"title": "Approximating Total Flow Time on Parallel Machines", "authors": ["Stefano Leonardi", "Danny Raz"], "kind": "paper", "session": "Session 3A"}
+{"title": "Non-Clairvoyant Multiprocessor Scheduling of Jobs with Changing Execution Characteristics", "authors": ["Jeff Edmonds", "Donald D. Chinn", "Tim Brecht", "Xiaotie Deng"], "kind": "paper", "session": "Session 3A"}
+{"title": "Better Bounds for Online Scheduling", "authors": ["Susanne Albers"], "kind": "paper", "session": "Session 3A"}
+{"title": "Optimal Time-Critical Scheduling via Resource Augmentation", "authors": ["Cynthia Phillips", "Cliff Stein", "Eric Torng", "Joel Wein"], "kind": "paper", "session": "Session 3A"}
+{"title": "Practical Erasure-Resilient Codes", "authors": ["Michael Luby", "Michael Mitzenmacher", "Amin Shokrollahi", "Daniel Spielman", "Volker Stemann"], "kind": "paper", "session": "Session 3B"}
+{"title": "Spectral Techniques for Expander Codes", "authors": ["John Lafferty", "Daniel Rockmore"], "kind": "paper", "session": "Session 3B"}
+{"title": "Improved Padé Approximation Approach to Decoding Error-Correcting Codes", "authors": ["Victor Y. Pan"], "kind": "paper", "session": "Session 3B"}
+{"title": "Fault Tolerant Quantum Computation with Constant Error", "authors": ["Dorit Aharonov", "Michael Ben-Or"], "kind": "paper", "session": "Session 3B"}
+{"title": "On the Construction of Pseudo-Random Permutations: Luby-Rackoff Revisited", "authors": ["Moni Naor", "Omer Reingold"], "kind": "paper", "session": "Session 4A"}
+{"title": "Reducing Randomness via Irrational Numbers", "authors": ["Zhi-Zhong Chen", "Ming-Yang Kao"], "kind": "paper", "session": "Session 4A"}
+{"title": "Is There an Algebraic Proof for P not = NC?", "authors": ["Ketan Mulmuley"], "kind": "paper", "session": "Session 4A"}
+{"title": "P = BPP unless E has Sub-Exponential Circuits: Derandomizing the XOR Lemma", "authors": ["Russell Impagliazzo", "Avi Wigderson"], "kind": "paper", "session": "Session 4A"}
+{"title": "SL ⊆ L^(4/3)", "authors": ["Roy Armoni", "Amnon Ta-Shma", "Avi Wigderson", "Shiyu Zhou"], "kind": "paper", "session": "Session 4A"}
+{"title": "Using Random Sampling to Find Maximum Flows in Uncapacitated Undirected Graphs", "authors": ["David Karger"], "kind": "paper", "session": "Session 4B"}
+{"title": "Combinatorial Complexity of the Central Curve", "authors": ["Peter A. Beling", "Sushil Verma"], "kind": "paper", "session": "Session 4B"}
+{"title": "Approximation of k-Set Cover by Semi-Local Optimization", "authors": ["Rong-chii Duh", "Martin Fürer"], "kind": "paper", "session": "Session 4B"}
+{"title": "Approximation Algorithms for Facility Location Problems", "authors": ["David B. Shmoys", "Éva Tardos", "Karen Aardal"], "kind": "paper", "session": "Session 4B"}
+{"title": "Covering Points in the Plane by k-Tours: Towards a Polynomial Time Approximation Scheme for General k", "authors": ["Tetsuo Asano", "Naoki Katoh", "Hisao Tamaki", "Takeshi Tokuyama"], "kind": "paper", "session": "Session 4B"}
+{"title": "A Public-Key Cryptosystem with Worst-Case/Average-Case Equivalence", "authors": ["Miklos Ajtai", "Cynthia Dwork"], "kind": "paper", "session": "Session 5A"}
+{"title": "Private Information Storage", "authors": ["Rafail Ostrovsky", "Victor Shoup"], "kind": "paper", "session": "Session 5A"}
+{"title": "Computationally Private Information Retrieval", "authors": ["Benny Chor", "Niv Gilboa"], "kind": "paper", "session": "Session 5A"}
+{"title": "Approximating Hyper-Rectangles: Learning and Pseudo-Random Sets", "authors": ["Peter Auer", "Philip M. Long", "Aravind Srinivasan"], "kind": "paper", "session": "Session 5B"}
+{"title": "A Composition Theorem for Learning Algorithms with Applications to Geometric Concept Classes", "authors": ["Shai Ben-David", "Nader H. Bshouty", "Eyal Kushilevitz"], "kind": "paper", "session": "Session 5B"}
+{"title": "Theory and Applications of Predictors that Specialize", "authors": ["Yoav Freund", "Robert E. Schapire", "Yoram Singer", "Manfred K. Warmuth"], "kind": "paper", "session": "Session 5B"}
+{"title": "On-Line Algorithms for Steiner Tree Problems", "authors": ["Piotr Berman", "Chris Coulston"], "kind": "paper", "session": "Session 6A"}
+{"title": "Online Algorithms for Selective Multicast and Maximal Dense Trees", "authors": ["Baruch Awerbuch", "Tripurari Singh"], "kind": "paper", "session": "Session 6A"}
+{"title": "Direct Product Results and the GCD Problem, in Old and New Communication Models", "authors": ["Itzhak Parnafes", "Ran Raz", "Avi Wigderson"], "kind": "paper", "session": "Session 6B"}
+{"title": "The Linear-Array Problem in Communication Complexity Resolved", "authors": ["Martin Dietzfelbinger"], "kind": "paper", "session": "Session 6B"}
+{"title": "Paul Erdős (1913–1996): His Influence on the Theory of Computing", "authors": ["László Babai"], "kind": "invited-talk"}
+{"title": "Permanents, Pfaffian Orientations, and Even Directed Circuits", "authors": ["William McCuaig", "Neil Robertson", "Paul Seymour", "Robin Thomas"], "kind": "paper", "session": "Session 7A"}
+{"title": "Property Testing in Bounded Degree Graphs", "authors": ["Oded Goldreich", "Dana Ron"], "kind": "paper", "session": "Session 7A"}
+{"title": "Exploring Unknown Environments", "authors": ["Susanne Albers", "Monika Henzinger"], "kind": "paper", "session": "Session 7A"}
+{"title": "On Floorplans of Planar Graphs", "authors": ["Xin He"], "kind": "paper", "session": "Session 7A"}
+{"title": "Linear Zero-Knowledge—A Note on Efficient Zero-Knowledge Proofs and Arguments", "authors": ["Ronald Cramer", "Ivan Damgård"], "kind": "paper", "session": "Session 7B"}
+{"title": "Commodity-Based Cryptography", "authors": ["Donald Beaver"], "kind": "paper", "session": "Session 7B"}
+{"title": "Oblivious Data Structures: Applications to Cryptography", "authors": ["Daniele Micciancio"], "kind": "paper", "session": "Session 7B"}
+{"title": "Is Linear Hashing Good?", "authors": ["Noga Alon", "Martin Dietzfelbinger", "Peter Bro Miltersen", "Erez Petrank", "Gábor Tardos"], "kind": "paper", "session": "Session 7B"}
+{"title": "A Sub-Constant Error-Probability Low-Degree Test and a Sub-Constant Error-Probability PCP Characterization of NP", "authors": ["Ran Raz", "Shmuel Safra"], "kind": "paper", "session": "Session 8A"}
+{"title": "Improved Low Degree Testing and its Applications", "authors": ["Sanjeev Arora", "Madhu Sudan"], "kind": "paper", "session": "Session 8A"}
+{"title": "Probabilistically Checkable Proofs with Zero Knowledge", "authors": ["Joe Kilian", "Erez Petrank", "Gábor Tardos"], "kind": "paper", "session": "Session 8A"}
+{"title": "Making Games Short", "authors": ["Uri Feige", "Joe Kilian"], "kind": "paper", "session": "Session 8A"}
+{"title": "Improved Routing and Sorting on Multibutterflies", "authors": ["Bruce M. Maggs", "Berthold Vöcking"], "kind": "paper", "session": "Session 8B"}
+{"title": "Static and Dynamic Path Selection on Expander Graphs: A Random Walk Approach", "authors": ["Andrei Z. Broder", "Alan M. Frieze", "Eli Upfal"], "kind": "paper", "session": "Session 8B"}
+{"title": "On Sorting Strings in External Memory", "authors": ["Lars Arge", "Paolo Ferragina", "Roberto Grossi", "Jeffrey S. Vitter"], "kind": "paper", "session": "Session 8B"}
+{"title": "Pointer Jumping Requires Concurrent Read", "authors": ["Noam Nisan", "Ziv Bar-Yossef"], "kind": "paper", "session": "Session 8B"}
+{"title": "Lower Bounds for Distributed Coin Flipping and Randomized Consensus", "authors": ["James Aspnes"], "kind": "paper", "session": "Session 9A"}
+{"title": "Byzantine Quorum Systems", "authors": ["Dahlia Malkhi", "Michael Reiter"], "kind": "paper", "session": "Session 9A"}
+{"title": "All of Us Are Smarter Than Any of Us: More on the Robustness of the Consensus Hierarchy", "authors": ["Wai-Kau Lo", "Vassos Hadzilacos"], "kind": "paper", "session": "Session 9A"}
+{"title": "The Decidability of Distributed Decision Tasks", "authors": ["Maurice Herlihy", "Sergio Rajsbaum"], "kind": "paper", "session": "Session 9A"}
+{"title": "Two Algorithms for Nearest-Neighbor Search in High Dimensions", "authors": ["Jon M. Kleinberg"], "kind": "paper", "session": "Session 9B"}
+{"title": "Nearest Neighbor Queries in Metric Spaces", "authors": ["Kenneth L. Clarkson"], "kind": "paper", "session": "Session 9B"}
+{"title": "Locality-Preserving Hashing in Multidimensional Spaces", "authors": ["Piotr Indyk", "Rajeev Motwani", "Prabhakar Raghavan", "Santosh Vempala"], "kind": "paper", "session": "Session 9B"}
+{"title": "Incremental Clustering and Dynamic Information Retrieval", "authors": ["Moses Charikar", "Chandra Chekuri", "Tomas Feder", "Rajeev Motwani"], "kind": "paper", "session": "Session 9B"}
+{"title": "A Constant-Factor Approximation Algorithm for Packet Routing, and Balancing Local vs. Global Criteria", "authors": ["Aravind Srinivasan", "Chung-Piaw Teo"], "kind": "paper", "session": "Session 10A"}
+{"title": "Universal O(congestion+dilation+log^(1+ε) N) Local Control Packet Switching Algorithms", "authors": ["Rafail Ostrovsky", "Yuval Rabani"], "kind": "paper", "session": "Session 10A"}
+{"title": "Relieving Hot Spots on the World Wide Web", "authors": ["David Karger", "Eric Lehman", "Daniel Lewin", "Matt Levine", "Tom Leighton", "Rina Panigrahy"], "kind": "paper", "session": "Session 10A"}
+{"title": "Allocating Bandwidth for Bursty Connections", "authors": ["Jon Kleinberg", "Yuval Rabani", "Éva Tardos"], "kind": "paper", "session": "Session 10A"}
+{"title": "The Swendsen-Wang Process Does Not Always Mix Rapidly", "authors": ["Vivek K. Gore", "Mark R. Jerrum"], "kind": "paper", "session": "Session 10B"}
+{"title": "Approximately Counting up to Four", "authors": ["Michael Luby", "Eric Vigoda"], "kind": "paper", "session": "Session 10B"}
+{"title": "An Algorithm, Unbiased for User Impatience, for Exact Sampling via Markov Chains", "authors": ["James Fill"], "kind": "paper", "session": "Session 10B"}
+{"title": "Sampling Lattice Points", "authors": ["Ravi Kannan and Santosh Vempala"], "kind": "paper", "session": "Session 10B"}
+{"title": "Page Replacement with Multi-Size Pages and Applications to Web Caching", "authors": ["Sandy Irani"], "kind": "paper", "session": "Session 11A"}
+{"title": "A polylog(n)-Competitive Algorithm for Metrical Task Systems", "authors": ["Yair Bartal", "Avrim Blum", "Carl Burch", "Andrew Tomkins"], "kind": "paper", "session": "Session 11A"}
+{"title": "On ACC^0[p^k] Frege Proofs", "authors": ["Alexis Maciel", "Toniann Pitassi"], "kind": "paper", "session": "Session 11B"}
+{"title": "Reductions in Complexity Theory: An Isomorphism Theorem and a Gap Theorem", "authors": ["Manindra Agrawal", "Eric Allender", "Russell Impagliazzo", "Toniann Pitassi", "Steven Rudich"], "kind": "paper", "session": "Session 11B"}
+{"title": "Read-Once Branching Programs, Rectangular Proofs of the Pigeonhole Principle, and the Transversal Calculus", "authors": ["Alexander Razborov", "Avi Wigderson", "Andrew Yao"], "kind": "paper", "session": "Session 11B"}

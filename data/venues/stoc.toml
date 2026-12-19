@@ -302,6 +302,10 @@ end = 1997-05-06
 place = { city = "El Paso", country = "US" }
 mode = "in-person"
 url = "https://acm-stoc.org/stoc1997/"
+programme = { count = 77, source = "https://acm-stoc.org/stoc1997/program.tex" }
+theme = """
+The 29th STOC, in El Paso, ran three days (4 to 6 May 1997) after a Saturday-night reception, with 77 items: 75 papers in two parallel tracks (sessions 1A to 11B) and two plenary invited talks, by Alexander Vardy on algorithmic complexity in coding theory and László Babai on the influence of Paul Erdős (1913–1996) on the theory of computing. The papers cluster on hardness of approximation and probabilistically checkable proofs (Håstad, Raz–Safra, Arora–Sudan), cryptography and private information retrieval, derandomisation and pseudorandomness, coding theory, online and scheduling algorithms, nearest-neighbour search and routing, Markov-chain sampling, distributed computing, and proof and circuit complexity; quantum computation appears with Beals on Fourier transforms over symmetric groups and fault-tolerant quantum computation."""
+tags = ["algorithms", "computational-complexity", "theory-of-computation", "mathematics"]
 
 [[event]]
 year = 1998
