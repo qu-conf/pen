@@ -7,7 +7,7 @@ names = [
 ]
 homepage = "unknown"
 dblp = "conf/spire"
-frequency = "annual"
+frequency = "irregular"
 tags = ["algorithms", "data-compression", "information-retrieval"]
 overview = """
 SPIRE began as the South American Workshop on String Processing (WSP), held in Belo Horizonte, Brazil (1993), Valparaíso, Chile (1995), Recife, Brazil (1996) and Valparaíso again (1997); it did not meet in 1994. Starting in 1998, at Santa Cruz de la Sierra, Bolivia, the focus was broadened to include information retrieval, because of its growing relevance and its inter-relationship with string processing, and the workshop became the String Processing and Information Retrieval symposium; its stated goal is to cross-fertilise the two fields.
