@@ -240,15 +240,19 @@ def stage(s, docs, root, today=None):
     dump(docs / "data" / "progress.json", {"queue": q, "store": counts})
 
     (docs / "index.md").write_text(
-        front("Conference listings", "Conference and workshop listings, mined from Louis Maddox's reading, with full programmes.")
-        + "# Conference listings\n\n"
-        "Venues met in the course of research, each with every year it was held, its dates and place, "
-        "and its full programme: titles, authors, abstracts and links. The data is open in "
-        "[qu-conf/pen](https://github.com/qu-conf/pen).\n\n"
-        f"{counts['venues']} venues · {counts['events']} events · {counts['programme_items']} programme items\n\n"
-        "- [Venues](venues/index.md), A to Z\n- [Years](years/index.md)\n- [Tags](tags/index.md)\n"
-        "- [Progress](progress/index.md)\n\n"
-        f"For agents: [llms.txt]({SITE_URL}llms.txt), [llms-full.txt]({SITE_URL}llms-full.txt), and the whole store as JSON from [data/index.json]({SITE_URL}data/index.json).\n",
+        front("Listings", "Conferences and workshops met in Louis Maddox's reading: every year each "
+              "was held, with its dates, place and full programme.")
+        + "# Listings\n\n"
+        f'<p class="tally"><b>{counts["venues"]}</b> venues <b>{counts["events"]}</b> events '
+        f'<b>{counts["programme_items"]}</b> programme items</p>\n\n'
+        '<div class="doors" markdown>\n\n'
+        "[Venues<span>A to Z</span>](venues/index.md)\n"
+        "[Years<span>by date held</span>](years/index.md)\n"
+        "[Tags<span>by topic</span>](tags/index.md)\n\n"
+        "</div>\n\n"
+        f"[Progress](progress/index.md) · [llms.txt]({SITE_URL}llms.txt) · "
+        f"[JSON]({SITE_URL}data/index.json) · [Data on GitHub](https://github.com/qu-conf/pen)\n"
+        "{ .quiet }\n",
         encoding="utf-8")
     return venue_pages
 
@@ -315,8 +319,8 @@ site_description = "Conference and workshop listings with full programmes."
 site_url = "{site_url}"
 docs_dir = "docs"
 site_dir = "site"
-copyright = "conf.spin.systems · the data is in github.com/qu-conf/pen"
-extra_css = ["assets/site.css"]
+copyright = '<a href="https://conf.spin.systems/">conf.spin.systems</a> · <a href="https://github.com/qu-conf/pen">qu-conf/pen</a>'
+extra_css = ["assets/site.css?v={css_version}"]
 nav = [
   {{ "Home" = "index.md" }},
   {{ "Venues" = "venues/index.md" }},
@@ -328,6 +332,15 @@ nav = [
 [project.theme]
 font = false
 features = ["navigation.top", "toc.follow", "search.highlight"]
+
+[project.theme.palette]
+scheme = "default"
+primary = "custom"
+accent = "custom"
+
+[project.extra]
+homepage = "https://conf.spin.systems/"
+generator = false
 
 [project.markdown_extensions.toc]
 permalink = true
@@ -354,7 +367,7 @@ store is also available as JSON at {site_url}data/index.json.
 def config(venue_pages, site_url=SITE_URL):
     def entry(path, desc):
         return "  { " + json.dumps(path) + " = " + json.dumps(desc) + " },"
-    overview = [("index.md", "What the listings are and how to use them."),
+    overview = [("index.md", "The listings' home: counts, and the ways in."),
                 ("venues/index.md", "Every venue in the listings, A to Z."),
                 ("years/index.md", "Events by year."),
                 ("tags/index.md", "The closed vocabulary of topics used for discovery."),
@@ -362,4 +375,6 @@ def config(venue_pages, site_url=SITE_URL):
     sections = '"Overview" = [\n' + "\n".join(entry(*x) for x in overview) + "\n]\n"
     if venue_pages:
         sections += '"Venues" = [\n' + "\n".join(entry(*x) for x in venue_pages) + "\n]\n"
-    return CONFIG.format(site_url=site_url, sections=sections)
+    import hashlib
+    css = (Path(__file__).resolve().parent.parent / "site" / "assets" / "site.css").read_bytes()
+    return CONFIG.format(site_url=site_url, sections=sections, css_version=hashlib.sha256(css).hexdigest()[:8])

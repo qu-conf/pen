@@ -1,4 +1,73 @@
-/* conf⠶listings: dense tables, quiet details. */
+/* conf⠶listings: conf.spin.systems's green, dense tables, quiet details. */
+
+:root {
+  --md-primary-fg-color: #007559;
+  --md-primary-fg-color--light: #2b8f76;
+  --md-primary-fg-color--dark: #004232;
+  --md-primary-bg-color: #ffffff;
+  --md-accent-fg-color: #006994;
+  --md-typeset-a-color: #007559;
+}
+
 .md-typeset table:not([class]) { font-size: 0.72rem; }
 .md-typeset details { margin: 0.3em 0 0.6em; }
 .md-typeset ul li > p { margin: 0.15em 0; }
+
+/* the home page */
+
+.md-typeset .tally {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3em 1.6em;
+  color: var(--md-default-fg-color--light);
+  font-variant-numeric: tabular-nums;
+}
+
+.md-typeset .tally b {
+  color: var(--md-primary-fg-color--dark);
+  font-size: 1.6em;
+  font-weight: 600;
+  margin-right: 0.25em;
+}
+
+.md-typeset .doors > p {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.8rem;
+  margin: 1.6em 0;
+}
+
+.md-typeset .doors a {
+  display: block;
+  padding: 0.9rem 1rem 0.8rem;
+  border: 1px solid #b2d5cb;
+  border-radius: 0.6rem;
+  color: var(--md-primary-fg-color--dark);
+  font-size: 1.1rem;
+  font-weight: 600;
+  line-height: 1.3;
+  transition: border-color 0.15s, background-color 0.15s;
+}
+
+.md-typeset .doors a:hover,
+.md-typeset .doors a:focus-visible {
+  border-color: var(--md-primary-fg-color);
+  background-color: #f2f8f6;
+}
+
+.md-typeset .doors a span {
+  display: block;
+  font-size: 0.68rem;
+  font-weight: 400;
+  color: var(--md-default-fg-color--light);
+}
+
+.md-typeset .quiet {
+  font-size: 0.68rem;
+  color: var(--md-default-fg-color--light);
+}
+
+@media screen and (max-width: 30em) {
+  .md-typeset .doors > p { grid-template-columns: 1fr; }
+  .md-typeset .doors a { display: flex; align-items: baseline; justify-content: space-between; }
+}
