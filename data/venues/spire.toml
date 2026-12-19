@@ -1,0 +1,181 @@
+schema = 1
+id = "spire"
+kind = "symposium"
+names = [
+  { acronym = "WSP", name = "South American Workshop on String Processing", from = 1993, to = 1997 },
+  { acronym = "SPIRE", name = "String Processing and Information Retrieval Symposium", from = 1998 },
+]
+homepage = "unknown"
+dblp = "conf/spire"
+frequency = "annual"
+tags = ["algorithms", "data-compression", "information-retrieval"]
+overview = """
+SPIRE began as the South American Workshop on String Processing (WSP), held in Belo Horizonte, Brazil (1993), Valparaíso, Chile (1995), Recife, Brazil (1996) and Valparaíso again (1997); it did not meet in 1994. Starting in 1998, at Santa Cruz de la Sierra, Bolivia, the focus was broadened to include information retrieval, because of its growing relevance and its inter-relationship with string processing, and the workshop became the String Processing and Information Retrieval symposium; its stated goal is to cross-fertilise the two fields.
+
+After the 1990s it has met every year. From 1999 it left South America (Cancún), and from 2000 it alternated between Latin America and Europe, with exceptions such as Melbourne (2008), Jerusalem (2013), Beppu (2016) and Orlando (2020, held online). Its proceedings are published in Springer's Lecture Notes in Computer Science from 2002 (the IEEE Computer Society published earlier symposia such as 2001's). In practice the programme is dominated by string algorithms, text indexing and compressed data structures, with information retrieval, computational biology and related applications as the other strands.
+"""
+
+[[event]]
+year = 1993
+status = "held"
+ordinal = 1
+
+[[event]]
+year = 1995
+status = "held"
+ordinal = 2
+
+[[event]]
+year = 1996
+status = "held"
+ordinal = 3
+
+[[event]]
+year = 1997
+status = "held"
+ordinal = 4
+
+[[event]]
+year = 1998
+status = "held"
+ordinal = 5
+
+[[event]]
+year = 1999
+status = "held"
+ordinal = 6
+
+[[event]]
+year = 2000
+status = "held"
+ordinal = 7
+
+[[event]]
+year = 2001
+status = "held"
+ordinal = 8
+
+[[event]]
+year = 2002
+status = "held"
+ordinal = 9
+
+[[event]]
+year = 2003
+status = "held"
+ordinal = 10
+
+[[event]]
+year = 2004
+status = "held"
+ordinal = 11
+
+[[event]]
+year = 2005
+status = "held"
+ordinal = 12
+
+[[event]]
+year = 2006
+status = "held"
+ordinal = 13
+
+[[event]]
+year = 2007
+status = "held"
+ordinal = 14
+
+[[event]]
+year = 2008
+status = "held"
+ordinal = 15
+
+[[event]]
+year = 2009
+status = "held"
+ordinal = 16
+
+[[event]]
+year = 2010
+status = "held"
+ordinal = 17
+
+[[event]]
+year = 2011
+status = "held"
+ordinal = 18
+
+[[event]]
+year = 2012
+status = "held"
+ordinal = 19
+
+[[event]]
+year = 2013
+status = "held"
+ordinal = 20
+
+[[event]]
+year = 2014
+status = "held"
+ordinal = 21
+
+[[event]]
+year = 2015
+status = "held"
+ordinal = 22
+
+[[event]]
+year = 2016
+status = "held"
+ordinal = 23
+
+[[event]]
+year = 2017
+status = "held"
+ordinal = 24
+
+[[event]]
+year = 2018
+status = "held"
+ordinal = 25
+
+[[event]]
+year = 2019
+status = "held"
+ordinal = 26
+
+[[event]]
+year = 2020
+status = "held"
+ordinal = 27
+
+[[event]]
+year = 2021
+status = "held"
+ordinal = 28
+
+[[event]]
+year = 2022
+status = "held"
+ordinal = 29
+
+[[event]]
+year = 2023
+status = "held"
+ordinal = 30
+
+[[event]]
+year = 2024
+status = "held"
+ordinal = 31
+
+[[event]]
+year = 2025
+status = "held"
+ordinal = 32
+
+[[event]]
+year = 2026
+status = "held"
+ordinal = 33

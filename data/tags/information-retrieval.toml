@@ -1,0 +1,3 @@
+id = "information-retrieval"
+label = "Information retrieval"
+description = "Finding and ranking documents or records in response to queries: indexing and inverted files, retrieval models and ranking, query processing, web search, recommendation, evaluation of retrieval systems, and text mining aimed at search. Use for sessions whose subject is retrieval of information rather than the string algorithms beneath it."
