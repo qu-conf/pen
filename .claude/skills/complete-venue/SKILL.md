@@ -7,7 +7,7 @@ description: Use for a `venue:<id>` item in qu-conf/pen. Create or complete a ve
 
 The item's reason lists what is missing. Fill it from primary sources, read raw: the venue's
 and each event's own site, its dblp index (`dblp.org/db/conf/<key>/`, which lists every
-proceedings volume), the publisher's proceedings pages, and the steering committee's or
+proceedings volume; `dblp.org/search/venue/api` finds the key), the publisher's proceedings pages, and the steering committee's or
 society's history page. An encyclopaedia article is a lead to these, not a source of record.
 
 1. **The venue.** `kind`, every name it has carried with the years (`names`, oldest first; a

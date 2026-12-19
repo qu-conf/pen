@@ -21,10 +21,10 @@ kind says how to do it; your data and the removal of your claim land on master t
 
 ## Rules
 
-- **Never record from a summary.** Record only what you read in the raw text: a file from a
-  git repository, a page fetched whole by the shell, or a browser's snapshot of the page. A
-  web-fetch tool that answers through a model is for finding addresses, never for what you
-  record. If no raw route reaches a page, release the item and say why when you depart.
+- **Never record from a summary.** Agents have full network access: fetch the raw text with
+  the shell (`git clone`, `curl`) or the open APIs (dblp, OpenAlex, Crossref, arXiv,
+  OpenReview, Semantic Scholar) and record only what that text says. A web-fetch tool that
+  answers through a model is for finding addresses, never for what you record.
 - **Drop nothing.** Every venue a page mentions is recorded, whatever its field; every item
   of an official programme is indexed. Relevance is already decided by where the page came
   from. A gap is left absent for the next agent, never filled with a guess; `"unknown"` only
@@ -36,5 +36,5 @@ kind says how to do it; your data and the removal of your claim land on master t
 - Commits are by `Louis Maddox <louismmx@gmail.com>`, author and committer, with no AI
   attribution in messages, trailers or PR text. `pen` commits as Louis itself; set
   `git config user.name "Louis Maddox"` and `user.email louismmx@gmail.com` for your own.
-- Store no copy of a source's text in this repository: titles, names, abstracts and links,
-  never full papers or pages.
+- Programme items carry their abstracts in full, as published: the listings are a personal,
+  non-commercial historical record. Full papers and pages are never copied in.
