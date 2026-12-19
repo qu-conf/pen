@@ -5,7 +5,7 @@ names = [{ acronym = "POPL", name = "ACM SIGPLAN-SIGACT Symposium on Principles 
 organisers = ["ACM SIGPLAN", "ACM SIGACT"]
 homepage = "https://www.sigplan.org/Conferences/POPL/"
 dblp = "conf/popl"
-frequency = "annual"
+frequency = "irregular"
 tags = ["programming-languages", "automata-logic-semantics"]
 overview = """
 The Symposium on Principles of Programming Languages addresses fundamental principles and important innovations in the design, definition, analysis and implementation of programming languages, programming systems and programming interfaces. It is sponsored by ACM SIGPLAN and ACM SIGACT, is held in cooperation with SIGLOG, and is the leading theory-leaning venue of the programming-languages community.
@@ -139,6 +139,7 @@ status = "held"
 ordinal = 13
 place = { city = "St. Petersburg Beach", country = "US" }
 mode = "in-person"
+url = "https://doi.org/10.1145/512644"
 
 [[event]]
 year = 1987
@@ -176,6 +177,7 @@ status = "held"
 ordinal = 17
 place = { city = "San Francisco", country = "US" }
 mode = "in-person"
+url = "https://doi.org/10.1145/96709"
 
 [[event]]
 year = 1991
@@ -203,6 +205,7 @@ status = "held"
 ordinal = 20
 place = { city = "Charleston", country = "US" }
 mode = "in-person"
+url = "https://doi.org/10.1145/158511"
 
 [[event]]
 year = 1994
@@ -270,6 +273,7 @@ status = "held"
 ordinal = 27
 place = { city = "Boston", country = "US" }
 mode = "in-person"
+url = "https://doi.org/10.1145/325694"
 
 [[event]]
 year = 2001
@@ -277,6 +281,7 @@ status = "held"
 ordinal = 28
 place = { city = "London", country = "GB" }
 mode = "in-person"
+url = "https://doi.org/10.1145/360204"
 
 [[event]]
 year = 2002
@@ -284,6 +289,7 @@ status = "held"
 ordinal = 29
 place = { city = "Portland", country = "US" }
 mode = "in-person"
+url = "https://doi.org/10.1145/503272"
 
 [[event]]
 year = 2003
@@ -291,6 +297,7 @@ status = "held"
 ordinal = 30
 place = { city = "New Orleans", country = "US" }
 mode = "in-person"
+url = "https://doi.org/10.1145/604131"
 
 [[event]]
 year = 2004
@@ -358,6 +365,7 @@ status = "held"
 ordinal = 37
 place = { city = "Madrid", country = "ES" }
 mode = "in-person"
+url = "https://doi.org/10.1145/1706299"
 
 [[event]]
 year = 2011
@@ -365,6 +373,7 @@ status = "held"
 ordinal = 38
 place = { city = "Austin", country = "US" }
 mode = "in-person"
+url = "https://doi.org/10.1145/1926385"
 
 [[event]]
 year = 2012
@@ -372,6 +381,7 @@ status = "held"
 ordinal = 39
 place = { city = "Philadelphia", country = "US" }
 mode = "in-person"
+url = "https://doi.org/10.1145/2103656"
 
 [[event]]
 year = 2013
