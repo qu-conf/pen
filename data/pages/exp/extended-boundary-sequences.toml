@@ -2,3 +2,5 @@ schema = 1
 url = "https://arc.spin.systems/exp/2026/12/extended-boundary-sequences/"
 text = "github:appendens/exp@master:2026/12/extended-boundary-sequences.md"
 title = "On Extended Boundary Sequences of Morphic and Sturmian Words"
+mined = 2026-12-19
+mentions = ["mfcs/2022"]
