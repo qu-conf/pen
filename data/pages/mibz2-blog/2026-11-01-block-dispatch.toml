@@ -1,0 +1,4 @@
+schema = 1
+url = "https://lmmx.github.io/mibz2/blog/2026-11-01-block-dispatch/"
+text = "github:lmmx/mibz2@master:docs/site/blog/2026-11-01-block-dispatch.md"
+title = "Block dispatch in mibz2: mutexes, futexes and the scheduler"

@@ -1,0 +1,4 @@
+schema = 1
+url = "https://lmmx.github.io/mibz2/blog/2026-11-21-fast-alone-slow-in-a-crowd/"
+text = "github:lmmx/mibz2@master:docs/site/blog/2026-11-21-fast-alone-slow-in-a-crowd.md"
+title = "Fast alone, slow in a crowd: which speed-ups survive many cores"

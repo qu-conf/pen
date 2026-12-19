@@ -1,0 +1,4 @@
+schema = 1
+url = "https://lmmx.github.io/mibz2/blog/2026-11-07-why-mibz2-stops-scaling/"
+text = "github:lmmx/mibz2@master:docs/site/blog/2026-11-07-why-mibz2-stops-scaling.md"
+title = "Why mibz2 stops scaling at eight threads, and why three teams help"

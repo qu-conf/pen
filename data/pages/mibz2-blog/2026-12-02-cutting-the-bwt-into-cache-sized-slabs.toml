@@ -1,0 +1,4 @@
+schema = 1
+url = "https://lmmx.github.io/mibz2/blog/2026-12-02-cutting-the-bwt-into-cache-sized-slabs/"
+text = "github:lmmx/mibz2@master:docs/site/blog/2026-12-02-cutting-the-bwt-into-cache-sized-slabs.md"
+title = "Cutting the BWT into cache-sized slabs, exactly and in near-linear time"

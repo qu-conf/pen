@@ -1,0 +1,4 @@
+schema = 1
+url = "https://lmmx.github.io/mibz2/blog/2026-11-01-inverse-bwt-memory-interference/"
+text = "github:lmmx/mibz2@master:docs/site/blog/2026-11-01-inverse-bwt-memory-interference.md"
+title = "Investigating inverse-BWT memory interference in mibz2"

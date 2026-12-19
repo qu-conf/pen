@@ -1,0 +1,4 @@
+schema = 1
+url = "https://lmmx.github.io/mibz2/blog/2026-11-08-bwt-runs-from-mtf-codes/"
+text = "github:lmmx/mibz2@master:docs/site/blog/2026-11-08-bwt-runs-from-mtf-codes.md"
+title = "Reading the BWT's runs off bzip2's move-to-front codes"

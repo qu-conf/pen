@@ -1,0 +1,4 @@
+schema = 1
+url = "https://lmmx.github.io/mibz2/blog/2026-11-17-modelling-the-cache-to-rightsize-workers-notes/"
+text = "github:lmmx/mibz2@master:docs/site/blog/2026-11-17-modelling-the-cache-to-rightsize-workers-notes.md"
+title = "Technical notes: modelling the cache to rightsize workers"
