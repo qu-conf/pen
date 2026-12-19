@@ -2,3 +2,5 @@ schema = 1
 url = "https://arc.spin.systems/exp/2026/12/quantifying-noninvertibility/"
 text = "github:appendens/exp@master:2026/12/quantifying-noninvertibility.md"
 title = "Quantifying Noninvertibility in Discrete Dynamical Systems"
+mined = 2026-12-19
+mentions = []
