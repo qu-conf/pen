@@ -2,3 +2,5 @@ schema = 1
 url = "https://lmmx.github.io/mibz2/blog/2026-11-21-a-memory-gain-is-a-gain/"
 text = "github:lmmx/mibz2@master:docs/site/blog/2026-11-21-a-memory-gain-is-a-gain.md"
 title = "Admitting dense blocks to the Open kernel: 29% less peak memory"
+mentions = []
+mined = 2026-12-19
