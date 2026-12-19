@@ -513,6 +513,9 @@ place = { city = "Los Angeles", country = "US" }
 mode = "in-person"
 url = "https://acm-stoc.org/stoc2018/"
 programme = { count = 127, source = "https://acm-stoc.org/stoc2018/stocprogram.html" }
+theme = """
+The 50th STOC, in Los Angeles, was run as TheoryFest, a five-day event wrapped around the symposium: 111 accepted papers in three parallel tracks (sessions 1A to 8C) with every paper also shown at an evening poster session, three parallel tutorials on dynamic graph algorithms (Henzinger), program obfuscation (Vaikuntanathan) and quantum complexity and cryptography (Vazirani), keynotes by Candès on replicability and false discovery control, Dwork on algorithmic fairness and Olshausen on perception in brains and machines, and a day of plenary short talks in which authors presented recent work from other venues (SIGCOMM, NIPS, ICML, QIP, LICS, PODS, Science). The new format brought in learning, networking and neuroscience beside the core theory programme. The STOC best paper was the constant-factor approximation for asymmetric TSP (Svensson, Tarnawski, Végh) and the Danny Lewin best student paper went to Schild's almost-linear time uniform random spanning tree algorithm. The 50th-anniversary business meeting celebrated STOC and SIGACT, and Friday was given to workshops."""
+tags = ["algorithms", "computational-complexity", "theory-of-computation", "mathematics"]
 
 [[event]]
 year = 2019
