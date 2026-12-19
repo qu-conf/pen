@@ -5,7 +5,7 @@ names = [{ acronym = "ISSTA", name = "International Symposium on Software Testin
 organisers = ["ACM SIGSOFT"]
 homepage = "https://www.issta.org/"
 dblp = "conf/issta"
-frequency = "annual"
+frequency = "irregular"
 tags = ["software-testing", "programming-languages"]
 overview = """
 The International Symposium on Software Testing and Analysis is the ACM SIGSOFT symposium on software testing and analysis. Its own pages describe it as the leading research symposium in the field, bringing together academics, industrial researchers and practitioners to exchange ideas, problems and experience on how to analyze and test software systems.
@@ -17,6 +17,7 @@ Its proceedings run from 1993, when it met roughly every two years (1993, 1994, 
 year = 1993
 status = "held"
 place = { city = "Cambridge", country = "US" }
+mode = "in-person"
 
 [[event]]
 year = 1994
@@ -24,16 +25,19 @@ status = "held"
 start = 1994-08-17
 end = 1994-08-19
 place = { city = "Seattle", country = "US" }
+mode = "in-person"
 
 [[event]]
 year = 1996
 status = "held"
 place = { city = "San Diego", country = "US" }
+mode = "in-person"
 
 [[event]]
 year = 1998
 status = "held"
 place = { city = "Clearwater Beach", country = "US" }
+mode = "in-person"
 
 [[event]]
 year = 2000
@@ -48,21 +52,25 @@ url = "https://faculty.cc.gatech.edu/~harrold/issta00/"
 year = 2002
 status = "held"
 place = { city = "Rome", country = "IT" }
+mode = "in-person"
 
 [[event]]
 year = 2004
 status = "held"
 place = { city = "Boston", country = "US" }
+mode = "in-person"
 
 [[event]]
 year = 2006
 status = "held"
 place = { city = "Portland", country = "US" }
+mode = "in-person"
 
 [[event]]
 year = 2007
 status = "held"
 place = { city = "London", country = "GB" }
+mode = "in-person"
 
 [[event]]
 year = 2008
@@ -78,12 +86,14 @@ year = 2009
 status = "held"
 ordinal = 18
 place = { city = "Chicago", country = "US" }
+mode = "in-person"
 
 [[event]]
 year = 2010
 status = "held"
 ordinal = 19
 place = { city = "Trento", country = "IT" }
+mode = "in-person"
 
 [[event]]
 year = 2011
@@ -140,6 +150,7 @@ year = 2016
 status = "held"
 ordinal = 25
 place = { city = "Saarbrücken", country = "DE" }
+mode = "in-person"
 
 [[event]]
 year = 2017
