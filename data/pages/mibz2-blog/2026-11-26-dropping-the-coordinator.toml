@@ -2,3 +2,5 @@ schema = 1
 url = "https://lmmx.github.io/mibz2/blog/2026-11-26-dropping-the-coordinator/"
 text = "github:lmmx/mibz2@master:docs/site/blog/2026-11-26-dropping-the-coordinator.md"
 title = "Dropping the coordinator: atomic file locks on a measured frontier"
+mentions = []
+mined = 2026-12-19
