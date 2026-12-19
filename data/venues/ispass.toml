@@ -113,6 +113,11 @@ end = 2010-03-30
 place = { city = "White Plains", country = "US" }
 mode = "in-person"
 url = "https://ispass.org/ispass2010/"
+programme = { count = 32, source = "https://ispass.org/ispass2010/program.htm" }
+tags = ["computer-architecture", "performance-analysis", "operating-systems", "high-performance-computing"]
+theme = """
+The 2010 programme ran over three days: two full-day tutorials on Sunday (RAMP FPGA-based simulators; Intel Core i7 and Xeon 5500 microarchitecture and performance analysis), then two days of six paper sessions (interactive workloads, performance modelling methodologies, memory in multicores, performance analysis in servers and datacenters, tools, and microarchitecture analysis) with a reception and poster session. The two keynotes were Nick Mitchell (IBM) on how small constant-factor inefficiencies pile up in layered Java applications, and David Shaw (D. E. Shaw Research) on the Anton special-purpose machine for molecular dynamics simulation. Recurring themes were multicore memory behaviour (NUMA, cache contention, transactional memory), profiling and binary instrumentation tools, and early GPU characterization.
+"""
 
 [[event]]
 year = 2011
