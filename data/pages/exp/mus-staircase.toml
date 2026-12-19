@@ -2,3 +2,5 @@ schema = 1
 url = "https://arc.spin.systems/exp/2026/12/mus-staircase/"
 text = "github:appendens/exp@master:2026/12/mus-staircase.md"
 title = "Monotone Enumeration of Minimal Unique Substrings in Compressed Space"
+mined = 2026-12-19
+mentions = []
