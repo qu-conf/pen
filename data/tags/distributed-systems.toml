@@ -1,0 +1,3 @@
+id = "distributed-systems"
+label = "Distributed systems"
+description = "Sessions on systems built from many cooperating machines: replication, consistency, storage, cloud and datacenter infrastructure, fault tolerance and scheduling."
