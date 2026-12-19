@@ -502,6 +502,13 @@ end = 2024-01-20
 place = { city = "London", country = "GB" }
 mode = "hybrid"
 url = "https://popl24.sigplan.org/"
+tags = ["programming-languages", "automata-logic-semantics", "theory-of-computation"]
+theme = """
+The 2024 research programme, held at the Institution of Engineering and Technology in London, had two keynotes (Azadeh Farzan on commutativity as a basis for proof search in automated verification; Martin Odersky on the network as the computer, from a programming-language perspective), ninety-four accepted papers, and two TOPLAS journal-first talks. Nine papers received Distinguished Paper awards. Sessions were organised by technique: type systems (three type sessions plus type theory and gradual typing), effect handlers and higher-order effectful programs, separation logic and weak memory, concurrency and parallelism, program synthesis, probabilistic programming, quantum computing, domain-specific languages, program analysis and mechanized proofs, with automata and complexity, algorithmic verification and a session on machine and automata learning.
+
+Beyond papers, the programme included the SIGPLAN awards, PC chair's report and business meeting, and an extraordinary meeting in which the publicity chairs reflected on the peer-review process.
+"""
+programme = { count = 99, source = "https://popl24.sigplan.org/track/POPL-2024-popl-research-papers" }
 
 [[event]]
 year = 2025
