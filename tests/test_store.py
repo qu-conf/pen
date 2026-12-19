@@ -37,7 +37,8 @@ class StoreTests(unittest.TestCase):
         self.assertEqual(errors, [])
         why = {i.id: i.why for i in queue.items(s)}["programme:tconf/2022"]
         self.assertIn("theme and tags", why)
-        v.write_text(v.read_text() + 'theme = "Unrecorded."\ntags = []\n')
+        v.write_text(v.read_text() + 'theme = "Unrecorded."\ntags = []\nstart = "unknown"\nend = "unknown"\n'
+                     'place = "unknown"\nmode = "unknown"\nurl = "unknown"\n')
         s, errors = self.load()
         self.assertEqual(errors, [])
         self.assertNotIn("programme:tconf/2022", {i.id for i in queue.items(s)})
@@ -76,8 +77,18 @@ class StoreTests(unittest.TestCase):
         self.assertIn("years missing: 2021", got["venue:tconf"].why)
         self.assertEqual(got["programme:tconf/2020"].why, "2 of 3 items indexed")
         self.assertIn("programme:tconf/2022", got)              # held, no count yet
-        kinds = [i.kind for i in queue.items(s)]
-        self.assertEqual(kinds, sorted(kinds, key=queue.KINDS.index))
+        order = [i.id for i in queue.items(s)]
+        # a venue missing events comes before programmes; programmes before venue details
+        self.assertLess(order.index("venue:tconf"), order.index("programme:tconf/2020"))
+        self.assertLess(order.index("venue:other"), order.index("programme:tconf/2020"))
+        self.assertIn("event details missing: start, end, place, mode, url", got["programme:tconf/2022"].why)
+
+    def test_programmes_come_before_venue_details(self):
+        s, _ = self.load()
+        order = [i.id for i in queue.items(s)]
+        self.assertNotIn("events", {i.id: i for i in queue.items(s)}["venue:tws"].why)
+        self.assertGreater(order.index("venue:tws"), order.index("programme:tconf/2020"))
+        self.assertGreater(order.index("venue:tws"), order.index("programme:tws/2022"))
 
     def test_filling_data_empties_the_queue_entry(self):
         p = self.root / "data/programmes/tconf/2020/main.jsonl"
