@@ -2,3 +2,5 @@ schema = 1
 url = "https://lmmx.github.io/mibz2/blog/2026-11-22-two-centuries-of-tools/"
 text = "github:lmmx/mibz2@master:docs/site/blog/2026-11-22-two-centuries-of-tools.md"
 title = "Two centuries of tools: a claimed Riemann proof's toolkit, and our search"
+mentions = ["stoc/2018"]
+mined = 2026-12-19
