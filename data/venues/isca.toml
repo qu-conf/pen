@@ -430,6 +430,8 @@ url = "https://www.iscaconf.org/isca2021/"
 year = 2022
 status = "held"
 ordinal = 49
+start = 2022-06-18
+end = 2022-06-22
 place = { city = "New York", country = "US" }
 url = "https://www.iscaconf.org/isca2022/"
 
