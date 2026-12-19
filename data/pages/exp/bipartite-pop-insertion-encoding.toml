@@ -2,3 +2,5 @@ schema = 1
 url = "https://arc.spin.systems/exp/2026/12/bipartite-pop-insertion-encoding/"
 text = "github:appendens/exp@master:2026/12/bipartite-pop-insertion-encoding.md"
 title = "Permutations Avoiding Bipartite Partially Ordered Patterns Have a Regular Insertion Encoding"
+mined = 2026-12-19
+mentions = []
