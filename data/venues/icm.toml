@@ -97,6 +97,8 @@ url = "unknown"
 year = 1932
 status = "held"
 ordinal = 9
+start = 1932-09-04
+end = 1932-09-12
 place = { city = "Zurich", country = "CH" }
 mode = "in-person"
 url = "unknown"
@@ -105,6 +107,8 @@ url = "unknown"
 year = 1936
 status = "held"
 ordinal = 10
+start = 1936-07-13
+end = 1936-07-18
 place = { city = "Oslo", country = "NO" }
 mode = "in-person"
 url = "unknown"
@@ -113,6 +117,8 @@ url = "unknown"
 year = 1950
 status = "held"
 ordinal = 11
+start = 1950-08-30
+end = 1950-09-06
 place = { city = "Cambridge", country = "US" }
 mode = "in-person"
 url = "unknown"
@@ -171,6 +177,8 @@ url = "unknown"
 year = 1974
 status = "held"
 ordinal = 17
+start = 1974-08-21
+end = 1974-08-29
 place = { city = "Vancouver", country = "CA" }
 mode = "in-person"
 url = "unknown"
@@ -179,6 +187,8 @@ url = "unknown"
 year = 1978
 status = "held"
 ordinal = 18
+start = 1978-08-15
+end = 1978-08-23
 place = { city = "Helsinki", country = "FI" }
 mode = "in-person"
 url = "unknown"
@@ -257,6 +267,8 @@ url = "https://www.mathunion.org/fileadmin/IMU/ICM2006/offline/icm2006.mathunion
 year = 2010
 status = "held"
 ordinal = 26
+start = 2010-08-19
+end = 2010-08-27
 place = { city = "Hyderabad", country = "IN" }
 mode = "in-person"
 url = "https://www.mathunion.org/fileadmin/IMU/ICM2010/offline/www.icm2010.in/index.html"
@@ -275,6 +287,8 @@ url = "https://www.mathunion.org/fileadmin/IMU/ICM2014/offline/index.html"
 year = 2018
 status = "held"
 ordinal = 28
+start = 2018-08-01
+end = 2018-08-09
 place = { city = "Rio de Janeiro", country = "BR" }
 mode = "in-person"
 url = "https://www.mathunion.org/fileadmin/IMU/ICM2018/static_site/portal/main.html"
@@ -285,6 +299,7 @@ status = "held"
 ordinal = 29
 start = 2022-07-06
 end = 2022-07-14
+place = "unknown"
 mode = "virtual"
 url = "https://www.mathunion.org/icm/icm-2022"
 
@@ -302,3 +317,4 @@ url = "https://www.icm2026.org/"
 year = 2030
 status = "planned"
 place = { city = "Glasgow", country = "GB" }
+url = "https://icm2030.kenes.com"
