@@ -2,3 +2,5 @@ schema = 1
 url = "https://lmmx.github.io/mibz2/blog/2026-11-19-open-returns/"
 text = "github:lmmx/mibz2@master:docs/site/blog/2026-11-19-open-returns.md"
 title = "Open Returns: decoding a block from a tenth of its rows"
+mined = 2026-12-19
+mentions = []
