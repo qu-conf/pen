@@ -482,6 +482,7 @@ end = 2022-01-28
 place = { city = "Philadelphia", country = "US" }
 mode = "hybrid"
 url = "https://popl22.sigplan.org/"
+programme = { count = 71, source = "https://popl22.sigplan.org/track/POPL-2022-popl-research-papers" }
 
 [[event]]
 year = 2023
