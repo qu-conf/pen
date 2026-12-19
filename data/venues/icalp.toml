@@ -492,6 +492,7 @@ end = 2021-07-16
 place = { city = "Glasgow", country = "GB" }
 mode = "virtual"
 url = "http://easyconferences.eu/icalp2021/"
+programme = "unknown"
 
 [[event]]
 year = 2022
