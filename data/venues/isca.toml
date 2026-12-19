@@ -3,10 +3,10 @@ id = "isca"
 kind = "conference"
 organisers = ["ACM SIGARCH", "IEEE-CS TCCA"]
 homepage = "https://www.iscaconf.org/"
-frequency = "annual"
+frequency = "irregular"
 tags = ["computer-architecture"]
 overview = """
-The International Symposium on Computer Architecture is the long-running flagship conference of computer architecture research, sponsored by ACM SIGARCH and the IEEE Computer Society's Technical Committee on Computer Architecture. The first symposium was held in December 1973 and, after the second in January 1975, it has met every year; the ordinal of each edition is its year minus 1973.
+The International Symposium on Computer Architecture is the long-running flagship conference of computer architecture research, sponsored by ACM SIGARCH and the IEEE Computer Society's Technical Committee on Computer Architecture. The first symposium was held in December 1973 and, after the second in January 1975 (no symposium was held in 1974), it has met every year; the ordinal of each edition is its year minus 1973.
 
 Its scope is the design and evaluation of computing hardware: processor microarchitecture, memory hierarchies, multiprocessors, accelerators, interconnects, and the power, reliability and simulation methods around them. The word "International" entered the title with the tenth symposium (Stockholm, 1983). Proceedings have been published by the ACM and the IEEE Computer Society, and from 2014 the IEEE edition is titled "ACM/IEEE".
 """
