@@ -2,3 +2,5 @@ schema = 1
 url = "https://lmmx.github.io/mibz2/blog/2026-12-06-derived-bwts-compose/"
 text = "github:lmmx/mibz2@master:docs/site/blog/2026-12-06-derived-bwts-compose.md"
 title = "Derived BWTs compose into a tree of contexts"
+mentions = []
+mined = 2026-12-19
