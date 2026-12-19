@@ -254,6 +254,7 @@ end = 2026-06-24
 place = { city = "Copenhagen", country = "DK" }
 mode = "in-person"
 url = "https://sea2026.github.io/"
+programme = { count = 31, source = "https://sea2026.github.io/schedule" }
 
 [[event]]
 year = 2027
