@@ -1,0 +1,263 @@
+schema = 1
+id = "stacs"
+kind = "symposium"
+names = [{ acronym = "STACS", name = "Symposium on Theoretical Aspects of Computer Science", from = 1984 }]
+organisers = ["STACS Steering Committee"]
+homepage = "https://www.stacs-conf.org/"
+dblp = "conf/stacs"
+frequency = "annual"
+tags = ["algorithms", "automata-logic-semantics", "computational-complexity", "theory-of-computation"]
+overview = """
+STACS, the Symposium on Theoretical Aspects of Computer Science, has met every year since 1984, alternately in Germany and France, and is dedicated to theoretical computer science in all its aspects. The first meeting was in Paris in 1984. Proceedings appeared in Springer's Lecture Notes in Computer Science from 1984 to 2007 and, since 2008, electronically in the open-access LIPIcs series of Schloss Dagstuhl. The refereeing process has had a rebuttal phase since 2016 and has been double blind since 2020.
+
+From 2023 the symposium has two tracks. Track A covers algorithms and data structures (parallel, distributed, approximation, parameterised and randomised algorithms, computational geometry, cryptography, quantum algorithms, algorithmic game theory) and complexity. Track B covers automata and formal languages (games, algebraic and categorical methods, coding theory, models of computation, computability) and logic in computer science (finite model theory, database theory, semantics, type systems, verification, rewriting, learning theory). STACS joined SafeToC in 2024.
+"""
+
+[[event]]
+year = 1984
+status = "held"
+ordinal = 1
+
+[[event]]
+year = 1985
+status = "held"
+ordinal = 2
+
+[[event]]
+year = 1986
+status = "held"
+ordinal = 3
+
+[[event]]
+year = 1987
+status = "held"
+ordinal = 4
+
+[[event]]
+year = 1988
+status = "held"
+ordinal = 5
+
+[[event]]
+year = 1989
+status = "held"
+ordinal = 6
+
+[[event]]
+year = 1990
+status = "held"
+ordinal = 7
+
+[[event]]
+year = 1991
+status = "held"
+ordinal = 8
+
+[[event]]
+year = 1992
+status = "held"
+ordinal = 9
+
+[[event]]
+year = 1993
+status = "held"
+ordinal = 10
+
+[[event]]
+year = 1994
+status = "held"
+ordinal = 11
+
+[[event]]
+year = 1995
+status = "held"
+ordinal = 12
+url = "http://www14.in.tum.de/konferenzen/STACS95/"
+
+[[event]]
+year = 1996
+status = "held"
+ordinal = 13
+
+[[event]]
+year = 1997
+status = "held"
+ordinal = 14
+url = "http://www.tcs.uni-luebeck.de/sonderseiten/veranstaltungen/stacs1997/"
+
+[[event]]
+year = 1998
+status = "held"
+ordinal = 15
+
+[[event]]
+year = 1999
+status = "held"
+ordinal = 16
+url = "http://stacs.uni-trier.de/STACS99/"
+
+[[event]]
+year = 2000
+status = "held"
+ordinal = 17
+
+[[event]]
+year = 2001
+status = "held"
+ordinal = 18
+
+[[event]]
+year = 2002
+status = "held"
+ordinal = 19
+url = "http://www-sop.inria.fr/mascotte/stacs2002/"
+
+[[event]]
+year = 2003
+status = "held"
+ordinal = 20
+url = "http://www.inf.fu-berlin.de/~stacs03/"
+
+[[event]]
+year = 2004
+status = "held"
+ordinal = 21
+url = "http://www2.lirmm.fr/stacs2004/"
+
+[[event]]
+year = 2005
+status = "held"
+ordinal = 22
+url = "http://stacs05.fmi.uni-stuttgart.de/"
+
+[[event]]
+year = 2006
+status = "held"
+ordinal = 23
+url = "http://www.lif.univ-mrs.fr/STACS06/"
+
+[[event]]
+year = 2007
+status = "held"
+ordinal = 24
+url = "http://www.automata.rwth-aachen.de/stacs07/"
+
+[[event]]
+year = 2008
+status = "held"
+ordinal = 25
+url = "http://stacs08.labri.fr/"
+
+[[event]]
+year = 2009
+status = "held"
+ordinal = 26
+url = "http://stacs2009.informatik.uni-freiburg.de/"
+
+[[event]]
+year = 2010
+status = "held"
+ordinal = 27
+url = "http://stacs.loria.fr/"
+
+[[event]]
+year = 2011
+status = "held"
+ordinal = 28
+url = "http://www.stacs2011.de/"
+
+[[event]]
+year = 2012
+status = "held"
+ordinal = 29
+url = "https://sites.google.com/site/stacs2012/"
+
+[[event]]
+year = 2013
+status = "held"
+ordinal = 30
+url = "http://www.stacs2013.uni-kiel.de/"
+
+[[event]]
+year = 2014
+status = "held"
+ordinal = 31
+url = "http://stacs2014.sciencesconf.org/"
+
+[[event]]
+year = 2015
+status = "held"
+ordinal = 32
+url = "http://www14.in.tum.de/konferenzen/STACS2015/"
+
+[[event]]
+year = 2016
+status = "held"
+ordinal = 33
+url = "http://www.univ-orleans.fr/lifo/events/STACS2016/"
+
+[[event]]
+year = 2017
+status = "held"
+ordinal = 34
+url = "https://stacs2017.thi.uni-hannover.de"
+
+[[event]]
+year = 2018
+status = "held"
+ordinal = 35
+url = "https://stacs2018.sciencesconf.org"
+
+[[event]]
+year = 2019
+status = "held"
+ordinal = 36
+url = "https://stacs2019.akt.tu-berlin.de/"
+
+[[event]]
+year = 2020
+status = "held"
+ordinal = 37
+url = "https://stacs2020.sciencesconf.org/"
+
+[[event]]
+year = 2021
+status = "held"
+ordinal = 38
+url = "https://stacs2021.saarland-informatics-campus.de/"
+
+[[event]]
+year = 2022
+status = "held"
+ordinal = 39
+url = "https://stacs2022.sciencesconf.org"
+
+[[event]]
+year = 2023
+status = "held"
+ordinal = 40
+url = "https://www.conferences.uni-hamburg.de/event/272/page/153-home"
+
+[[event]]
+year = 2024
+status = "held"
+ordinal = 41
+url = "https://stacs2024.limos.fr"
+
+[[event]]
+year = 2025
+status = "held"
+ordinal = 42
+url = "https://stacs2025.de/"
+
+[[event]]
+year = 2026
+status = "held"
+ordinal = 43
+url = "https://stacs2026.imag.fr/"
+
+[[event]]
+year = 2027
+status = "planned"
+ordinal = 44
+url = "https://stacs2027.uni-goettingen.de/"
