@@ -264,6 +264,8 @@ url = "https://www.iscaconf.org/isca2003/"
 year = 2004
 status = "held"
 ordinal = 31
+start = 2004-06-19
+end = 2004-06-23
 place = { city = "Munich", country = "DE" }
 mode = "in-person"
 url = "https://www.iscaconf.org/isca2004/"
