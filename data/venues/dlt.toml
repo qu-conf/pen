@@ -16,24 +16,40 @@ year = 1993
 status = "held"
 ordinal = 1
 place = { city = "Turku", country = "FI" }
+start = "unknown"
+end = "unknown"
+mode = "in-person"
+url = "unknown"
 
 [[event]]
 year = 1995
 status = "held"
 ordinal = 2
 place = { city = "Magdeburg", country = "DE" }
+start = "unknown"
+end = "unknown"
+mode = "in-person"
+url = "unknown"
 
 [[event]]
 year = 1997
 status = "held"
 ordinal = 3
 place = { city = "Thessaloniki", country = "GR" }
+start = "unknown"
+end = "unknown"
+mode = "in-person"
+url = "unknown"
 
 [[event]]
 year = 1999
 status = "held"
 ordinal = 4
 place = { city = "Aachen", country = "DE" }
+start = "unknown"
+end = "unknown"
+mode = "in-person"
+url = "unknown"
 
 [[event]]
 year = 2001
@@ -53,6 +69,7 @@ start = 2002-09-18
 end = 2002-09-21
 place = { city = "Kyoto", country = "JP" }
 mode = "in-person"
+url = "unknown"
 
 [[event]]
 year = 2003
@@ -62,6 +79,7 @@ start = 2003-07-07
 end = 2003-07-11
 place = { city = "Szeged", country = "HU" }
 mode = "in-person"
+url = "http://www.inf.u-szeged.hu/kutatas/konferenciak/dlt03/"
 
 [[event]]
 year = 2004
@@ -71,6 +89,7 @@ start = 2004-12-13
 end = 2004-12-17
 place = { city = "Auckland", country = "NZ" }
 mode = "in-person"
+url = "https://www.cs.auckland.ac.nz/dlt04/"
 
 [[event]]
 year = 2005
@@ -80,6 +99,7 @@ start = 2005-07-04
 end = 2005-07-08
 place = { city = "Palermo", country = "IT" }
 mode = "in-person"
+url = "http://www.math.unipa.it/~dlt05/"
 
 [[event]]
 year = 2006
@@ -89,6 +109,7 @@ start = 2006-06-26
 end = 2006-06-29
 place = { city = "Santa Barbara", country = "US" }
 mode = "in-person"
+url = "http://dlt2006.cs.ucsb.edu/"
 
 [[event]]
 year = 2007
@@ -108,6 +129,7 @@ start = 2008-09-16
 end = 2008-09-19
 place = { city = "Kyoto", country = "JP" }
 mode = "in-person"
+url = "http://www.cc.kyoto-su.ac.jp/conference/dlt2008/dlt2008.html"
 
 [[event]]
 year = 2009
@@ -117,6 +139,7 @@ start = 2009-06-30
 end = 2009-07-03
 place = { city = "Stuttgart", country = "DE" }
 mode = "in-person"
+url = "http://www-dlt2009.informatik.uni-stuttgart.de/"
 
 [[event]]
 year = 2010
@@ -126,6 +149,7 @@ start = 2010-08-17
 end = 2010-08-20
 place = { city = "London", country = "CA" }
 mode = "in-person"
+url = "http://www.csd.uwo.ca/DLT2010/"
 
 [[event]]
 year = 2011
@@ -135,6 +159,7 @@ start = 2011-07-19
 end = 2011-07-22
 place = { city = "Milan", country = "IT" }
 mode = "in-person"
+url = "http://dlt2011.disco.unimib.it/"
 
 [[event]]
 year = 2012
@@ -174,6 +199,7 @@ start = 2015-07-27
 end = 2015-07-30
 place = { city = "Liverpool", country = "GB" }
 mode = "in-person"
+url = "http://dlt2015.csc.liv.ac.uk/"
 
 [[event]]
 year = 2016
@@ -183,6 +209,7 @@ start = 2016-07-25
 end = 2016-07-28
 place = { city = "Montréal", country = "CA" }
 mode = "in-person"
+url = "http://dlt2016.lacim.uqam.ca/"
 
 [[event]]
 year = 2017
@@ -192,6 +219,7 @@ start = 2017-08-07
 end = 2017-08-11
 place = { city = "Liège", country = "BE" }
 mode = "in-person"
+url = "http://www.cant.ulg.ac.be/dlt/index.html"
 
 [[event]]
 year = 2018
@@ -201,6 +229,7 @@ start = 2018-09-10
 end = 2018-09-14
 place = { city = "Tokyo", country = "JP" }
 mode = "in-person"
+url = "http://dlt2018.uec.ac.jp/"
 
 [[event]]
 year = 2019
@@ -229,6 +258,7 @@ start = 2021-08-16
 end = 2021-08-20
 place = { city = "Porto", country = "PT" }
 mode = "hybrid"
+url = "https://dlt2021.dcc.fc.up.pt/"
 
 [[event]]
 year = 2022
@@ -248,6 +278,7 @@ start = 2023-06-12
 end = 2023-06-16
 place = { city = "Umeå", country = "SE" }
 url = "https://dltwords2023.cs.umu.se/"
+mode = "in-person"
 
 [[event]]
 year = 2024
@@ -257,6 +288,7 @@ start = 2024-08-12
 end = 2024-08-16
 place = { city = "Göttingen", country = "DE" }
 url = "https://events.gwdg.de/e/dlt2024"
+mode = "in-person"
 
 [[event]]
 year = 2025
@@ -266,6 +298,7 @@ start = 2025-08-19
 end = 2025-08-22
 place = { city = "Seoul", country = "KR" }
 url = "https://cida.uos.ac.kr/dlt2025/"
+mode = "in-person"
 
 [[event]]
 year = 2026
@@ -275,3 +308,13 @@ start = 2026-06-30
 end = 2026-07-03
 place = { city = "Rouen", country = "FR" }
 url = "https://dlt-ncma-2026.sciencesconf.org/"
+mode = "in-person"
+
+[[event]]
+year = 2027
+status = "planned"
+ordinal = 31
+start = 2027-07-27
+end = 2027-07-30
+place = { city = "Saskatoon", country = "CA" }
+url = "https://www.cs.usask.ca/DLT2027/"
