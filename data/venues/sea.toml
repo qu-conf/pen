@@ -255,6 +255,10 @@ place = { city = "Copenhagen", country = "DK" }
 mode = "in-person"
 url = "https://sea2026.github.io/"
 programme = { count = 31, source = "https://sea2026.github.io/schedule" }
+tags = ["algorithms", "data-compression", "performance-analysis"]
+theme = """
+SEA 2026 in Copenhagen held 28 accepted papers and three invited talks over three days, arranged in eight sessions: optimisation and network design, compression, practical and parallel algorithm engineering, geometry, data structures, integer programming and combinatorial optimisation, graph algorithms, and hashing, filters and combinatorial structures. Most papers came with released code. Text indexing and compressed data structures (move-structure RLBWT permutations, hybrid bitvectors, wavelet forests, block trees, hierarchical compression, LZ77 precompression) and engineered rank and filter structures formed the largest thread, alongside optimisation models for set cover, network design and treewidth, and empirical studies of graph partitioning, spanners and MCMC mixing. The invited talks covered dense subgraph discovery (Tsourakakis), locality sensitive hashing and compressed computation (Li Gørtz) and adaptive sorting and searching (Wild). Best Paper went to two papers, on fully dynamic convex hulls and on move-structure queries for RLBWT permutations, with a runner-up for fast select queries on hybrid bitvectors.
+"""
 
 [[event]]
 year = 2027
