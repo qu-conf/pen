@@ -1,0 +1,3 @@
+id = "operating-systems"
+label = "Operating systems"
+description = "Sessions on operating systems and systems software: kernels, virtual memory, file and storage systems, scheduling, virtualisation, drivers, extensibility, isolation, and the performance and reliability of the software stack between hardware and applications."

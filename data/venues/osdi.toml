@@ -1,0 +1,216 @@
+schema = 1
+id = "osdi"
+kind = "symposium"
+names = [
+  { acronym = "OSDI", name = "USENIX Symposium on Operating Systems Design and Implementation", from = 1994 },
+]
+organisers = ["USENIX", "ACM SIGOPS"]
+homepage = "https://www.usenix.org/conferences/byname/179"
+dblp = "conf/osdi"
+frequency = "annual"
+tags = ["operating-systems", "distributed-systems"]
+overview = """
+The USENIX Symposium on Operating Systems Design and Implementation is the flagship systems conference of USENIX, held in cooperation with ACM SIGOPS (the 1996 and 2000 meetings were co-sponsored by ACM SIGOPS and IEEE TCOS). Its own pages describe it as a forum for the design, implementation and implications of systems software.
+
+It first met in Monterey in November 1994, then in 1996, 1999 and 2000, and from 2002 every second year until 2020. After the 2020 meeting, held virtually in November, it moved to an annual July slot in 2021 and has since been co-located with USENIX ATC (2021 to 2025); 2026 stood alone. The 2020 and 2021 meetings were virtual. Alongside kernels and file systems, the programme grew to cover datacentre and cloud systems, storage, and machine-learning systems.
+"""
+
+[[event]]
+year = 1994
+status = "held"
+ordinal = 1
+start = 1994-11-14
+end = 1994-11-17
+place = { city = "Monterey", country = "US" }
+mode = "in-person"
+url = "unknown"
+
+[[event]]
+year = 1996
+status = "held"
+ordinal = 2
+start = 1996-10-28
+end = 1996-10-31
+place = { city = "Seattle", country = "US" }
+mode = "in-person"
+url = "https://www.usenix.org/legacy/publications/library/proceedings/osdi96/"
+
+[[event]]
+year = 1999
+status = "held"
+ordinal = 3
+start = 1999-02-22
+end = 1999-02-25
+place = { city = "New Orleans", country = "US" }
+mode = "in-person"
+url = "https://www.usenix.org/legacy/publications/library/proceedings/osdi99/"
+
+[[event]]
+year = 2000
+status = "held"
+ordinal = 4
+start = 2000-10-23
+end = 2000-10-25
+place = { city = "San Diego", country = "US" }
+mode = "in-person"
+url = "https://www.usenix.org/legacy/publications/library/proceedings/osdi2000/"
+
+[[event]]
+year = 2002
+status = "held"
+ordinal = 5
+start = 2002-12-09
+end = 2002-12-11
+place = { city = "Boston", country = "US" }
+mode = "in-person"
+url = "https://www.usenix.org/legacy/publications/library/proceedings/osdi02/"
+
+[[event]]
+year = 2004
+status = "held"
+ordinal = 6
+start = 2004-12-06
+end = 2004-12-08
+place = { city = "San Francisco", country = "US" }
+mode = "in-person"
+url = "https://www.usenix.org/legacy/events/osdi04/"
+
+[[event]]
+year = 2006
+status = "held"
+ordinal = 7
+start = 2006-11-06
+end = 2006-11-08
+place = { city = "Seattle", country = "US" }
+mode = "in-person"
+url = "https://www.usenix.org/conference/osdi06"
+
+[[event]]
+year = 2008
+status = "held"
+ordinal = 8
+start = 2008-12-08
+end = 2008-12-10
+place = { city = "San Diego", country = "US" }
+mode = "in-person"
+url = "https://www.usenix.org/conference/osdi08"
+
+[[event]]
+year = 2010
+status = "held"
+ordinal = 9
+start = 2010-10-04
+end = 2010-10-06
+place = { city = "Vancouver", country = "CA" }
+mode = "in-person"
+url = "https://www.usenix.org/conference/osdi10"
+
+[[event]]
+year = 2012
+status = "held"
+ordinal = 10
+start = 2012-10-08
+end = 2012-10-10
+place = { city = "Hollywood", country = "US" }
+mode = "in-person"
+url = "https://www.usenix.org/conference/osdi12"
+
+[[event]]
+year = 2014
+status = "held"
+ordinal = 11
+start = 2014-10-06
+end = 2014-10-08
+place = { city = "Broomfield", country = "US" }
+mode = "in-person"
+url = "https://www.usenix.org/conference/osdi14"
+
+[[event]]
+year = 2016
+status = "held"
+ordinal = 12
+start = 2016-11-02
+end = 2016-11-04
+place = { city = "Savannah", country = "US" }
+mode = "in-person"
+url = "https://www.usenix.org/conference/osdi16"
+
+[[event]]
+year = 2018
+status = "held"
+ordinal = 13
+start = 2018-10-08
+end = 2018-10-10
+place = { city = "Carlsbad", country = "US" }
+mode = "in-person"
+url = "https://www.usenix.org/conference/osdi18"
+
+[[event]]
+year = 2020
+status = "held"
+ordinal = 14
+start = 2020-11-04
+end = 2020-11-06
+place = "unknown"
+mode = "virtual"
+url = "https://www.usenix.org/conference/osdi20"
+
+[[event]]
+year = 2021
+status = "held"
+ordinal = 15
+start = 2021-07-14
+end = 2021-07-16
+place = "unknown"
+mode = "virtual"
+url = "https://www.usenix.org/conference/osdi21"
+
+[[event]]
+year = 2022
+status = "held"
+ordinal = 16
+start = 2022-07-11
+end = 2022-07-13
+place = { city = "Carlsbad", country = "US" }
+mode = "in-person"
+url = "https://www.usenix.org/conference/osdi22"
+
+[[event]]
+year = 2023
+status = "held"
+ordinal = 17
+start = 2023-07-10
+end = 2023-07-12
+place = { city = "Boston", country = "US" }
+mode = "in-person"
+url = "https://www.usenix.org/conference/osdi23"
+
+[[event]]
+year = 2024
+status = "held"
+ordinal = 18
+start = 2024-07-10
+end = 2024-07-12
+place = { city = "Santa Clara", country = "US" }
+mode = "in-person"
+url = "https://www.usenix.org/conference/osdi24"
+
+[[event]]
+year = 2025
+status = "held"
+ordinal = 19
+start = 2025-07-07
+end = 2025-07-09
+place = { city = "Boston", country = "US" }
+mode = "in-person"
+url = "https://www.usenix.org/conference/osdi25"
+
+[[event]]
+year = 2026
+status = "held"
+ordinal = 20
+start = 2026-07-13
+end = 2026-07-15
+place = { city = "Seattle", country = "US" }
+mode = "in-person"
+url = "https://www.usenix.org/conference/osdi26"
