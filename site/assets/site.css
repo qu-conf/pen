@@ -5,9 +5,16 @@
   --md-primary-fg-color--light: #2b8f76;
   --md-primary-fg-color--dark: #004232;
   --md-primary-bg-color: #ffffff;
-  --md-accent-fg-color: #006994;
+  --md-accent-fg-color: #007559;
+  --md-accent-fg-color--transparent: #0075591a;
+  --md-accent-bg-color: #ffffff;
+  --md-accent-bg-color--light: #ffffffb3;
   --md-typeset-a-color: #007559;
 }
+
+/* links as on conf.spin.systems: no underline until hovered */
+.md-typeset a { text-decoration: none; }
+.md-typeset a:hover, .md-typeset a:focus { color: #006994; text-decoration: underline; }
 
 .md-typeset table:not([class]) { font-size: 0.72rem; }
 .md-typeset details { margin: 0.3em 0 0.6em; }
@@ -23,11 +30,13 @@
   font-variant-numeric: tabular-nums;
 }
 
+.md-typeset .tally span { white-space: nowrap; }
+
 .md-typeset .tally b {
   color: var(--md-primary-fg-color--dark);
   font-size: 1.6em;
   font-weight: 600;
-  margin-right: 0.25em;
+  margin-right: 0.2em;
 }
 
 .md-typeset .doors > p {
@@ -50,7 +59,10 @@
 }
 
 .md-typeset .doors a:hover,
+.md-typeset .doors a:focus,
 .md-typeset .doors a:focus-visible {
+  color: var(--md-primary-fg-color--dark);
+  text-decoration: none;
   border-color: var(--md-primary-fg-color);
   background-color: #f2f8f6;
 }
