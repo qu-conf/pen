@@ -17,6 +17,11 @@ Its scientific programme is split into two parts: Track A, Algorithms, Complexit
 year = 1972
 status = "held"
 ordinal = 1
+start = 1972-07-03
+end = 1972-07-07
+place = { city = "Rocquencourt", country = "FR" }
+mode = "in-person"
+url = "unknown"
 
 [[event]]
 year = 1974
@@ -32,6 +37,11 @@ url = "unknown"
 year = 1976
 status = "held"
 ordinal = 3
+start = "unknown"
+end = "unknown"
+place = { city = "Edinburgh", country = "GB" }
+mode = "in-person"
+url = "unknown"
 
 [[event]]
 year = 1977
@@ -167,6 +177,8 @@ url = "unknown"
 year = 1990
 status = "held"
 ordinal = 17
+start = 1990-07-16
+end = 1990-07-20
 place = { city = "Warwick", country = "GB" }
 mode = "in-person"
 url = "unknown"
@@ -209,6 +221,7 @@ start = 1994-07-11
 end = 1994-07-14
 place = { city = "Jerusalem", country = "IL" }
 mode = "in-person"
+url = "unknown"
 
 [[event]]
 year = 1995
@@ -228,6 +241,7 @@ start = 1996-07-08
 end = 1996-07-12
 place = { city = "Paderborn", country = "DE" }
 mode = "in-person"
+url = "unknown"
 
 [[event]]
 year = 1997
