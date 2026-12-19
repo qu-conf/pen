@@ -1,0 +1,271 @@
+schema = 1
+id = "mfcs"
+kind = "symposium"
+names = [{ acronym = "MFCS", name = "International Symposium on Mathematical Foundations of Computer Science", from = 1972 }]
+organisers = ["EATCS"]
+homepage = "unknown"
+dblp = "conf/mfcs"
+frequency = "irregular"
+tags = ["algorithms", "automata-logic-semantics", "computational-complexity", "theory-of-computation"]
+overview = """
+MFCS, the International Symposium on Mathematical Foundations of Computer Science, publishes original research in all branches of theoretical computer science: algorithms and data structures, automata and formal languages, computational complexity, logic and semantics, concurrency, cryptography, quantum computing and more. The first meeting was held in 1972, and its own website calls it one of the conferences with the longest history in the field.
+
+It was held every year from 1972 to 1981, then in 1984 and 1986, and annually since 1988. Through 2012 it moved between the Czech Republic, Slovakia and Poland; since 2013 it has travelled around Europe. Proceedings appeared in Springer's Lecture Notes in Computer Science and, from 2016, in the open-access LIPIcs series (Schloss Dagstuhl). The 2024 and 2025 editions list EATCS among their sponsors.
+"""
+
+[[event]]
+year = 1972
+status = "held"
+ordinal = 1
+
+[[event]]
+year = 1973
+status = "held"
+ordinal = 2
+
+[[event]]
+year = 1974
+status = "held"
+ordinal = 3
+
+[[event]]
+year = 1975
+status = "held"
+ordinal = 4
+
+[[event]]
+year = 1976
+status = "held"
+ordinal = 5
+
+[[event]]
+year = 1977
+status = "held"
+ordinal = 6
+
+[[event]]
+year = 1978
+status = "held"
+ordinal = 7
+
+[[event]]
+year = 1979
+status = "held"
+ordinal = 8
+
+[[event]]
+year = 1980
+status = "held"
+ordinal = 9
+
+[[event]]
+year = 1981
+status = "held"
+ordinal = 10
+
+[[event]]
+year = 1984
+status = "held"
+ordinal = 11
+
+[[event]]
+year = 1986
+status = "held"
+ordinal = 12
+
+[[event]]
+year = 1988
+status = "held"
+ordinal = 13
+
+[[event]]
+year = 1989
+status = "held"
+ordinal = 14
+
+[[event]]
+year = 1990
+status = "held"
+ordinal = 15
+
+[[event]]
+year = 1991
+status = "held"
+ordinal = 16
+
+[[event]]
+year = 1992
+status = "held"
+ordinal = 17
+
+[[event]]
+year = 1993
+status = "held"
+ordinal = 18
+
+[[event]]
+year = 1994
+status = "held"
+ordinal = 19
+
+[[event]]
+year = 1995
+status = "held"
+ordinal = 20
+
+[[event]]
+year = 1996
+status = "held"
+ordinal = 21
+
+[[event]]
+year = 1997
+status = "held"
+ordinal = 22
+
+[[event]]
+year = 1998
+status = "held"
+ordinal = 23
+
+[[event]]
+year = 1999
+status = "held"
+ordinal = 24
+
+[[event]]
+year = 2000
+status = "held"
+ordinal = 25
+
+[[event]]
+year = 2001
+status = "held"
+ordinal = 26
+
+[[event]]
+year = 2002
+status = "held"
+ordinal = 27
+
+[[event]]
+year = 2003
+status = "held"
+ordinal = 28
+
+[[event]]
+year = 2004
+status = "held"
+ordinal = 29
+
+[[event]]
+year = 2005
+status = "held"
+ordinal = 30
+
+[[event]]
+year = 2006
+status = "held"
+ordinal = 31
+
+[[event]]
+year = 2007
+status = "held"
+ordinal = 32
+
+[[event]]
+year = 2008
+status = "held"
+ordinal = 33
+
+[[event]]
+year = 2009
+status = "held"
+ordinal = 34
+
+[[event]]
+year = 2010
+status = "held"
+ordinal = 35
+
+[[event]]
+year = 2011
+status = "held"
+ordinal = 36
+
+[[event]]
+year = 2012
+status = "held"
+ordinal = 37
+
+[[event]]
+year = 2013
+status = "held"
+ordinal = 38
+
+[[event]]
+year = 2014
+status = "held"
+ordinal = 39
+
+[[event]]
+year = 2015
+status = "held"
+ordinal = 40
+
+[[event]]
+year = 2016
+status = "held"
+ordinal = 41
+
+[[event]]
+year = 2017
+status = "held"
+ordinal = 42
+
+[[event]]
+year = 2018
+status = "held"
+ordinal = 43
+
+[[event]]
+year = 2019
+status = "held"
+ordinal = 44
+
+[[event]]
+year = 2020
+status = "held"
+ordinal = 45
+
+[[event]]
+year = 2021
+status = "held"
+ordinal = 46
+
+[[event]]
+year = 2022
+status = "held"
+ordinal = 47
+
+[[event]]
+year = 2023
+status = "held"
+ordinal = 48
+
+[[event]]
+year = 2024
+status = "held"
+ordinal = 49
+url = "https://www.mfcs.sk"
+
+[[event]]
+year = 2025
+status = "held"
+ordinal = 50
+url = "https://mfcs2025.mimuw.edu.pl"
+
+[[event]]
+year = 2026
+status = "planned"
+ordinal = 51
