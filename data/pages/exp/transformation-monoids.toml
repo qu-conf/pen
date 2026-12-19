@@ -2,3 +2,5 @@ schema = 1
 url = "https://arc.spin.systems/exp/2026/12/transformation-monoids/"
 text = "github:appendens/exp@master:2026/12/transformation-monoids.md"
 title = "A Theory of Transformation Monoids: Combinatorics and Representation Theory"
+mentions = []
+mined = 2026-12-19
