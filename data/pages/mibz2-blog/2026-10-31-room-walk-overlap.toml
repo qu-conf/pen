@@ -2,3 +2,5 @@ schema = 1
 url = "https://lmmx.github.io/mibz2/blog/2026-10-31-room-walk-overlap/"
 text = "github:lmmx/mibz2@master:docs/site/blog/2026-10-31-room-walk-overlap.md"
 title = "32 lanes, 8.6 chains: where the inverse BWT walk spends its cycles"
+mined = 2026-12-19
+mentions = []
