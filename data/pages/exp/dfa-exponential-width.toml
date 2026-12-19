@@ -2,3 +2,5 @@ schema = 1
 url = "https://arc.spin.systems/exp/2026/12/dfa-exponential-width/"
 text = "github:appendens/exp@master:2026/12/dfa-exponential-width.md"
 title = "DFAs with Exponential Width"
+mined = 2026-12-19
+mentions = ["mfcs/2013", "icalp/2026"]
