@@ -542,3 +542,4 @@ end = 2026-07-10
 place = { city = "Egham", country = "GB" }
 mode = "in-person"
 url = "https://icalppodcspaa2026.cs.rhul.ac.uk/icalp/"
+programme = { count = 201, source = "https://icalppodcspaa2026.cs.rhul.ac.uk/program/" }
