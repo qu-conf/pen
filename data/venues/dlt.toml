@@ -1,0 +1,269 @@
+schema = 1
+id = "dlt"
+kind = "conference"
+names = [{ acronym = "DLT", name = "International Conference on Developments in Language Theory", from = 1993 }]
+dblp = "conf/dlt"
+frequency = "annual"
+tags = ["automata-logic-semantics", "theory-of-computation"]
+overview = """
+The International Conference on Developments in Language Theory covers formal language theory and automata: grammars, acceptors and transducers for words, trees and graphs, algebraic theories of automata, combinatorics and algorithms on words, cellular automata and decidability questions. It began in Turku in 1993 and met every second year (1993, 1995, 1997, 1999), with proceedings from World Scientific, and has met every year since 2001, with proceedings in Springer's Lecture Notes in Computer Science. The 2020 meeting, due in Tampa, was cancelled because of the COVID-19 pandemic, though its proceedings were published; the 2021 and 2022 meetings were hybrid.
+"""
+
+[[event]]
+year = 1993
+status = "held"
+ordinal = 1
+place = { city = "Turku", country = "FI" }
+
+[[event]]
+year = 1995
+status = "held"
+ordinal = 2
+place = { city = "Magdeburg", country = "DE" }
+
+[[event]]
+year = 1997
+status = "held"
+ordinal = 3
+
+[[event]]
+year = 1999
+status = "held"
+ordinal = 4
+place = { city = "Aachen", country = "DE" }
+
+[[event]]
+year = 2001
+status = "held"
+ordinal = 5
+start = 2001-07-16
+end = 2001-07-21
+place = { city = "Wien", country = "AT" }
+mode = "in-person"
+url = "http://www.emcc.at/dlt-2001/"
+
+[[event]]
+year = 2002
+status = "held"
+ordinal = 6
+start = 2002-09-18
+end = 2002-09-21
+place = { city = "Kyoto", country = "JP" }
+mode = "in-person"
+
+[[event]]
+year = 2003
+status = "held"
+ordinal = 7
+start = 2003-07-07
+end = 2003-07-11
+place = { city = "Szeged", country = "HU" }
+mode = "in-person"
+
+[[event]]
+year = 2004
+status = "held"
+ordinal = 8
+start = 2004-12-13
+end = 2004-12-17
+place = { city = "Auckland", country = "NZ" }
+mode = "in-person"
+
+[[event]]
+year = 2005
+status = "held"
+ordinal = 9
+start = 2005-07-04
+end = 2005-07-08
+place = { city = "Palermo", country = "IT" }
+mode = "in-person"
+
+[[event]]
+year = 2006
+status = "held"
+ordinal = 10
+start = 2006-06-26
+end = 2006-06-29
+place = { city = "Santa Barbara", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 2007
+status = "held"
+ordinal = 11
+start = 2007-07-03
+end = 2007-07-06
+place = { city = "Turku", country = "FI" }
+mode = "in-person"
+url = "https://www.math.utu.fi/projects/dlt2007/"
+
+[[event]]
+year = 2008
+status = "held"
+ordinal = 12
+start = 2008-09-16
+end = 2008-09-19
+place = { city = "Kyoto", country = "JP" }
+mode = "in-person"
+
+[[event]]
+year = 2009
+status = "held"
+ordinal = 13
+start = 2009-06-30
+end = 2009-07-03
+place = { city = "Stuttgart", country = "DE" }
+mode = "in-person"
+
+[[event]]
+year = 2010
+status = "held"
+ordinal = 14
+start = 2010-08-17
+end = 2010-08-20
+place = { city = "London", country = "CA" }
+mode = "in-person"
+
+[[event]]
+year = 2011
+status = "held"
+ordinal = 15
+start = 2011-07-19
+end = 2011-07-22
+place = { city = "Milan", country = "IT" }
+mode = "in-person"
+
+[[event]]
+year = 2012
+status = "held"
+ordinal = 16
+start = 2012-08-14
+end = 2012-08-17
+place = { city = "Taipei", country = "TW" }
+mode = "in-person"
+url = "http://cc.ee.ntu.edu.tw/~dlt2012/"
+
+[[event]]
+year = 2013
+status = "held"
+ordinal = 17
+start = 2013-06-18
+end = 2013-06-21
+place = { city = "Marne-la-Vallée", country = "FR" }
+mode = "in-person"
+url = "https://dlt2013.sciencesconf.org/"
+
+[[event]]
+year = 2014
+status = "held"
+ordinal = 18
+start = 2014-08-26
+end = 2014-08-29
+place = { city = "Ekaterinburg", country = "RU" }
+mode = "in-person"
+url = "https://dlt2014.sciencesconf.org/"
+
+[[event]]
+year = 2015
+status = "held"
+ordinal = 19
+start = 2015-07-27
+end = 2015-07-30
+place = { city = "Liverpool", country = "GB" }
+mode = "in-person"
+
+[[event]]
+year = 2016
+status = "held"
+ordinal = 20
+start = 2016-07-25
+end = 2016-07-28
+place = { city = "Montréal", country = "CA" }
+mode = "in-person"
+
+[[event]]
+year = 2017
+status = "held"
+ordinal = 21
+start = 2017-08-07
+end = 2017-08-11
+place = { city = "Liège", country = "BE" }
+mode = "in-person"
+
+[[event]]
+year = 2018
+status = "held"
+ordinal = 22
+start = 2018-09-10
+end = 2018-09-14
+place = { city = "Tokyo", country = "JP" }
+mode = "in-person"
+
+[[event]]
+year = 2019
+status = "held"
+ordinal = 23
+start = 2019-08-05
+end = 2019-08-09
+place = { city = "Warsaw", country = "PL" }
+mode = "in-person"
+url = "https://dlt2019.mimuw.edu.pl/"
+
+[[event]]
+year = 2020
+status = "cancelled"
+ordinal = 24
+start = 2020-05-11
+end = 2020-05-15
+place = { city = "Tampa", country = "US" }
+
+[[event]]
+year = 2021
+status = "held"
+ordinal = 25
+start = 2021-08-16
+end = 2021-08-20
+place = { city = "Porto", country = "PT" }
+mode = "hybrid"
+
+[[event]]
+year = 2022
+status = "held"
+ordinal = 26
+start = 2022-05-09
+end = 2022-05-13
+place = { city = "Tampa", country = "US" }
+mode = "hybrid"
+
+[[event]]
+year = 2023
+status = "held"
+ordinal = 27
+start = 2023-06-12
+end = 2023-06-16
+place = { city = "Umeå", country = "SE" }
+
+[[event]]
+year = 2024
+status = "held"
+ordinal = 28
+start = 2024-08-12
+end = 2024-08-16
+place = { city = "Göttingen", country = "DE" }
+url = "https://events.gwdg.de/e/dlt2024"
+
+[[event]]
+year = 2025
+status = "held"
+ordinal = 29
+start = 2025-08-19
+end = 2025-08-22
+place = { city = "Seoul", country = "KR" }
+
+[[event]]
+year = 2026
+status = "held"
+ordinal = 30
+start = 2026-06-30
+end = 2026-07-03
+place = { city = "Rouen", country = "FR" }
