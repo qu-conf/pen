@@ -1,0 +1,442 @@
+schema = 1
+id = "icalp"
+kind = "conference"
+names = [{ acronym = "ICALP", name = "International Colloquium on Automata, Languages and Programming", from = 1972 }]
+organisers = ["EATCS"]
+homepage = "http://eatcs.org/index.php/international-colloquium"
+dblp = "conf/icalp"
+frequency = "annual"
+tags = ["algorithms", "automata-logic-semantics", "computational-complexity", "theory-of-computation"]
+overview = """
+The International Colloquium on Automata, Languages and Programming is the flagship conference and annual meeting of the European Association for Theoretical Computer Science (EATCS). It was launched in 1972, was held every second year at first (1972, 1974) and has been annual since 1976. It customarily takes place in the second or third week of July, and covers all aspects of theoretical computer science.
+
+Its scientific programme is split into two parts: Track A, Algorithms, Complexity and Games, and Track B, Automata, Logic, Semantics, and Theory of Programming. Its proceedings were published in Springer's Lecture Notes in Computer Science and, since 2015, have been published in the open-access series LIPIcs (Schloss Dagstuhl). EATCS presents the EATCS Award, the Best Student ICALP Paper and Best ICALP Paper awards, the Presburger Award and the Distinguished Dissertation Awards at ICALP; the Alonzo Church Award, and alternately with STOC the Gödel Prize, are also presented there. The 2020 and 2021 meetings were virtual and the 2022 meeting hybrid.
+"""
+
+[[event]]
+year = 1972
+status = "held"
+ordinal = 1
+
+[[event]]
+year = 1974
+status = "held"
+ordinal = 2
+
+[[event]]
+year = 1976
+status = "held"
+ordinal = 3
+
+[[event]]
+year = 1977
+status = "held"
+ordinal = 4
+
+[[event]]
+year = 1978
+status = "held"
+ordinal = 5
+
+[[event]]
+year = 1979
+status = "held"
+ordinal = 6
+place = { city = "Graz", country = "AT" }
+mode = "in-person"
+
+[[event]]
+year = 1980
+status = "held"
+ordinal = 7
+place = { city = "Noordwijkerhout", country = "NL" }
+mode = "in-person"
+
+[[event]]
+year = 1981
+status = "held"
+ordinal = 8
+place = { city = "Haifa", country = "IL" }
+mode = "in-person"
+
+[[event]]
+year = 1982
+status = "held"
+ordinal = 9
+place = { city = "Aarhus", country = "DK" }
+mode = "in-person"
+
+[[event]]
+year = 1983
+status = "held"
+ordinal = 10
+place = { city = "Barcelona", country = "ES" }
+mode = "in-person"
+
+[[event]]
+year = 1984
+status = "held"
+ordinal = 11
+place = { city = "Antwerp", country = "BE" }
+mode = "in-person"
+
+[[event]]
+year = 1985
+status = "held"
+ordinal = 12
+place = { city = "Nafplion", country = "GR" }
+mode = "in-person"
+
+[[event]]
+year = 1986
+status = "held"
+ordinal = 13
+place = { city = "Rennes", country = "FR" }
+mode = "in-person"
+
+[[event]]
+year = 1987
+status = "held"
+ordinal = 14
+place = { city = "Karlsruhe", country = "DE" }
+mode = "in-person"
+
+[[event]]
+year = 1988
+status = "held"
+ordinal = 15
+place = { city = "Tampere", country = "FI" }
+mode = "in-person"
+
+[[event]]
+year = 1989
+status = "held"
+ordinal = 16
+place = { city = "Stresa", country = "IT" }
+mode = "in-person"
+
+[[event]]
+year = 1990
+status = "held"
+ordinal = 17
+place = { city = "Warwick", country = "GB" }
+mode = "in-person"
+
+[[event]]
+year = 1991
+status = "held"
+ordinal = 18
+place = { city = "Madrid", country = "ES" }
+mode = "in-person"
+
+[[event]]
+year = 1992
+status = "held"
+ordinal = 19
+place = { city = "Vienna", country = "AT" }
+mode = "in-person"
+
+[[event]]
+year = 1993
+status = "held"
+ordinal = 20
+place = { city = "Lund", country = "SE" }
+mode = "in-person"
+
+[[event]]
+year = 1994
+status = "held"
+ordinal = 21
+place = { city = "Jerusalem", country = "IL" }
+mode = "in-person"
+
+[[event]]
+year = 1995
+status = "held"
+ordinal = 22
+place = { city = "Szeged", country = "HU" }
+mode = "in-person"
+url = "http://www.inf.u-szeged.hu/kutatas/konferenciak/icalp95/starten.xml"
+
+[[event]]
+year = 1996
+status = "held"
+ordinal = 23
+place = { city = "Paderborn", country = "DE" }
+mode = "in-person"
+
+[[event]]
+year = 1997
+status = "held"
+ordinal = 24
+place = { city = "Bologna", country = "IT" }
+mode = "in-person"
+url = "http://www.cs.unibo.it/icalp97/"
+
+[[event]]
+year = 1998
+status = "held"
+ordinal = 25
+place = { city = "Aalborg", country = "DK" }
+mode = "in-person"
+url = "http://www.cs.auc.dk/icalp98/"
+
+[[event]]
+year = 1999
+status = "held"
+ordinal = 26
+place = { city = "Prague", country = "CZ" }
+mode = "in-person"
+url = "http://www.uivt.cas.cz/ICALP99/"
+
+[[event]]
+year = 2000
+status = "held"
+ordinal = 27
+place = { city = "Geneva", country = "CH" }
+mode = "in-person"
+url = "http://cui.unige.ch/%7Eicalp/"
+
+[[event]]
+year = 2001
+status = "held"
+ordinal = 28
+place = { city = "Heraklion", country = "GR" }
+mode = "in-person"
+url = "http://www.cti.gr/engl_v/news/sc_conf/icalp.html"
+
+[[event]]
+year = 2002
+status = "held"
+ordinal = 29
+place = { city = "Malaga", country = "ES" }
+mode = "in-person"
+url = "http://sirius.lcc.uma.es/ICALP2002/index.html"
+
+[[event]]
+year = 2003
+status = "held"
+ordinal = 30
+place = { city = "Eindhoven", country = "NL" }
+mode = "in-person"
+url = "http://www.win.tue.nl/icalp2003/"
+
+[[event]]
+year = 2004
+status = "held"
+ordinal = 31
+start = 2004-07-12
+end = 2004-07-16
+place = { city = "Turku", country = "FI" }
+mode = "in-person"
+url = "http://www.math.utu.fi/projects/icalp04/"
+
+[[event]]
+year = 2005
+status = "held"
+ordinal = 32
+place = { city = "Lisbon", country = "PT" }
+mode = "in-person"
+url = "http://icalp05.di.fct.unl.pt/"
+
+[[event]]
+year = 2006
+status = "held"
+ordinal = 33
+place = { city = "Venice", country = "IT" }
+mode = "in-person"
+url = "http://icalp06.dsi.unive.it/"
+
+[[event]]
+year = 2007
+status = "held"
+ordinal = 34
+start = 2007-07-09
+end = 2007-07-13
+place = { city = "Wroclaw", country = "PL" }
+mode = "in-person"
+url = "http://icalp07.ii.uni.wroc.pl/"
+
+[[event]]
+year = 2008
+status = "held"
+ordinal = 35
+place = { city = "Reykjavik", country = "IS" }
+mode = "in-person"
+url = "http://www.ru.is/icalp08/"
+
+[[event]]
+year = 2009
+status = "held"
+ordinal = 36
+place = { city = "Rhodes", country = "GR" }
+mode = "in-person"
+url = "http://icalp09.cti.gr/"
+
+[[event]]
+year = 2010
+status = "held"
+ordinal = 37
+place = { city = "Bordeaux", country = "FR" }
+mode = "in-person"
+url = "http://icalp10.inria.fr/"
+
+[[event]]
+year = 2011
+status = "held"
+ordinal = 38
+start = 2011-07-04
+end = 2011-07-08
+place = { city = "Zurich", country = "CH" }
+mode = "in-person"
+url = "http://icalp11.inf.ethz.ch/"
+
+[[event]]
+year = 2012
+status = "held"
+ordinal = 39
+start = 2012-07-09
+end = 2012-07-13
+place = { city = "Warwick", country = "GB" }
+mode = "in-person"
+url = "http://www2.warwick.ac.uk/fac/cross_fac/dimap/icalp2012"
+
+[[event]]
+year = 2013
+status = "held"
+ordinal = 40
+start = 2013-07-08
+end = 2013-07-12
+place = { city = "Riga", country = "LV" }
+mode = "in-person"
+url = "http://www.icalp2013.lu.lv/"
+
+[[event]]
+year = 2014
+status = "held"
+ordinal = 41
+start = 2014-07-07
+end = 2014-07-11
+place = { city = "Copenhagen", country = "DK" }
+mode = "in-person"
+url = "http://icalp2014.itu.dk/"
+
+[[event]]
+year = 2015
+status = "held"
+ordinal = 42
+start = 2015-07-06
+end = 2015-07-10
+place = { city = "Kyoto", country = "JP" }
+mode = "in-person"
+url = "http://www.kurims.kyoto-u.ac.jp/icalp2015/"
+
+[[event]]
+year = 2016
+status = "held"
+ordinal = 43
+start = 2016-07-11
+end = 2016-07-15
+place = { city = "Rome", country = "IT" }
+mode = "in-person"
+url = "http://www.easyconferences.eu/icalp2016/index.html"
+
+[[event]]
+year = 2017
+status = "held"
+ordinal = 44
+start = 2017-07-10
+end = 2017-07-14
+place = { city = "Warsaw", country = "PL" }
+mode = "in-person"
+url = "http://icalp17.mimuw.edu.pl/"
+
+[[event]]
+year = 2018
+status = "held"
+ordinal = 45
+start = 2018-07-09
+end = 2018-07-13
+place = { city = "Prague", country = "CZ" }
+mode = "in-person"
+url = "https://iuuk.mff.cuni.cz/~icalp2018/"
+
+[[event]]
+year = 2019
+status = "held"
+ordinal = 46
+start = 2019-07-09
+end = 2019-07-12
+place = { city = "Patras", country = "GR" }
+mode = "in-person"
+url = "https://icalp2019.upatras.gr/"
+
+[[event]]
+year = 2020
+status = "held"
+ordinal = 47
+start = 2020-07-08
+end = 2020-07-11
+place = { city = "Saarbrücken", country = "DE" }
+mode = "virtual"
+url = "https://icalp2020.saarland-informatics-campus.de/"
+
+[[event]]
+year = 2021
+status = "held"
+ordinal = 48
+start = 2021-07-12
+end = 2021-07-16
+place = { city = "Glasgow", country = "GB" }
+mode = "virtual"
+url = "http://easyconferences.eu/icalp2021/"
+
+[[event]]
+year = 2022
+status = "held"
+ordinal = 49
+start = 2022-07-04
+end = 2022-07-08
+place = { city = "Paris", country = "FR" }
+mode = "hybrid"
+url = "https://icalp2022.irif.fr/"
+
+[[event]]
+year = 2023
+status = "held"
+ordinal = 50
+start = 2023-07-10
+end = 2023-07-14
+place = { city = "Paderborn", country = "DE" }
+mode = "in-person"
+url = "https://icalp2023.cs.upb.de/"
+
+[[event]]
+year = 2024
+status = "held"
+ordinal = 51
+start = 2024-07-08
+end = 2024-07-12
+place = { city = "Tallinn", country = "EE" }
+mode = "in-person"
+url = "https://compose.ioc.ee/icalp2024/"
+
+[[event]]
+year = 2025
+status = "held"
+ordinal = 52
+start = 2025-07-08
+end = 2025-07-11
+place = { city = "Aarhus", country = "DK" }
+mode = "in-person"
+url = "https://conferences.au.dk/icalp2025"
+
+[[event]]
+year = 2026
+status = "held"
+ordinal = 53
+start = 2026-07-07
+end = 2026-07-10
+place = { city = "Egham", country = "GB" }
+mode = "in-person"
+url = "https://icalppodcspaa2026.cs.rhul.ac.uk/icalp/"
