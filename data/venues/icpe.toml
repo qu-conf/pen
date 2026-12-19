@@ -1,0 +1,156 @@
+schema = 1
+id = "icpe"
+kind = "conference"
+organisers = ["ACM SIGMETRICS", "ACM SIGSOFT", "SPEC Research Group"]
+homepage = "https://icpe.spec.org/"
+frequency = "annual"
+tags = ["performance-analysis"]
+overview = """The ACM/SPEC International Conference on Performance Engineering aims to integrate theory and practice in performance engineering by bringing researchers and industry practitioners together: performance measurement, modeling, benchmark design and run-time performance management of software and systems, covering response time, throughput, resource utilization and energy efficiency, and their relation to scalability, elasticity, availability, reliability and security.
+
+Its own history page says it was founded in 2010 as a merger of the ACM Workshop on Software and Performance (WOSP, since 1998) with the SPEC International Performance Evaluation Workshop (SIPEW). The 2020 to 2022 editions were held virtually; 2027 is announced as fully in-person in Gothenburg."""
+
+[[names]]
+acronym = "ICPE"
+name = "International Conference on Performance Engineering"
+from = 2010
+
+[[event]]
+year = 2010
+status = "held"
+ordinal = 1
+place = { city = "San Jose", country = "US" }
+url = "https://icpe2010.spec.org/"
+
+[[event]]
+year = 2011
+status = "held"
+ordinal = 2
+place = { city = "Karlsruhe", country = "DE" }
+url = "https://icpe2011.spec.org/"
+
+[[event]]
+year = 2012
+status = "held"
+ordinal = 3
+place = { city = "Boston", country = "US" }
+url = "https://icpe2012.spec.org/"
+
+[[event]]
+year = 2013
+status = "held"
+ordinal = 4
+place = { city = "Prague", country = "CZ" }
+url = "https://icpe2013.spec.org/"
+
+[[event]]
+year = 2014
+status = "held"
+ordinal = 5
+place = { city = "Dublin", country = "IE" }
+url = "https://icpe2014.spec.org/"
+
+[[event]]
+year = 2015
+status = "held"
+ordinal = 6
+start = 2015-01-31
+end = 2015-02-04
+place = { city = "Austin", country = "US" }
+url = "https://icpe2015.spec.org/"
+
+[[event]]
+year = 2016
+status = "held"
+ordinal = 7
+start = 2016-03-12
+end = 2016-03-16
+place = { city = "Delft", country = "NL" }
+url = "https://icpe2016.spec.org/"
+
+[[event]]
+year = 2017
+status = "held"
+ordinal = 8
+place = { city = "L'Aquila", country = "IT" }
+url = "https://icpe2017.spec.org/"
+
+[[event]]
+year = 2018
+status = "held"
+ordinal = 9
+start = 2018-04-09
+end = 2018-04-13
+place = { city = "Berlin", country = "DE" }
+url = "https://icpe2018.spec.org/"
+
+[[event]]
+year = 2019
+status = "held"
+ordinal = 10
+start = 2019-04-07
+end = 2019-04-11
+place = { city = "Mumbai", country = "IN" }
+url = "https://icpe2019.spec.org/"
+
+[[event]]
+year = 2020
+status = "held"
+ordinal = 11
+place = { city = "Edmonton", country = "CA" }
+mode = "virtual"
+url = "https://icpe2020.spec.org/"
+
+[[event]]
+year = 2021
+status = "held"
+ordinal = 12
+place = { city = "Rennes", country = "FR" }
+mode = "virtual"
+url = "https://icpe2021.spec.org/"
+
+[[event]]
+year = 2022
+status = "held"
+ordinal = 13
+place = { city = "Beijing", country = "CN" }
+mode = "virtual"
+url = "https://icpe2022.spec.org/"
+
+[[event]]
+year = 2023
+status = "held"
+ordinal = 14
+place = { city = "Coimbra", country = "PT" }
+url = "https://icpe2023.spec.org/"
+
+[[event]]
+year = 2024
+status = "held"
+ordinal = 15
+place = { city = "London", country = "GB" }
+url = "https://icpe2024.spec.org/"
+
+[[event]]
+year = 2025
+status = "held"
+ordinal = 16
+start = 2025-05-05
+end = 2025-05-09
+place = { city = "Toronto", country = "CA" }
+url = "https://icpe2025.spec.org/"
+
+[[event]]
+year = 2026
+status = "held"
+ordinal = 17
+place = { city = "Florence", country = "IT" }
+url = "https://icpe2026.spec.org/"
+
+[[event]]
+year = 2027
+status = "planned"
+ordinal = 18
+start = 2027-05-24
+end = 2027-05-28
+place = { city = "Gothenburg", country = "SE" }
+url = "https://icpe2027.spec.org/"
