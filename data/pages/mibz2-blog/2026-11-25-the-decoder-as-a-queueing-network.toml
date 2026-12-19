@@ -2,3 +2,5 @@ schema = 1
 url = "https://lmmx.github.io/mibz2/blog/2026-11-25-the-decoder-as-a-queueing-network/"
 text = "github:lmmx/mibz2@master:docs/site/blog/2026-11-25-the-decoder-as-a-queueing-network.md"
 title = "The decoder as a queueing network"
+mentions = ["nsdi/2006"]
+mined = 2026-12-19
