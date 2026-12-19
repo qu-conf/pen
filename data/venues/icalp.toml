@@ -502,6 +502,7 @@ end = 2022-07-08
 place = { city = "Paris", country = "FR" }
 mode = "hybrid"
 url = "https://icalp2022.irif.fr/"
+programme = { count = 136, source = "https://icalp2022.irif.fr/programme/" }
 
 [[event]]
 year = 2023
