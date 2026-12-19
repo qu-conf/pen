@@ -1,0 +1,48 @@
+# Every push and pull request: the store must load against the closed schema, the tests must
+# pass, and the site must build, twice, to the same bytes. The build runs in the image that
+# qu-conf/qu-conf.gitlab.io's pages job uses, so the digest printed here is the one to pin there.
+name: check
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-${{ github.event.pull_request.number || github.sha }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    container: python:3.13
+    env:
+      LC_ALL: C
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 1
+      - run: git config --global --add safe.directory "$GITHUB_WORKSPACE"
+      - name: Store
+        run: python3 -m pen check
+      - name: Tests
+        run: python3 -m unittest discover -s tests -t . -v
+      - name: Site
+        run: |
+          pip install --quiet --root-user-action=ignore -r requirements-site.txt
+          python3 build.py
+          first=$( (cd _site && find . -type f -print0 | sort -z | xargs -0 sha256sum) | sha256sum | cut -d' ' -f1)
+          python3 build.py
+          second=$( (cd _site && find . -type f -print0 | sort -z | xargs -0 sha256sum) | sha256sum | cut -d' ' -f1)
+          test "$first" = "$second" || { echo "::error::two builds of one commit differ"; exit 1; }
+          test -s _site/listings/llms.txt
+          echo "PEN_COMMIT: $GITHUB_SHA" | tee -a "$GITHUB_STEP_SUMMARY"
+          echo "PEN_DIGEST: $first" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Progress
+        if: always()
+        run: |
+          { echo '```'; python3 -m pen status --local; echo '```'; } >> "$GITHUB_STEP_SUMMARY"

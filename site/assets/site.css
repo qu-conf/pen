@@ -1,0 +1,4 @@
+/* conf⠶listings: dense tables, quiet details. */
+.md-typeset table:not([class]) { font-size: 0.72rem; }
+.md-typeset details { margin: 0.3em 0 0.6em; }
+.md-typeset ul li > p { margin: 0.15em 0; }

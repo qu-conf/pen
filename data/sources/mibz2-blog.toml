@@ -1,0 +1,15 @@
+schema = 1
+id = "mibz2-blog"
+name = "mibz2 research blog"
+kind = "blog"
+url = "https://lmmx.github.io/mibz2/blog/"
+text = "github:lmmx/mibz2@master:docs/site/blog/"
+how = """
+Every post is a Markdown file directly in docs/site/blog/ of lmmx/mibz2 (index.md is the
+listing, not a post); each file in docs/site/blog/conversations/ (an HTML transcript) is a page
+too. One page record per file: data/pages/mibz2-blog/<file stem>.toml, with url
+https://lmmx.github.io/mibz2/blog/<stem>/ for a post and
+https://lmmx.github.io/mibz2/blog/conversations/<file name> for a transcript, text
+github:lmmx/mibz2@master:docs/site/blog/<path>, and the title from the post's first heading
+or the transcript's <title>.
+"""
