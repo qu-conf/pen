@@ -2,3 +2,5 @@ schema = 1
 url = "https://arc.spin.systems/exp/2026/12/bsp-bridging/"
 text = "github:appendens/exp@master:2026/12/bsp-bridging.md"
 title = "A Bridging Model for Parallel Computation"
+mined = 2026-12-19
+mentions = []
