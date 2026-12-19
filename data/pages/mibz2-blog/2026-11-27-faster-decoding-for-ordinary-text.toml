@@ -2,3 +2,5 @@ schema = 1
 url = "https://lmmx.github.io/mibz2/blog/2026-11-27-faster-decoding-for-ordinary-text/"
 text = "github:lmmx/mibz2@master:docs/site/blog/2026-11-27-faster-decoding-for-ordinary-text.md"
 title = "Faster decoding for ordinary text, not just Wikidata"
+mentions = ["dcc/2012"]
+mined = 2026-12-19
