@@ -253,6 +253,12 @@ place = { city = "Vienna", country = "AT" }
 mode = "in-person"
 url = "https://www.ac.tuwien.ac.at/mfcs2022/"
 programme = { count = 83, source = "https://easychair.org/smart-program/MFCS2022/" }
+tags = ["algorithms", "automata-logic-semantics", "computational-complexity", "theory-of-computation"]
+theme = """
+The 47th MFCS, held in Vienna at the series' 50th anniversary and co-located with MATCH-UP 2022, had 78 contributed talks and five invited talks over five days of two parallel tracks. The programme leaned on parameterized and graph algorithms (cluster vertex deletion, metric dimension, vertex cover reduction, temporal connectivity labelings, long cycles), fair division and hedonic games, and the logic and automata side: regular monoidal languages, nested words, rational functions, bundled fragments of modal logic, and a quantum thread (the PBS-calculus and the LO_v-calculus for linear optical circuits).
+
+The invited speakers were Monika Henzinger on differentially private dynamic data structures, Thomas Henzinger on bidding games on graphs, Fedor Fomin on long cycles in graphs, Vijay Vazirani on online bipartite matching and Adwords, and Marta Kwiatkowska on probabilistic model checking for equilibria-based decision making. The VCLA student award ceremony was held alongside, and proceedings appeared in LIPIcs volume 241.
+"""
 
 [[event]]
 year = 2023
