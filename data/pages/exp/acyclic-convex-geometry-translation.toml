@@ -2,3 +2,5 @@ schema = 1
 url = "https://arc.spin.systems/exp/2026/12/acyclic-convex-geometry-translation/"
 text = "github:appendens/exp@master:2026/12/acyclic-convex-geometry-translation.md"
 title = "Translating Between the Representations of an Acyclic Convex Geometry of Bounded Degree"
+mined = 2026-12-19
+mentions = []
