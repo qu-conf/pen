@@ -2,3 +2,5 @@ schema = 1
 url = "https://lmmx.github.io/mibz2/blog/2026-11-20-where-the-decoding-work-goes/"
 text = "github:lmmx/mibz2@master:docs/site/blog/2026-11-20-where-the-decoding-work-goes.md"
 title = "Where the decoding work goes: random IDs in repetitive JSON"
+mentions = []
+mined = 2026-12-19
