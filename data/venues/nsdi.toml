@@ -3,6 +3,7 @@ id = "nsdi"
 kind = "symposium"
 organisers = ["USENIX", "ACM SIGCOMM", "ACM SIGOPS"]
 homepage = "https://www.usenix.org/conferences/byname/178"
+dblp = "conf/nsdi"
 frequency = "annual"
 tags = ["networking", "distributed-systems"]
 overview = """The USENIX Symposium on Networked Systems Design and Implementation covers the design principles, implementation and practical evaluation of networked and distributed systems, as USENIX's own event pages describe it.
