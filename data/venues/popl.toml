@@ -1,0 +1,460 @@
+schema = 1
+id = "popl"
+kind = "symposium"
+names = [{ acronym = "POPL", name = "ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages", from = 1973 }]
+organisers = ["ACM SIGPLAN", "ACM SIGACT"]
+homepage = "https://www.sigplan.org/Conferences/POPL/"
+dblp = "conf/popl"
+frequency = "annual"
+tags = ["programming-languages", "automata-logic-semantics"]
+overview = """
+The Symposium on Principles of Programming Languages addresses fundamental principles and important innovations in the design, definition, analysis and implementation of programming languages, programming systems and programming interfaces. It is sponsored by ACM SIGPLAN and ACM SIGACT, is held in cooperation with SIGLOG, and is the leading theory-leaning venue of the programming-languages community.
+
+The first symposium was held in Boston in 1973; there was none in 1974, and it has met every year since 1975, in January from 1997 onward and often alongside co-located workshops and symposia (PEPM, VMCAI, CPP, PADL, among others). Since 2017 its papers have been published open access in the journal Proceedings of the ACM on Programming Languages. Event dates recorded from 2016 on are those on the event's own site, which spans the whole week including co-located events; earlier dates are those of the main conference.
+"""
+
+[[event]]
+year = 1973
+status = "held"
+ordinal = 1
+place = { city = "Boston", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 1975
+status = "held"
+ordinal = 2
+place = { city = "Palo Alto", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 1976
+status = "held"
+ordinal = 3
+place = { city = "Atlanta", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 1977
+status = "held"
+ordinal = 4
+place = { city = "Los Angeles", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 1978
+status = "held"
+ordinal = 5
+place = { city = "Tucson", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 1979
+status = "held"
+ordinal = 6
+place = { city = "San Antonio", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 1980
+status = "held"
+ordinal = 7
+place = { city = "Las Vegas", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 1981
+status = "held"
+ordinal = 8
+place = { city = "Williamsburg", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 1982
+status = "held"
+ordinal = 9
+place = { city = "Albuquerque", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 1983
+status = "held"
+ordinal = 10
+place = { city = "Austin", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 1984
+status = "held"
+ordinal = 11
+place = { city = "Salt Lake City", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 1985
+status = "held"
+ordinal = 12
+place = { city = "New Orleans", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 1986
+status = "held"
+ordinal = 13
+place = { city = "St. Petersburg Beach", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 1987
+status = "held"
+ordinal = 14
+place = { city = "Munich", country = "DE" }
+mode = "in-person"
+
+[[event]]
+year = 1988
+status = "held"
+ordinal = 15
+place = { city = "San Diego", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 1989
+status = "held"
+ordinal = 16
+place = { city = "Austin", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 1990
+status = "held"
+ordinal = 17
+place = { city = "San Francisco", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 1991
+status = "held"
+ordinal = 18
+place = { city = "Orlando", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 1992
+status = "held"
+ordinal = 19
+place = { city = "Albuquerque", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 1993
+status = "held"
+ordinal = 20
+place = { city = "Charleston", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 1994
+status = "held"
+ordinal = 21
+place = { city = "Portland", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 1995
+status = "held"
+ordinal = 22
+place = { city = "San Francisco", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 1996
+status = "held"
+ordinal = 23
+place = { city = "St. Petersburg Beach", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 1997
+status = "held"
+ordinal = 24
+start = 1997-01-15
+end = 1997-01-17
+place = { city = "Paris", country = "FR" }
+mode = "in-person"
+url = "http://www.cs.umd.edu/~pugh/popl97/"
+
+[[event]]
+year = 1998
+status = "held"
+ordinal = 25
+place = { city = "San Diego", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 1999
+status = "held"
+ordinal = 26
+start = 1999-01-20
+end = 1999-01-22
+place = { city = "San Antonio", country = "US" }
+mode = "in-person"
+url = "http://www.cs.princeton.edu/~appel/popl99/"
+
+[[event]]
+year = 2000
+status = "held"
+ordinal = 27
+place = { city = "Boston", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 2001
+status = "held"
+ordinal = 28
+place = { city = "London", country = "GB" }
+mode = "in-person"
+
+[[event]]
+year = 2002
+status = "held"
+ordinal = 29
+place = { city = "Portland", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 2003
+status = "held"
+ordinal = 30
+place = { city = "New Orleans", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 2004
+status = "held"
+ordinal = 31
+start = 2004-01-14
+end = 2004-01-16
+place = { city = "Venice", country = "IT" }
+mode = "in-person"
+url = "http://cristal.inria.fr/POPL2004/"
+
+[[event]]
+year = 2005
+status = "held"
+ordinal = 32
+start = 2005-01-12
+end = 2005-01-14
+place = { city = "Long Beach", country = "US" }
+mode = "in-person"
+url = "http://www.cs.princeton.edu/~dpw/popl/05/"
+
+[[event]]
+year = 2006
+status = "held"
+ordinal = 33
+start = 2006-01-11
+end = 2006-01-13
+place = { city = "Charleston", country = "US" }
+mode = "in-person"
+url = "http://www.cs.princeton.edu/~dpw/popl/06/"
+
+[[event]]
+year = 2007
+status = "held"
+ordinal = 34
+start = 2007-01-17
+end = 2007-01-19
+place = { city = "Nice", country = "FR" }
+mode = "in-person"
+url = "http://www.cs.ucsd.edu/popl/07/"
+
+[[event]]
+year = 2008
+status = "held"
+ordinal = 35
+start = 2008-01-10
+end = 2008-01-12
+place = { city = "San Francisco", country = "US" }
+mode = "in-person"
+url = "http://www.cs.ucsd.edu/popl/08/"
+
+[[event]]
+year = 2009
+status = "held"
+ordinal = 36
+start = 2009-01-21
+end = 2009-01-23
+place = { city = "Savannah", country = "US" }
+mode = "in-person"
+url = "http://www.cs.ucsd.edu/popl/09/"
+
+[[event]]
+year = 2010
+status = "held"
+ordinal = 37
+place = { city = "Madrid", country = "ES" }
+mode = "in-person"
+
+[[event]]
+year = 2011
+status = "held"
+ordinal = 38
+place = { city = "Austin", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 2012
+status = "held"
+ordinal = 39
+place = { city = "Philadelphia", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 2013
+status = "held"
+ordinal = 40
+start = 2013-01-23
+end = 2013-01-25
+place = { city = "Rome", country = "IT" }
+mode = "in-person"
+url = "http://popl.mpi-sws.org/2013/"
+
+[[event]]
+year = 2014
+status = "held"
+ordinal = 41
+start = 2014-01-22
+end = 2014-01-24
+place = { city = "San Diego", country = "US" }
+mode = "in-person"
+url = "http://popl.mpi-sws.org/2014/"
+
+[[event]]
+year = 2015
+status = "held"
+ordinal = 42
+start = 2015-01-15
+end = 2015-01-17
+place = { city = "Mumbai", country = "IN" }
+mode = "in-person"
+url = "http://popl.mpi-sws.org/2015/"
+
+[[event]]
+year = 2016
+status = "held"
+ordinal = 43
+start = 2016-01-20
+end = 2016-01-23
+place = { city = "St. Petersburg", country = "US" }
+mode = "in-person"
+url = "https://conf.researchr.org/home/POPL-2016"
+
+[[event]]
+year = 2017
+status = "held"
+ordinal = 44
+start = 2017-01-15
+end = 2017-01-21
+place = { city = "Paris", country = "FR" }
+mode = "in-person"
+url = "https://conf.researchr.org/home/POPL-2017"
+
+[[event]]
+year = 2018
+status = "held"
+ordinal = 45
+start = 2018-01-07
+end = 2018-01-13
+place = { city = "Los Angeles", country = "US" }
+mode = "in-person"
+url = "https://conf.researchr.org/home/POPL-2018"
+
+[[event]]
+year = 2019
+status = "held"
+ordinal = 46
+start = 2019-01-13
+end = 2019-01-19
+place = { city = "Cascais", country = "PT" }
+mode = "in-person"
+url = "https://conf.researchr.org/home/POPL-2019"
+
+[[event]]
+year = 2020
+status = "held"
+ordinal = 47
+start = 2020-01-19
+end = 2020-01-25
+place = { city = "New Orleans", country = "US" }
+mode = "in-person"
+url = "https://popl20.sigplan.org/"
+
+[[event]]
+year = 2021
+status = "held"
+ordinal = 48
+start = 2021-01-17
+end = 2021-01-22
+place = "unknown"
+mode = "virtual"
+url = "https://popl21.sigplan.org/"
+
+[[event]]
+year = 2022
+status = "held"
+ordinal = 49
+start = 2022-01-16
+end = 2022-01-28
+place = { city = "Philadelphia", country = "US" }
+mode = "hybrid"
+url = "https://popl22.sigplan.org/"
+
+[[event]]
+year = 2023
+status = "held"
+ordinal = 50
+start = 2023-01-15
+end = 2023-01-21
+place = { city = "Boston", country = "US" }
+mode = "hybrid"
+url = "https://popl23.sigplan.org/"
+
+[[event]]
+year = 2024
+status = "held"
+ordinal = 51
+start = 2024-01-14
+end = 2024-01-20
+place = { city = "London", country = "GB" }
+mode = "hybrid"
+url = "https://popl24.sigplan.org/"
+
+[[event]]
+year = 2025
+status = "held"
+ordinal = 52
+start = 2025-01-19
+end = 2025-01-25
+place = { city = "Denver", country = "US" }
+mode = "hybrid"
+url = "https://popl25.sigplan.org/"
+
+[[event]]
+year = 2026
+status = "held"
+ordinal = 53
+start = 2026-01-11
+end = 2026-01-17
+place = { city = "Rennes", country = "FR" }
+mode = "in-person"
+url = "https://popl26.sigplan.org/"
+
+[[event]]
+year = 2027
+status = "planned"
+ordinal = 54
+start = 2027-01-10
+end = 2027-01-16
+place = { city = "Mexico City", country = "MX" }
+url = "https://popl27.sigplan.org/"

@@ -1,0 +1,3 @@
+id = "programming-languages"
+label = "Programming languages"
+description = "The design, semantics, type systems, analysis, verification and implementation of programming languages and programming systems: language design, type theory, program analysis, program verification, compilers, language runtimes and language-based security, as opposed to the underlying logic and automata theory."
