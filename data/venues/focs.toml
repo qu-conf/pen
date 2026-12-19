@@ -8,6 +8,7 @@ names = [
 ]
 organisers = ["IEEE Computer Society TC on Mathematical Foundations of Computing"]
 homepage = "https://ieee-focs.org/"
+dblp = "conf/focs"
 frequency = "annual"
 tags = ["algorithms", "computational-complexity", "theory-of-computation"]
 overview = """
