@@ -7,7 +7,7 @@ names = [
 organisers = ["USENIX", "ACM SIGOPS"]
 homepage = "https://www.usenix.org/conferences/byname/179"
 dblp = "conf/osdi"
-frequency = "annual"
+frequency = "irregular"
 tags = ["operating-systems", "distributed-systems"]
 overview = """
 The USENIX Symposium on Operating Systems Design and Implementation is the flagship systems conference of USENIX, held in cooperation with ACM SIGOPS (the 1996 and 2000 meetings were co-sponsored by ACM SIGOPS and IEEE TCOS). Its own pages describe it as a forum for the design, implementation and implications of systems software.
@@ -23,7 +23,7 @@ start = 1994-11-14
 end = 1994-11-17
 place = { city = "Monterey", country = "US" }
 mode = "in-person"
-url = "unknown"
+url = "https://www.usenix.org/conference/osdi94"
 
 [[event]]
 year = 1996
