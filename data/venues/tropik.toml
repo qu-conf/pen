@@ -1,0 +1,164 @@
+schema = 1
+id = "tropik"
+kind = "meetup"
+names = [{ acronym = "Tropik", name = "Tropik" }]
+organisers = ["Tropik (research collective, journal and podcast)"]
+homepage = "https://tropik.space"
+dblp = "unknown"
+frequency = "irregular"
+tags = ["philosophy", "literature"]
+overview = """
+Tropik describes itself as a research collective, journal and podcast investigating metaphysics, mathematics, poetics and software. Its events page lists a reading group that meets for discussion evenings, usually on the first Saturday of the month at 19:00 or 20:00 (UK time), each devoted to a single book or text, with participation arranged by email to the editor.
+
+The listed texts began in 2024 with Jena Romanticism and Novalis, moved through Hölderlin, Plato, Schelling, Schlegel and Parmenides, then Sarduy, Lispector and Spinoza (2025), and the announced programme runs to January 2028 across novels, philosophy and poetics (Beckett, Kavan, Maimon, Cavendish, Benjamin, Khlebnikov, Browne, de Quincey and others). Meetings are irregular in spacing: there is no listed meeting between July 2025 and October 2026.
+"""
+
+[[event]]
+year = 2024
+slug = "05-04"
+status = "held"
+
+[[event]]
+year = 2024
+slug = "07-27"
+status = "held"
+
+[[event]]
+year = 2024
+slug = "08-17"
+status = "held"
+
+[[event]]
+year = 2024
+slug = "09-07"
+status = "held"
+
+[[event]]
+year = 2024
+slug = "09-28"
+status = "held"
+
+[[event]]
+year = 2024
+slug = "10-26"
+status = "held"
+
+[[event]]
+year = 2024
+slug = "11-02"
+status = "held"
+
+[[event]]
+year = 2024
+slug = "11-30"
+status = "held"
+
+[[event]]
+year = 2024
+slug = "12-01"
+status = "held"
+
+[[event]]
+year = 2024
+slug = "12-22"
+status = "held"
+
+[[event]]
+year = 2025
+slug = "01-25"
+status = "held"
+
+[[event]]
+year = 2025
+slug = "02-22"
+status = "held"
+
+[[event]]
+year = 2025
+slug = "03-29"
+status = "held"
+
+[[event]]
+year = 2025
+slug = "05-31"
+status = "held"
+
+[[event]]
+year = 2025
+slug = "06-21"
+status = "held"
+
+[[event]]
+year = 2025
+slug = "07-26"
+status = "held"
+
+[[event]]
+year = 2026
+slug = "10-10"
+status = "held"
+
+[[event]]
+year = 2026
+slug = "12-05"
+status = "planned"
+
+[[event]]
+year = 2027
+slug = "02-06"
+status = "planned"
+
+[[event]]
+year = 2027
+slug = "03-06"
+status = "planned"
+
+[[event]]
+year = 2027
+slug = "04-03"
+status = "planned"
+
+[[event]]
+year = 2027
+slug = "05-01"
+status = "planned"
+
+[[event]]
+year = 2027
+slug = "06-05"
+status = "planned"
+
+[[event]]
+year = 2027
+slug = "07-03"
+status = "planned"
+
+[[event]]
+year = 2027
+slug = "08-07"
+status = "planned"
+
+[[event]]
+year = 2027
+slug = "09-04"
+status = "planned"
+
+[[event]]
+year = 2027
+slug = "10-02"
+status = "planned"
+
+[[event]]
+year = 2027
+slug = "11-06"
+status = "planned"
+
+[[event]]
+year = 2027
+slug = "12-04"
+status = "planned"
+
+[[event]]
+year = 2028
+slug = "01-01"
+status = "planned"
