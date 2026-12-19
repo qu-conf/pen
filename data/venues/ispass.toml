@@ -6,6 +6,7 @@ names = [
 ]
 organisers = ["IEEE Computer Society"]
 homepage = "https://ispass.org/"
+dblp = "conf/ispass"
 frequency = "annual"
 tags = ["computer-architecture", "performance-analysis"]
 overview = """
