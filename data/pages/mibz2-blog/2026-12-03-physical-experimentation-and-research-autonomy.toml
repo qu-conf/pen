@@ -2,3 +2,5 @@ schema = 1
 url = "https://lmmx.github.io/mibz2/blog/2026-12-03-physical-experimentation-and-research-autonomy/"
 text = "github:lmmx/mibz2@master:docs/site/blog/2026-12-03-physical-experimentation-and-research-autonomy.md"
 title = "Physical experimentation and the conditions of research autonomy"
+mentions = []
+mined = 2026-12-19
