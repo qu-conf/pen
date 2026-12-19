@@ -74,6 +74,9 @@ end = 2004-12-08
 place = { city = "San Francisco", country = "US" }
 mode = "in-person"
 url = "https://www.usenix.org/legacy/events/osdi04/"
+programme = { count = 27, source = "https://www.usenix.org/legacy/events/osdi04/tech/" }
+tags = ["operating-systems", "distributed-systems", "networking", "software-testing"]
+theme = """The 6th OSDI, in San Francisco, ran 27 papers over three days, with Best Paper awards going to Recovering Device Drivers (shadow drivers) and to Using Model Checking to Find Serious File System Errors. Dependability dominated: driver isolation and reuse, microreboots, automated management and misconfiguration troubleshooting, and bug finding. It also carried the storage and distributed-systems work that became canonical, notably Chain Replication and Google's MapReduce, alongside Boxwood, SUNDR, FUSE and PlanetSeer, and a Network Architecture session on one-hop source routing, CoDNS and middleboxes."""
 
 [[event]]
 year = 2006
