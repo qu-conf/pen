@@ -312,6 +312,11 @@ end = 2026-07-30
 place = { city = "Philadelphia", country = "US" }
 mode = "in-person"
 url = "https://www.icm2026.org/"
+tags = ["mathematics"]
+theme = """
+The scientific programme was a single schedule of invited lectures, prize lectures and panels, in the Terrace Ballroom for plenary lectures and in parallel rooms for section lectures, running from the opening ceremony and prize laudationes on 23 July to the closing plenaries on 30 July. Artificial intelligence was a visible new strand, with panels on AI for mathematics, mathematics for AI and AI in college mathematics education, and public lectures by Terence Tao, Geordie Williamson and Alex Kontorovich; mathematics education and outreach were run as roundtables alongside the research sections. Two lectures (Pavel Panteleev's and the Abel Lecture by Laszlo Lovasz) are marked cancelled in the listing.
+"""
+programme = { count = 220, source = "https://www.icm2026.org/event/ac193975-5d24-4628-8c30-ddb23de19a8b/Invited-Lectures-and-Panel" }
 
 [[event]]
 year = 2030
