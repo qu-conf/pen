@@ -2,3 +2,5 @@ schema = 1
 url = "https://arc.spin.systems/exp/2026/12/simple-bwt/"
 text = "github:appendens/exp@master:2026/12/simple-bwt.md"
 title = "Words with Simple Burrows-Wheeler Transforms"
+mined = 2026-12-19
+mentions = []
