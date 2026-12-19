@@ -177,6 +177,15 @@ mode = "in-person"
 url = "https://cs.gssi.it/sea2018/"
 
 [[event]]
+year = 2019
+status = "held"
+start = 2019-06-24
+end = 2019-06-29
+place = { city = "Kalamata", country = "GR" }
+mode = "in-person"
+url = "unknown"
+
+[[event]]
 year = 2020
 status = "held"
 ordinal = 18
