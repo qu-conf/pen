@@ -2,3 +2,5 @@ schema = 1
 url = "https://lmmx.github.io/mibz2/blog/2026-12-17-performance-described-by-a-program/"
 text = "github:lmmx/mibz2@master:docs/site/blog/2026-12-17-performance-described-by-a-program.md"
 title = "A program's performance, described by a smaller program"
+mentions = ["sosp/1993", "sc/2002", "issta/2006", "icpe/2012", "eurosys/2020", "nsdi/2022", "osdi/2024", "popl/2022", "popl/2024"]
+mined = 2026-12-19
