@@ -241,6 +241,7 @@ mode = "in-person"
 year = 2002
 status = "held"
 ordinal = 29
+place = { city = "Anchorage", country = "US" }
 
 [[event]]
 year = 2003
