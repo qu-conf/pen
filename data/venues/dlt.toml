@@ -3,10 +3,12 @@ id = "dlt"
 kind = "conference"
 names = [{ acronym = "DLT", name = "International Conference on Developments in Language Theory", from = 1993 }]
 dblp = "conf/dlt"
-frequency = "annual"
+frequency = "irregular"
+homepage = "https://math.utu.fi/dlt/"
+organisers = ["EATCS"]
 tags = ["automata-logic-semantics", "theory-of-computation"]
 overview = """
-The International Conference on Developments in Language Theory covers formal language theory and automata: grammars, acceptors and transducers for words, trees and graphs, algebraic theories of automata, combinatorics and algorithms on words, cellular automata and decidability questions. It began in Turku in 1993 and met every second year (1993, 1995, 1997, 1999), with proceedings from World Scientific, and has met every year since 2001, with proceedings in Springer's Lecture Notes in Computer Science. The 2020 meeting, due in Tampa, was cancelled because of the COVID-19 pandemic, though its proceedings were published; the 2021 and 2022 meetings were hybrid.
+The International Conference on Developments in Language Theory covers formal language theory and automata: grammars, acceptors and transducers for words, trees and graphs, algebraic theories of automata, combinatorics and algorithms on words, cellular automata and decidability questions. It began in Turku in 1993 and met every second year (1993, 1995, 1997, 1999), with proceedings from World Scientific, and has met every year since 2001, the meetings of 1993 to 1999 having been in odd years only (the World Scientific volumes dated 1994, 1996 and 2000 are the proceedings of the 1993, 1995 and 1999 meetings), with proceedings in Springer's Lecture Notes in Computer Science. The 2020 meeting, due in Tampa, was cancelled because of the COVID-19 pandemic, though its proceedings were published; the 2021 meeting was hybrid and the 2022 meeting was held in person.
 """
 
 [[event]]
@@ -25,6 +27,7 @@ place = { city = "Magdeburg", country = "DE" }
 year = 1997
 status = "held"
 ordinal = 3
+place = { city = "Thessaloniki", country = "GR" }
 
 [[event]]
 year = 1999
@@ -216,6 +219,7 @@ ordinal = 24
 start = 2020-05-11
 end = 2020-05-15
 place = { city = "Tampa", country = "US" }
+url = "http://knot.math.usf.edu/dlt2020"
 
 [[event]]
 year = 2021
@@ -233,7 +237,8 @@ ordinal = 26
 start = 2022-05-09
 end = 2022-05-13
 place = { city = "Tampa", country = "US" }
-mode = "hybrid"
+mode = "in-person"
+url = "https://www.usf.edu/dlt2022"
 
 [[event]]
 year = 2023
@@ -242,6 +247,7 @@ ordinal = 27
 start = 2023-06-12
 end = 2023-06-16
 place = { city = "Umeå", country = "SE" }
+url = "https://dltwords2023.cs.umu.se/"
 
 [[event]]
 year = 2024
@@ -259,6 +265,7 @@ ordinal = 29
 start = 2025-08-19
 end = 2025-08-22
 place = { city = "Seoul", country = "KR" }
+url = "https://cida.uos.ac.kr/dlt2025/"
 
 [[event]]
 year = 2026
@@ -267,3 +274,4 @@ ordinal = 30
 start = 2026-06-30
 end = 2026-07-03
 place = { city = "Rouen", country = "FR" }
+url = "https://dlt-ncma-2026.sciencesconf.org/"
