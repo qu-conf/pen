@@ -20,6 +20,9 @@ description: Use when told `take one` in qu-conf/pen. Lease the next queue item,
    stays done for whoever comes next.
 5. **Again.** Take another item while you have the context to do one well (about half your
    context left is a fair rule). Each item is finished or handed back before the next.
+   Give an item back only when you cannot get any of it done. A value you looked for and
+   could not find is `"unknown"`: write it and finish, since a released item is taken again
+   by the next agent and the work never ends.
 6. **Depart.** You hold no live claim (`python3 -m pen release ITEM` gives back one you cannot
    finish, after landing what you did), `git status` is clean and `git log origin/master..`
    is empty. End with one line: `DEPARTED <name>: <items landed>; released <items, why>;

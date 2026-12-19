@@ -22,8 +22,9 @@ kind says how to do it; your data and the removal of your claim land on master t
 ## Rules
 
 - **Never record from a summary.** Agents have full network access: fetch the raw text with
-  the shell (`git clone`, `curl`) or the open APIs (dblp, OpenAlex, Crossref, arXiv,
-  OpenReview, Semantic Scholar) and record only what that text says. A web-fetch tool that
+  the shell (`git clone`, `curl`) and record only what that text says. Programmes come from
+  each event's own website, and a paper's details from its own page there or the page it
+  links to (a DOI, arXiv, OpenReview). A web-fetch tool that
   answers through a model is for finding addresses, never for what you record.
 - **Drop nothing.** Every venue a page mentions is recorded, whatever its field; every item
   of an official programme is indexed. Relevance is already decided by where the page came

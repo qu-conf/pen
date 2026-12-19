@@ -9,7 +9,12 @@ from dataclasses import dataclass
 from . import schema
 from .store import ROOT
 
-KINDS = ("source", "page", "venue", "programme")  # pipeline order
+KINDS = ("source", "page", "venue", "programme")
+
+# The order work is taken in. A venue whose file or events are missing comes before the
+# programmes, because programmes need events to exist; a venue that only lacks its own details
+# (overview, tags, homepage) comes after them, so the papers are never held up behind it.
+RANK = {"source": 0, "page": 1, "venue-events": 2, "programme": 3, "venue": 4}
 
 
 @dataclass(frozen=True)
@@ -17,10 +22,11 @@ class Item:
     id: str
     kind: str
     why: str
-    weight: int  # how many recorded mentions lead to it; higher first within a kind
+    weight: int  # higher first within a rank: pages' mentions, then (for an event) recency
+    rank: int = -1
 
     def sort_key(self):
-        return (KINDS.index(self.kind), -self.weight, self.id)
+        return (self.rank if self.rank >= 0 else RANK[self.kind], -self.weight, self.id)
 
 
 def settings(root=ROOT):
@@ -41,32 +47,34 @@ def mention_counts(store):
 
 
 def venue_gaps(store, vid, v, mentioned_events):
-    """What is missing from one venue's file, as short phrases."""
-    gaps = []
+    """What is missing from one venue's file, as short phrases, and whether any of it is an
+    event that must exist before its programme can be indexed."""
+    gaps, blocking = [], False
     have = {schema.event_id(e) for e in v.get("event", [])}
     missing = sorted(e.split("/", 1)[1] for e in mentioned_events if e.split("/", 1)[1] not in have)
     if missing:
         gaps.append("mentioned events missing: " + ", ".join(missing))
-    for k in ("overview", "tags", "frequency", "homepage", "dblp"):
-        if k not in v:
-            gaps.append(f"no {k}")
+        blocking = True
     events = v.get("event", [])
     if not events:
         gaps.append("no events")
+        blocking = True
     if v.get("frequency") == "annual" and events:
         years = {e["year"] for e in events}
         holes = [y for y in range(min(years), max(years) + 1) if y not in years]
         if holes:
             gaps.append("years missing: " + ", ".join(map(str, holes)))
-    thin = []
-    for e in events:
-        need = schema.EVENT_DETAILS if e["status"] == "held" else ("url",)
-        lack = [k for k in need if k not in e]
-        if lack:
-            thin.append(f"{schema.event_id(e)} ({', '.join(lack)})")
-    if thin:
-        gaps.append("event details missing: " + "; ".join(thin))
-    return gaps
+            blocking = True
+    for k in ("overview", "tags", "frequency", "homepage", "dblp"):
+        if k not in v:
+            gaps.append(f"no {k}")
+    return gaps, blocking
+
+
+def event_gaps(e):
+    """What one event lacks; filled by its programme item, from the event's own website."""
+    need = schema.EVENT_DETAILS if e["status"] == "held" else ("url",)
+    return [k for k in need if k not in e]
 
 
 def items(store, today=None, stale_days=0):
@@ -88,28 +96,33 @@ def items(store, today=None, stale_days=0):
         by_venue.setdefault(m.split("/")[0], set()).add(m)
     for vid in sorted(set(vcount) | set(store.venues)):
         if vid not in store.venues:
-            out.append(Item(f"venue:{vid}", "venue", "no venue file yet", vcount[vid]))
+            out.append(Item(f"venue:{vid}", "venue", "no venue file yet", vcount[vid], RANK["venue-events"]))
             continue
-        gaps = venue_gaps(store, vid, store.venues[vid], by_venue.get(vid, ()))
+        gaps, blocking = venue_gaps(store, vid, store.venues[vid], by_venue.get(vid, ()))
         if gaps:
-            out.append(Item(f"venue:{vid}", "venue", "; ".join(gaps), vcount[vid]))
+            rank = RANK["venue-events"] if blocking else RANK["venue"]
+            out.append(Item(f"venue:{vid}", "venue", "; ".join(gaps), vcount[vid], rank))
     for vid, eid, e in store.events():
-        if e["status"] != "held":
-            continue
         key = f"{vid}/{eid}"
-        have = len(store.programmes.get(key, ()))
-        ref = e.get("programme")
-        weight = ecount[key] + vcount[vid]
-        reading = [k for k in schema.EVENT_READING if k not in e]
-        if ref is None:
-            why = "find the official listing; record its count and source"
-        elif ref != schema.UNKNOWN and have < ref["count"]:
-            why = f"{have} of {ref['count']} items indexed"
-        elif reading:
-            why = f"programme complete; write the event's {' and '.join(reading)} from it"
-        else:
+        details = event_gaps(e)
+        whys = []
+        if e["status"] == "held":
+            have = len(store.programmes.get(key, ()))
+            ref = e.get("programme")
+            reading = [k for k in schema.EVENT_READING if k not in e]
+            if ref is None:
+                whys.append("find the programme on the event's website; record its count and address")
+            elif ref != schema.UNKNOWN and have < ref["count"]:
+                whys.append(f"{have} of {ref['count']} items indexed")
+            elif reading:
+                whys.append(f"programme complete; write the event's {' and '.join(reading)} from it")
+        if details:
+            whys.append("event details missing: " + ", ".join(details))
+        if not whys:
             continue
-        out.append(Item(f"programme:{key}", "programme", why, weight))
+        # events a page names come first, then the most recent
+        weight = ecount[key] * 10000 + e["year"]
+        out.append(Item(f"programme:{key}", "programme", "; ".join(whys), weight))
     return sorted(out, key=Item.sort_key)
 
 

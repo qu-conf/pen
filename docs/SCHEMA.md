@@ -56,10 +56,11 @@ An `[[event]]` table in its venue's file. Its identifier is `year`, or `year-slu
 | `theme` | | prose: what this year was about, as its programme shows |
 | `programme` | | `{ count, source }`: the number of items the official listing has, and its URL; or `"unknown"` when no listing exists |
 
-Completing a venue fills each held event's `start`, `end`, `place`, `mode` and `url` (a
-cancelled or planned event needs only `url`). Indexing its programme fills `programme`, then
-`theme` and `tags`, written from the programme once it is indexed (`tags = []` when none
-applies). The queue leaves an event alone once all of these are present.
+Completing a venue lists its events. Each event's own item, done from the event's website,
+fills its `start`, `end`, `place`, `mode` and `url` (a cancelled or planned event needs only
+`url`), then `programme` and every item of it, then `theme` and `tags`, written from the
+indexed programme (`tags = []` when none applies). The queue leaves an event alone once all
+of these are present.
 
 ## Programme item
 
