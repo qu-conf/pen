@@ -344,6 +344,8 @@ url = "https://www.iscaconf.org/isca2012/"
 year = 2013
 status = "held"
 ordinal = 40
+start = 2013-06-23
+end = 2013-06-27
 place = { city = "Tel Aviv", country = "IL" }
 mode = "in-person"
 url = "https://www.iscaconf.org/isca2013/"
@@ -380,6 +382,8 @@ url = "https://www.iscaconf.org/isca2016/index.html"
 year = 2017
 status = "held"
 ordinal = 44
+start = 2017-06-24
+end = 2017-06-28
 place = { city = "Toronto", country = "CA" }
 mode = "in-person"
 url = "https://www.iscaconf.org/isca2017/"
@@ -398,6 +402,8 @@ url = "https://www.iscaconf.org/isca2018/"
 year = 2019
 status = "held"
 ordinal = 46
+start = 2019-06-22
+end = 2019-06-26
 place = { city = "Phoenix", country = "US" }
 mode = "in-person"
 url = "https://www.iscaconf.org/isca2019/"
