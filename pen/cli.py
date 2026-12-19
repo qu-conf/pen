@@ -199,7 +199,12 @@ def take(item, by):
         print(f"renewed {item} as {by}: lease {minutes} minutes from {stamp}")
         return
     git(*AUTHOR, "commit", "-q", "-m", f"{'Renew' if renewing else 'Claim'} {item}")
-    push_with_retry(f"lost the race for {item}: someone else claimed it first")
+    try:
+        push_with_retry(f"lost the race for {item}: someone else claimed it first")
+    except SystemExit:
+        # Drop the unpushed claim commit that lost, so the next sync() starts from origin/master.
+        git("reset", "-q", "--hard", "origin/master", check=False)
+        raise
     print(f"{'renewed' if renewing else 'claimed'} {item} as {by}: lease {minutes} minutes from {stamp}")
 
 
