@@ -1,0 +1,4 @@
+schema = 1
+url = "https://arc.spin.systems/exp/2026/12/stateful-traversal-fusion/"
+text = "github:appendens/exp@master:2026/12/stateful-traversal-fusion.md"
+title = "When do stateful traversals fuse?"

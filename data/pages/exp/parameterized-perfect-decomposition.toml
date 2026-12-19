@@ -1,0 +1,4 @@
+schema = 1
+url = "https://arc.spin.systems/exp/2026/12/parameterized-perfect-decomposition/"
+text = "github:appendens/exp@master:2026/12/parameterized-perfect-decomposition.md"
+title = "Perfect Decompositions for Small-Space Parameterized Pattern Matching"

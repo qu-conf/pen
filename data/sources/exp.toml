@@ -4,6 +4,7 @@ name = "arc⠶exp: expositions of combinatorics papers"
 kind = "blog"
 url = "https://arc.spin.systems/exp/"
 text = "github:appendens/exp@master:"
+enumerated = 2026-12-19
 how = """
 Every post is YYYY/MM/<slug>.md in appendens/exp; the README table lists them all. The
 <slug>.katex.md, <slug>.prolegomenon.md and <slug>.prolegomenon.katex.md files beside a post

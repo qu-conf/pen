@@ -1,0 +1,4 @@
+schema = 1
+url = "https://arc.spin.systems/exp/2026/12/phased-de-bruijn/"
+text = "github:appendens/exp@master:2026/12/phased-de-bruijn.md"
+title = "Phased Multi de Bruijn Sequences"
