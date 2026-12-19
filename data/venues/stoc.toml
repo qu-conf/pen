@@ -512,6 +512,7 @@ end = 2018-06-29
 place = { city = "Los Angeles", country = "US" }
 mode = "in-person"
 url = "https://acm-stoc.org/stoc2018/"
+programme = { count = 127, source = "https://acm-stoc.org/stoc2018/stocprogram.html" }
 
 [[event]]
 year = 2019
