@@ -1,0 +1,3 @@
+id = "data-compression"
+label = "Data compression"
+description = "Lossless and lossy compression of data: source coding and entropy coding, dictionary and context-modelling methods, text, image, video and audio coding, compressed data structures and indexes, and rate-distortion theory. Use for sessions whose subject is representing data in fewer bits."
