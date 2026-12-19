@@ -7,8 +7,10 @@ description: Use for a `programme:<venue>/<event>` item in qu-conf/pen. Record t
 
 1. **Find the official listing**: the event site's accepted-papers or programme page, or the
    published proceedings' table of contents (ACM DL, USENIX, PMLR, LIPIcs, ACL Anthology,
-   OpenReview). Prefer the most complete one that has abstracts and links. Read it raw: a
-   page fetched whole, a browser snapshot, the publisher's export.
+   OpenReview). Prefer the most complete one that has abstracts and links. Read it raw: the
+   page fetched whole with `curl`, the publisher's export, or an API (dblp for the table of
+   contents, OpenReview, Crossref and OpenAlex for abstracts and DOIs). Every abstract is
+   recorded in full where one is published.
 2. **Count before indexing.** Set the event's `programme = { count = N, source = "<url>" }`,
    N being every item the listing contains: papers, keynotes, invited talks, tutorials,
    posters, panels. Land this first: from then on a shortfall shows. If no listing exists,

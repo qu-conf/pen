@@ -9,8 +9,8 @@ Mining reads a page whole and records every venue or event it refers to, so that
 completed and indexed. It fails by dropping things, so the reading is checked mechanically.
 
 1. **Get the raw text.** From the page's `text` (a file in a git repository, read from a clone),
-   else the whole page fetched by the shell, else a browser snapshot saved to a file. Never a
-   web-fetch answer. Read the source's `how` for what belongs to the page (for exp, the post,
+   else the whole page fetched with `curl` and saved to a file. Never a web-fetch answer. A
+   cited paper's metadata comes from its DOI (Crossref), arXiv (export.arxiv.org) or dblp. Read the source's `how` for what belongs to the page (for exp, the post,
    its prolegomenon, and the metadata of the paper it is about).
 2. **Read it through, in order**, including references, footnotes, link targets and figure
    captions. Each venue or event met is a mention:
