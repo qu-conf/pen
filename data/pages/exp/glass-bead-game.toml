@@ -2,3 +2,5 @@ schema = 1
 url = "https://arc.spin.systems/exp/2026/12/glass-bead-game/"
 text = "github:appendens/exp@master:2026/12/glass-bead-game.md"
 title = "Mathematics and the Glass Bead Game"
+mined = 2026-12-19
+mentions = ["icm/2026"]
