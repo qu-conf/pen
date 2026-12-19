@@ -1,0 +1,267 @@
+schema = 1
+id = "ispass"
+kind = "symposium"
+names = [
+  { acronym = "ISPASS", name = "IEEE International Symposium on Performance Analysis of Systems and Software", from = 2000 },
+]
+organisers = ["IEEE Computer Society"]
+homepage = "https://ispass.org/"
+frequency = "annual"
+tags = ["computer-architecture", "performance-analysis"]
+overview = """
+ISPASS, the IEEE International Symposium on Performance Analysis of Systems and Software, is an annual forum for the measurement, characterization, modelling and simulation of computer systems and software: work on how systems actually behave rather than only how they are designed. It has been held every year since 2000 under the sponsorship of the IEEE Computer Society, and has been supported by its Technical Committee on Computer Architecture (TCCA) and Technical Committee on Microarchitecture (TCuARCH); the 2000s sites also name a Technical Committee on Internet as sponsor.
+
+Its scope covers methodology (analytical modelling, statistical methods, simulation, tracing and profiling, hardware performance counters, power, thermal, variability and reliability models), hardware (multicore and many-core processors, accelerators and GPUs, memory and storage, embedded and mobile systems, datacenters, HPC, networks, quantum computing), workloads and software (managed languages, virtualization, datacenter workloads, multimedia, machine learning training and inference) and foundations (metrics, bottleneck identification, visualization). It welcomes confirmations and refutations of prior results and tool and benchmark papers. Later editions add extended poster abstracts, workshops and tutorials, and an optional artifact evaluation that awards IEEE reproducibility badges. Early editions were held in Austin, Texas most years, and the symposium has since moved between North America, Europe and Asia; the 2020 and 2021 editions were virtual.
+"""
+
+[[event]]
+year = 2000
+status = "held"
+start = 2000-04-24
+end = 2000-04-25
+place = { city = "Austin", country = "US" }
+mode = "in-person"
+url = "https://ispass.org/ispass2000/"
+
+[[event]]
+year = 2001
+status = "held"
+start = 2001-11-04
+end = 2001-11-06
+place = { city = "Tucson", country = "US" }
+mode = "in-person"
+url = "https://ispass.org/ispass2001/"
+
+[[event]]
+year = 2002
+status = "held"
+start = "unknown"
+end = "unknown"
+place = "unknown"
+mode = "unknown"
+url = "unknown"
+
+[[event]]
+year = 2003
+status = "held"
+start = 2003-03-06
+end = 2003-03-08
+place = { city = "Austin", country = "US" }
+mode = "in-person"
+url = "https://ispass.org/ispass2003/"
+
+[[event]]
+year = 2004
+status = "held"
+start = 2004-03-10
+end = 2004-03-12
+place = { city = "Austin", country = "US" }
+mode = "in-person"
+url = "https://ispass.org/ispass2004/"
+
+[[event]]
+year = 2005
+status = "held"
+start = 2005-03-20
+end = 2005-03-22
+place = { city = "Austin", country = "US" }
+mode = "in-person"
+url = "https://ispass.org/ispass2005/"
+
+[[event]]
+year = 2006
+status = "held"
+start = 2006-03-19
+end = 2006-03-21
+place = { city = "Austin", country = "US" }
+mode = "in-person"
+url = "https://ispass.org/ispass2006/"
+
+[[event]]
+year = 2007
+status = "held"
+start = 2007-04-25
+end = 2007-04-27
+place = { city = "San Jose", country = "US" }
+mode = "in-person"
+url = "https://ispass.org/ispass2007/"
+
+[[event]]
+year = 2008
+status = "held"
+start = 2008-04-20
+end = 2008-04-22
+place = { city = "Austin", country = "US" }
+mode = "in-person"
+url = "https://ispass.org/ispass2008/"
+
+[[event]]
+year = 2009
+status = "held"
+start = 2009-04-26
+end = 2009-04-28
+place = { city = "Boston", country = "US" }
+mode = "in-person"
+url = "https://ispass.org/ispass2009/"
+
+[[event]]
+year = 2010
+status = "held"
+start = 2010-03-28
+end = 2010-03-30
+place = { city = "White Plains", country = "US" }
+mode = "in-person"
+url = "https://ispass.org/ispass2010/"
+
+[[event]]
+year = 2011
+status = "held"
+start = 2011-04-10
+end = 2011-04-12
+place = { city = "Austin", country = "US" }
+mode = "in-person"
+url = "https://ispass.org/ispass2011/"
+
+[[event]]
+year = 2012
+status = "held"
+start = 2012-04-01
+end = 2012-04-03
+place = { city = "New Brunswick", country = "US" }
+mode = "in-person"
+url = "https://ispass.org/ispass2012/"
+
+[[event]]
+year = 2013
+status = "held"
+start = 2013-04-21
+end = 2013-04-23
+place = { city = "Austin", country = "US" }
+mode = "in-person"
+url = "https://ispass.org/ispass2013/"
+
+[[event]]
+year = 2014
+status = "held"
+start = 2014-03-23
+end = 2014-03-25
+place = { city = "Monterey", country = "US" }
+mode = "in-person"
+url = "https://ispass.org/ispass2014/"
+
+[[event]]
+year = 2015
+status = "held"
+start = 2015-03-29
+end = 2015-03-31
+place = { city = "Philadelphia", country = "US" }
+mode = "in-person"
+url = "https://ispass.org/ispass2015/"
+
+[[event]]
+year = 2016
+status = "held"
+start = 2016-04-17
+end = 2016-04-19
+place = { city = "Uppsala", country = "SE" }
+mode = "in-person"
+url = "https://ispass.org/ispass2016/"
+
+[[event]]
+year = 2017
+status = "held"
+start = 2017-04-24
+end = 2017-04-25
+place = { city = "Santa Rosa", country = "US" }
+mode = "in-person"
+url = "https://ispass.org/ispass2017/"
+
+[[event]]
+year = 2018
+status = "held"
+start = 2018-04-02
+end = 2018-04-04
+place = { city = "Belfast", country = "GB" }
+mode = "in-person"
+url = "https://ispass.org/ispass2018/"
+
+[[event]]
+year = 2019
+status = "held"
+start = 2019-03-24
+end = 2019-03-26
+place = { city = "Madison", country = "US" }
+mode = "in-person"
+url = "https://ispass.org/ispass2019/"
+
+[[event]]
+year = 2020
+status = "held"
+start = 2020-08-23
+end = 2020-08-26
+place = { city = "Boston", country = "US" }
+mode = "virtual"
+url = "https://ispass.org/ispass2020/"
+
+[[event]]
+year = 2021
+status = "held"
+start = 2021-03-28
+end = 2021-03-30
+place = { city = "Stony Brook", country = "US" }
+mode = "virtual"
+url = "https://ispass.org/ispass2021/"
+
+[[event]]
+year = 2022
+status = "held"
+start = 2022-05-22
+end = 2022-05-24
+place = { city = "Singapore", country = "SG" }
+mode = "in-person"
+url = "https://ispass.org/ispass2022/"
+
+[[event]]
+year = 2023
+status = "held"
+start = 2023-04-23
+end = 2023-04-25
+place = { city = "Raleigh", country = "US" }
+mode = "in-person"
+url = "https://ispass.org/ispass2023/"
+
+[[event]]
+year = 2024
+status = "held"
+start = 2024-05-05
+end = 2024-05-07
+place = { city = "Indianapolis", country = "US" }
+mode = "in-person"
+url = "https://ispass.org/ispass2024/"
+
+[[event]]
+year = 2025
+status = "held"
+start = 2025-05-11
+end = 2025-05-13
+place = { city = "Ghent", country = "BE" }
+mode = "in-person"
+url = "https://ispass.org/ispass2025/"
+
+[[event]]
+year = 2026
+status = "held"
+start = 2026-04-26
+end = 2026-04-28
+place = { city = "Seoul", country = "KR" }
+mode = "in-person"
+url = "https://ispass.org/ispass2026/"
+
+[[event]]
+year = 2027
+status = "planned"
+start = 2027-05-09
+end = 2027-05-11
+place = { city = "New York City", country = "US" }
+mode = "in-person"
+url = "https://ispass.org/2027/"

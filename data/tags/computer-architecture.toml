@@ -1,0 +1,3 @@
+id = "computer-architecture"
+label = "Computer architecture"
+description = "Sessions on the design and evaluation of processors and hardware systems: microarchitecture, cores and multicore, caches and memory hierarchy, accelerators and GPUs, instruction sets, and architectural simulation."
