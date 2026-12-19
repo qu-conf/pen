@@ -2,3 +2,5 @@ schema = 1
 url = "https://www.cs.cmu.edu/~harchol/Perfclass/class.html"
 title = "15-857 Performance Modeling and Design of Computer Systems (Harchol-Balter, CMU)"
 found_from = "mibz2-blog/2026-11-25-the-decoder-as-a-queueing-network-notes"
+mentions = []
+mined = 2026-12-19
