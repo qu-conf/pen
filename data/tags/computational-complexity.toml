@@ -1,0 +1,3 @@
+id = "computational-complexity"
+label = "Computational complexity"
+description = "Complexity classes and their relationships, lower bounds (circuit, proof, communication, query), derandomisation and pseudorandomness, hardness of approximation and PCPs, proof complexity."

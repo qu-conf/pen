@@ -1,0 +1,3 @@
+id = "algorithms"
+label = "Algorithms"
+description = "Design and analysis of algorithms and data structures: graph, string, geometric and combinatorial-optimisation algorithms, approximation and online algorithms, streaming and sublinear-time algorithms, parameterised algorithms."
