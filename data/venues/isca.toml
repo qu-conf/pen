@@ -206,6 +206,7 @@ status = "held"
 ordinal = 24
 place = { city = "Denver", country = "US" }
 mode = "in-person"
+url = "https://www.iscaconf.org/isca1997/"
 
 [[event]]
 year = 1998
@@ -213,6 +214,7 @@ status = "held"
 ordinal = 25
 place = { city = "Barcelona", country = "ES" }
 mode = "in-person"
+url = "https://www.iscaconf.org/isca1998/"
 
 [[event]]
 year = 1999
@@ -220,6 +222,7 @@ status = "held"
 ordinal = 26
 place = { city = "Atlanta", country = "US" }
 mode = "in-person"
+url = "https://www.iscaconf.org/isca1999/"
 
 [[event]]
 year = 2000
@@ -227,6 +230,7 @@ status = "held"
 ordinal = 27
 place = { city = "Vancouver", country = "CA" }
 mode = "in-person"
+url = "https://www.iscaconf.org/isca2000/"
 
 [[event]]
 year = 2001
@@ -236,12 +240,15 @@ start = 2001-06-30
 end = 2001-07-04
 place = { city = "Göteborg", country = "SE" }
 mode = "in-person"
+url = "https://www.iscaconf.org/isca2001/"
 
 [[event]]
 year = 2002
 status = "held"
 ordinal = 29
 place = { city = "Anchorage", country = "US" }
+mode = "in-person"
+url = "https://www.iscaconf.org/isca2002/"
 
 [[event]]
 year = 2003
@@ -251,6 +258,7 @@ start = 2003-06-09
 end = 2003-06-11
 place = { city = "San Diego", country = "US" }
 mode = "in-person"
+url = "https://www.iscaconf.org/isca2003/"
 
 [[event]]
 year = 2004
@@ -258,6 +266,7 @@ status = "held"
 ordinal = 31
 place = { city = "Munich", country = "DE" }
 mode = "in-person"
+url = "https://www.iscaconf.org/isca2004/"
 
 [[event]]
 year = 2005
@@ -267,6 +276,7 @@ start = 2005-06-04
 end = 2005-06-08
 place = { city = "Madison", country = "US" }
 mode = "in-person"
+url = "https://www.iscaconf.org/isca2005/"
 
 [[event]]
 year = 2006
@@ -276,6 +286,7 @@ start = 2006-06-17
 end = 2006-06-21
 place = { city = "Boston", country = "US" }
 mode = "in-person"
+url = "https://www.iscaconf.org/isca2006/"
 
 [[event]]
 year = 2007
@@ -283,6 +294,7 @@ status = "held"
 ordinal = 34
 place = { city = "San Diego", country = "US" }
 mode = "in-person"
+url = "https://www.iscaconf.org/isca2007/"
 
 [[event]]
 year = 2008
@@ -292,6 +304,7 @@ start = 2008-06-21
 end = 2008-06-25
 place = { city = "Beijing", country = "CN" }
 mode = "in-person"
+url = "https://www.iscaconf.org/isca2008/"
 
 [[event]]
 year = 2009
@@ -299,6 +312,7 @@ status = "held"
 ordinal = 36
 place = { city = "Austin", country = "US" }
 mode = "in-person"
+url = "https://www.iscaconf.org/isca2009/"
 
 [[event]]
 year = 2010
@@ -306,6 +320,7 @@ status = "held"
 ordinal = 37
 place = { city = "Saint-Malo", country = "FR" }
 mode = "in-person"
+url = "https://www.iscaconf.org/isca2010/"
 
 [[event]]
 year = 2011
@@ -313,6 +328,7 @@ status = "held"
 ordinal = 38
 place = { city = "San Jose", country = "US" }
 mode = "in-person"
+url = "https://www.iscaconf.org/isca2011/"
 
 [[event]]
 year = 2012
@@ -322,6 +338,7 @@ start = 2012-06-09
 end = 2012-06-13
 place = { city = "Portland", country = "US" }
 mode = "in-person"
+url = "https://www.iscaconf.org/isca2012/"
 
 [[event]]
 year = 2013
@@ -329,6 +346,7 @@ status = "held"
 ordinal = 40
 place = { city = "Tel Aviv", country = "IL" }
 mode = "in-person"
+url = "https://www.iscaconf.org/isca2013/"
 
 [[event]]
 year = 2014
@@ -338,6 +356,7 @@ start = 2014-06-14
 end = 2014-06-18
 place = { city = "Minneapolis", country = "US" }
 mode = "in-person"
+url = "https://www.iscaconf.org/isca2014/"
 
 [[event]]
 year = 2015
@@ -345,6 +364,7 @@ status = "held"
 ordinal = 42
 place = { city = "Portland", country = "US" }
 mode = "in-person"
+url = "https://www.iscaconf.org/isca2015/"
 
 [[event]]
 year = 2016
@@ -354,6 +374,7 @@ start = 2016-06-18
 end = 2016-06-22
 place = { city = "Seoul", country = "KR" }
 mode = "in-person"
+url = "https://www.iscaconf.org/isca2016/index.html"
 
 [[event]]
 year = 2017
@@ -361,6 +382,7 @@ status = "held"
 ordinal = 44
 place = { city = "Toronto", country = "CA" }
 mode = "in-person"
+url = "https://www.iscaconf.org/isca2017/"
 
 [[event]]
 year = 2018
@@ -370,6 +392,7 @@ start = 2018-06-01
 end = 2018-06-06
 place = { city = "Los Angeles", country = "US" }
 mode = "in-person"
+url = "https://www.iscaconf.org/isca2018/"
 
 [[event]]
 year = 2019
@@ -377,6 +400,7 @@ status = "held"
 ordinal = 46
 place = { city = "Phoenix", country = "US" }
 mode = "in-person"
+url = "https://www.iscaconf.org/isca2019/"
 
 [[event]]
 year = 2020
@@ -385,6 +409,7 @@ ordinal = 47
 start = 2020-05-30
 end = 2020-06-03
 place = { city = "Valencia", country = "ES" }
+url = "https://www.iscaconf.org/isca2020/"
 
 [[event]]
 year = 2021
@@ -393,18 +418,21 @@ ordinal = 48
 start = 2021-06-14
 end = 2021-06-18
 place = { city = "Valencia", country = "ES" }
+url = "https://www.iscaconf.org/isca2021/"
 
 [[event]]
 year = 2022
 status = "held"
 ordinal = 49
 place = { city = "New York", country = "US" }
+url = "https://www.iscaconf.org/isca2022/"
 
 [[event]]
 year = 2023
 status = "held"
 ordinal = 50
 place = { city = "Orlando", country = "US" }
+url = "https://www.iscaconf.org/isca2023/"
 
 [[event]]
 year = 2024
@@ -413,12 +441,14 @@ ordinal = 51
 start = 2024-06-29
 end = 2024-07-03
 place = { city = "Buenos Aires", country = "AR" }
+url = "https://www.iscaconf.org/isca2024/"
 
 [[event]]
 year = 2025
 status = "held"
 ordinal = 52
 place = { city = "Tokyo", country = "JP" }
+url = "https://www.iscaconf.org/isca2025/"
 
 [[event]]
 year = 2026
@@ -427,3 +457,4 @@ ordinal = 53
 start = 2026-06-27
 end = 2026-07-01
 place = { city = "Raleigh", country = "US" }
+url = "https://www.iscaconf.org/isca2026/"
