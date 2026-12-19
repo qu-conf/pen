@@ -2,3 +2,5 @@ schema = 1
 url = "https://lmmx.github.io/mibz2/blog/2026-11-28-stop-zeroing-the-buffer-direct-decode/"
 text = "github:lmmx/mibz2@master:docs/site/blog/2026-11-28-stop-zeroing-the-buffer-direct-decode.md"
 title = "Stop zeroing the buffer: direct decoding across Rust and Python"
+mentions = []
+mined = 2026-12-19
