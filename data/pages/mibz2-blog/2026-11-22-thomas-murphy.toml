@@ -2,3 +2,5 @@ schema = 1
 url = "https://lmmx.github.io/mibz2/blog/conversations/2026-11-22-thomas-murphy.html"
 text = "github:lmmx/mibz2@master:docs/site/blog/conversations/2026-11-22-thomas-murphy.html"
 title = "Decompression is the harder problem"
+mentions = []
+mined = 2026-12-19
