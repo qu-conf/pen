@@ -207,6 +207,7 @@ end = 2022-04-06
 place = { city = "Renton", country = "US" }
 mode = "hybrid"
 url = "https://www.usenix.org/conference/nsdi22"
+programme = { count = 78, source = "https://www.usenix.org/conference/nsdi22/technical-sessions" }
 
 [[event]]
 year = 2023
