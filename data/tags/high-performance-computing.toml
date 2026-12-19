@@ -1,0 +1,3 @@
+id = "high-performance-computing"
+label = "High-performance computing"
+description = "Sessions on supercomputing and large-scale parallel computing: parallel programming models and runtimes (MPI, OpenMP, GPUs), scientific and numerical applications at scale, cluster and cloud HPC systems, parallel I/O and storage, scheduling and resource management, and the performance and energy efficiency of supercomputers."

@@ -1,0 +1,292 @@
+schema = 1
+id = "sc"
+kind = "conference"
+organisers = ["ACM SIGHPC", "IEEE Computer Society"]
+homepage = "https://supercomputing.org/"
+frequency = "annual"
+tags = ["high-performance-computing"]
+overview = """
+SC, the International Conference for High Performance Computing, Networking, Storage and Analysis, is the annual flagship conference of high-performance computing. It began in 1988 as Supercomputing '88, sponsored by the IEEE Computer Society and ACM (through SIGARCH); ACM sponsorship passed to SIGHPC in the 2010s. It has met every November since.
+
+Its technical programme (papers, tutorials, workshops, posters, panels, birds-of-a-feather sessions) sits alongside a large industrial and laboratory exhibition and the SCinet research network. The scope has widened from supercomputer architecture and numerical applications to parallel programming systems, networking, storage, performance analysis, and, more recently, data analysis and machine-learning workloads; the name changed with it. Not to be confused with ACM ICS, the International Conference on Supercomputing, a separate venue.
+"""
+
+[[names]]
+acronym = "Supercomputing"
+name = "Supercomputing"
+from = 1988
+to = 1996
+
+[[names]]
+acronym = "SC"
+name = "ACM/IEEE Conference on Supercomputing"
+from = 1997
+to = 2007
+
+[[names]]
+acronym = "SC"
+name = "International Conference for High Performance Computing, Networking, Storage and Analysis"
+from = 2008
+
+[[event]]
+year = 1988
+status = "held"
+start = 1988-11-14
+end = 1988-11-18
+place = { city = "Orlando", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 1989
+status = "held"
+start = 1989-11-12
+end = 1989-11-17
+place = { city = "Reno", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 1990
+status = "held"
+start = 1990-11-12
+end = 1990-11-16
+place = { city = "New York", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 1991
+status = "held"
+start = 1991-11-18
+end = 1991-11-22
+place = { city = "Albuquerque", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 1992
+status = "held"
+start = 1992-11-16
+end = 1992-11-20
+place = { city = "Minneapolis", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 1993
+status = "held"
+place = { city = "Portland", country = "US" }
+
+[[event]]
+year = 1994
+status = "held"
+start = 1994-11-14
+end = 1994-11-18
+place = { city = "Washington", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 1995
+status = "held"
+start = 1995-12-04
+end = 1995-12-08
+place = { city = "San Diego", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 1996
+status = "held"
+place = { city = "Pittsburgh", country = "US" }
+
+[[event]]
+year = 1997
+status = "held"
+start = 1997-11-15
+end = 1997-11-21
+place = { city = "San Jose", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 1998
+status = "held"
+start = 1998-11-07
+end = 1998-11-13
+place = { city = "Orlando", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 1999
+status = "held"
+place = { city = "Portland", country = "US" }
+
+[[event]]
+year = 2000
+status = "held"
+start = 2000-11-04
+end = 2000-11-10
+place = { city = "Dallas", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 2001
+status = "held"
+place = { city = "Denver", country = "US" }
+
+[[event]]
+year = 2002
+status = "held"
+
+[[event]]
+year = 2003
+status = "held"
+place = { city = "Phoenix", country = "US" }
+
+[[event]]
+year = 2004
+status = "held"
+start = 2004-11-06
+end = 2004-11-12
+place = { city = "Pittsburgh", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 2005
+status = "held"
+start = 2005-11-12
+end = 2005-11-18
+place = { city = "Seattle", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 2006
+status = "held"
+start = 2006-11-11
+end = 2006-11-17
+place = { city = "Tampa", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 2007
+status = "held"
+place = { city = "Reno", country = "US" }
+
+[[event]]
+year = 2008
+status = "held"
+start = 2008-11-15
+end = 2008-11-21
+place = { city = "Austin", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 2009
+status = "held"
+place = { city = "Portland", country = "US" }
+
+[[event]]
+year = 2010
+status = "held"
+start = 2010-11-13
+end = 2010-11-19
+place = { city = "New Orleans", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 2011
+status = "held"
+place = { city = "Seattle", country = "US" }
+
+[[event]]
+year = 2012
+status = "held"
+start = 2012-11-10
+end = 2012-11-16
+place = { city = "Salt Lake City", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 2013
+status = "held"
+place = { city = "Denver", country = "US" }
+
+[[event]]
+year = 2014
+status = "held"
+start = 2014-11-16
+end = 2014-11-21
+place = { city = "New Orleans", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 2015
+status = "held"
+place = { city = "Austin", country = "US" }
+
+[[event]]
+year = 2016
+status = "held"
+start = 2016-11-13
+end = 2016-11-18
+place = { city = "Salt Lake City", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 2017
+status = "held"
+place = { city = "Denver", country = "US" }
+
+[[event]]
+year = 2018
+status = "held"
+start = 2018-11-11
+end = 2018-11-16
+place = { city = "Dallas", country = "US" }
+mode = "in-person"
+
+[[event]]
+year = 2019
+status = "held"
+place = { city = "Denver", country = "US" }
+
+[[event]]
+year = 2020
+status = "held"
+start = 2020-11-09
+end = 2020-11-19
+place = { city = "Atlanta", country = "US" }
+
+[[event]]
+year = 2021
+status = "held"
+place = { city = "St. Louis", country = "US" }
+
+[[event]]
+year = 2022
+status = "held"
+start = 2022-11-13
+end = 2022-11-18
+place = { city = "Dallas", country = "US" }
+
+[[event]]
+year = 2023
+status = "held"
+place = { city = "Denver", country = "US" }
+
+[[event]]
+year = 2024
+status = "held"
+start = 2024-11-17
+end = 2024-11-22
+place = { city = "Atlanta", country = "US" }
+
+[[event]]
+year = 2025
+status = "held"
+start = 2025-11-16
+end = 2025-11-21
+place = { city = "St. Louis", country = "US" }
+url = "https://sc25.supercomputing.org/"
+
+[[event]]
+year = 2026
+status = "planned"
+start = 2026-11-15
+end = 2026-11-20
+place = { city = "Chicago", country = "US" }
+url = "https://sc26.supercomputing.org/"
