@@ -1,0 +1,304 @@
+schema = 1
+id = "icm"
+kind = "conference"
+names = [{ acronym = "ICM", name = "International Congress of Mathematicians", from = 1897 }]
+organisers = ["International Mathematical Union"]
+homepage = "https://www.mathunion.org/icm"
+dblp = "unknown"
+frequency = "irregular"
+tags = ["mathematics"]
+overview = """
+The International Congress of Mathematicians is the largest gathering of the world's mathematicians. The first was held in Zurich in 1897; since 1900 it has been held every four years, with gaps after the First World War (the next congress was Strasbourg in 1920) and the Second (Cambridge, Massachusetts in 1950). Its programme is made of plenary and sectional invited lectures chosen by a Program Committee, and the Fields Medal and other International Mathematical Union prizes are announced at its opening. The IMU supports it and its General Assembly meets just before it.
+
+A congress held in Chicago in 1893 with the Evanston Colloquium, alongside the World's Columbian Exposition, is counted by the IMU as a precursor and is sometimes called the 0th ICM; it is not recorded here as an event. The Warsaw congress of 1982 was held in August 1983. The 2022 congress was held virtually (6-14 July 2022), with the IMU General Assembly in Helsinki; the 2026 congress was held in Philadelphia and the 2030 congress is to be held in Glasgow.
+"""
+
+[[event]]
+year = 1897
+status = "held"
+ordinal = 1
+start = 1897-08-09
+end = 1897-08-11
+place = { city = "Zurich", country = "CH" }
+mode = "in-person"
+url = "unknown"
+
+[[event]]
+year = 1900
+status = "held"
+ordinal = 2
+start = 1900-08-06
+end = 1900-08-12
+place = { city = "Paris", country = "FR" }
+mode = "in-person"
+url = "unknown"
+
+[[event]]
+year = 1904
+status = "held"
+ordinal = 3
+start = 1904-08-08
+end = 1904-08-13
+place = { city = "Heidelberg", country = "DE" }
+mode = "in-person"
+url = "unknown"
+
+[[event]]
+year = 1908
+status = "held"
+ordinal = 4
+start = 1908-04-06
+end = 1908-04-11
+place = { city = "Rome", country = "IT" }
+mode = "in-person"
+url = "unknown"
+
+[[event]]
+year = 1912
+status = "held"
+ordinal = 5
+start = 1912-08-22
+end = 1912-08-28
+place = { city = "Cambridge", country = "GB" }
+mode = "in-person"
+url = "unknown"
+
+[[event]]
+year = 1920
+status = "held"
+ordinal = 6
+start = 1920-09-22
+end = 1920-09-30
+place = { city = "Strasbourg", country = "FR" }
+mode = "in-person"
+url = "unknown"
+
+[[event]]
+year = 1924
+status = "held"
+ordinal = 7
+start = 1924-08-11
+end = 1924-08-16
+place = { city = "Toronto", country = "CA" }
+mode = "in-person"
+url = "unknown"
+
+[[event]]
+year = 1928
+status = "held"
+ordinal = 8
+start = 1928-09-03
+end = 1928-09-10
+place = { city = "Bologna", country = "IT" }
+mode = "in-person"
+url = "unknown"
+
+[[event]]
+year = 1932
+status = "held"
+ordinal = 9
+place = { city = "Zurich", country = "CH" }
+mode = "in-person"
+url = "unknown"
+
+[[event]]
+year = 1936
+status = "held"
+ordinal = 10
+place = { city = "Oslo", country = "NO" }
+mode = "in-person"
+url = "unknown"
+
+[[event]]
+year = 1950
+status = "held"
+ordinal = 11
+place = { city = "Cambridge", country = "US" }
+mode = "in-person"
+url = "unknown"
+
+[[event]]
+year = 1954
+status = "held"
+ordinal = 12
+start = 1954-09-02
+end = 1954-09-09
+place = { city = "Amsterdam", country = "NL" }
+mode = "in-person"
+url = "unknown"
+
+[[event]]
+year = 1958
+status = "held"
+ordinal = 13
+start = 1958-08-14
+end = 1958-08-21
+place = { city = "Edinburgh", country = "GB" }
+mode = "in-person"
+url = "unknown"
+
+[[event]]
+year = 1962
+status = "held"
+ordinal = 14
+start = 1962-08-15
+end = 1962-08-22
+place = { city = "Stockholm", country = "SE" }
+mode = "in-person"
+url = "unknown"
+
+[[event]]
+year = 1966
+status = "held"
+ordinal = 15
+start = 1966-08-16
+end = 1966-08-26
+place = { city = "Moscow", country = "SU" }
+mode = "in-person"
+url = "unknown"
+
+[[event]]
+year = 1970
+status = "held"
+ordinal = 16
+start = 1970-09-01
+end = 1970-09-10
+place = { city = "Nice", country = "FR" }
+mode = "in-person"
+url = "unknown"
+
+[[event]]
+year = 1974
+status = "held"
+ordinal = 17
+place = { city = "Vancouver", country = "CA" }
+mode = "in-person"
+url = "unknown"
+
+[[event]]
+year = 1978
+status = "held"
+ordinal = 18
+place = { city = "Helsinki", country = "FI" }
+mode = "in-person"
+url = "unknown"
+
+[[event]]
+year = 1983
+status = "held"
+ordinal = 19
+start = 1983-08-16
+end = 1983-08-24
+place = { city = "Warsaw", country = "PL" }
+mode = "in-person"
+url = "unknown"
+
+[[event]]
+year = 1986
+status = "held"
+ordinal = 20
+start = 1986-08-03
+end = 1986-08-11
+place = { city = "Berkeley", country = "US" }
+mode = "in-person"
+url = "unknown"
+
+[[event]]
+year = 1990
+status = "held"
+ordinal = 21
+start = 1990-08-21
+end = 1990-08-29
+place = { city = "Kyoto", country = "JP" }
+mode = "in-person"
+url = "unknown"
+
+[[event]]
+year = 1994
+status = "held"
+ordinal = 22
+start = 1994-08-03
+end = 1994-08-11
+place = { city = "Zurich", country = "CH" }
+mode = "in-person"
+url = "unknown"
+
+[[event]]
+year = 1998
+status = "held"
+ordinal = 23
+start = 1998-08-18
+end = 1998-08-27
+place = { city = "Berlin", country = "DE" }
+mode = "in-person"
+url = "https://www.mathunion.org/fileadmin/IMU/ICM1998/Berlin/ICM98/index.html"
+
+[[event]]
+year = 2002
+status = "held"
+ordinal = 24
+start = 2002-08-20
+end = 2002-08-28
+place = { city = "Beijing", country = "CN" }
+mode = "in-person"
+url = "https://www.mathunion.org/fileadmin/IMU/ICM2002/offline/Beijing/index.html"
+
+[[event]]
+year = 2006
+status = "held"
+ordinal = 25
+start = 2006-08-22
+end = 2006-08-30
+place = { city = "Madrid", country = "ES" }
+mode = "in-person"
+url = "https://www.mathunion.org/fileadmin/IMU/ICM2006/offline/icm2006.mathunion.org/index.html"
+
+[[event]]
+year = 2010
+status = "held"
+ordinal = 26
+place = { city = "Hyderabad", country = "IN" }
+mode = "in-person"
+url = "https://www.mathunion.org/fileadmin/IMU/ICM2010/offline/www.icm2010.in/index.html"
+
+[[event]]
+year = 2014
+status = "held"
+ordinal = 27
+start = 2014-08-13
+end = 2014-08-21
+place = { city = "Seoul", country = "KR" }
+mode = "in-person"
+url = "https://www.mathunion.org/fileadmin/IMU/ICM2014/offline/index.html"
+
+[[event]]
+year = 2018
+status = "held"
+ordinal = 28
+place = { city = "Rio de Janeiro", country = "BR" }
+mode = "in-person"
+url = "https://www.mathunion.org/fileadmin/IMU/ICM2018/static_site/portal/main.html"
+
+[[event]]
+year = 2022
+status = "held"
+ordinal = 29
+start = 2022-07-06
+end = 2022-07-14
+mode = "virtual"
+url = "https://www.mathunion.org/icm/icm-2022"
+
+[[event]]
+year = 2026
+status = "held"
+ordinal = 30
+start = 2026-07-23
+end = 2026-07-30
+place = { city = "Philadelphia", country = "US" }
+mode = "in-person"
+url = "https://www.icm2026.org/"
+
+[[event]]
+year = 2030
+status = "planned"
+place = { city = "Glasgow", country = "GB" }
