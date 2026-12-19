@@ -2,3 +2,5 @@ schema = 1
 url = "https://lmmx.github.io/mibz2/blog/2026-11-04-compact30-constructor-notes/"
 text = "github:lmmx/mibz2@master:docs/site/blog/2026-11-04-compact30-constructor-notes.md"
 title = "Technical appendix: the ideas behind building a smaller bzip2 decoding table"
+mined = 2026-12-19
+mentions = []
