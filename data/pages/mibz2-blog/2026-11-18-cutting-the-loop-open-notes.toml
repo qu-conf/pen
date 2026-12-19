@@ -2,3 +2,5 @@ schema = 1
 url = "https://lmmx.github.io/mibz2/blog/2026-11-18-cutting-the-loop-open-notes/"
 text = "github:lmmx/mibz2@master:docs/site/blog/2026-11-18-cutting-the-loop-open-notes.md"
 title = "Technical notes: cutting the loop open"
+mentions = []
+mined = 2026-12-19
