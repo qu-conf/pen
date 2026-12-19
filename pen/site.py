@@ -243,8 +243,8 @@ def stage(s, docs, root, today=None):
         front("Listings", "Conferences and workshops met in Louis Maddox's reading: every year each "
               "was held, with its dates, place and full programme.")
         + "# Listings\n\n"
-        f'<p class="tally"><b>{counts["venues"]}</b> venues <b>{counts["events"]}</b> events '
-        f'<b>{counts["programme_items"]}</b> programme items</p>\n\n'
+        f'<p class="tally"><span><b>{counts["venues"]}</b> venues</span> <span><b>{counts["events"]}</b> events</span> '
+        f'<span><b>{counts["programme_items"]}</b> programme items</span></p>\n\n'
         '<div class="doors" markdown>\n\n'
         "[Venues<span>A to Z</span>](venues/index.md)\n"
         "[Years<span>by date held</span>](years/index.md)\n"
