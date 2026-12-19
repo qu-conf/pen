@@ -2,3 +2,5 @@ schema = 1
 url = "https://lmmx.github.io/mibz2/blog/2026-11-16-lazy-letters/"
 text = "github:lmmx/mibz2@master:docs/site/blog/2026-11-16-lazy-letters.md"
 title = "Lazy letters: just-in-time memory for induction"
+mined = 2026-12-19
+mentions = []
