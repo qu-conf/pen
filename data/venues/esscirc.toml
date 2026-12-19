@@ -6,7 +6,7 @@ tags = ["integrated-circuits"]
 overview = """
 The European Solid-State Circuits Conference (ESSCIRC) is the European conference on integrated circuit design. Its second edition was held in Toulouse in 1976 and its numbering runs one behind the calendar year from there (the 49th was Lisbon, 2023), which puts the first edition in 1975. Its proceedings cover analog, mixed-signal, RF, memory and digital circuits.
 
-Crossref records its proceedings under varying titles ("Proceedings of the 24th European Solid-State Circuits Conference", "2012 Proceedings of the ESSCIRC", "ESSCIRC 2014 - 40th European Solid State Circuits Conference"); these are one series. It is held in September; ESSDERC, the European Solid-State Device Research Conference, is a separate venue.
+Crossref records its proceedings under varying titles ("Proceedings of the 24th European Solid-State Circuits Conference", "2012 Proceedings of the ESSCIRC", "ESSCIRC 2014 - 40th European Solid State Circuits Conference"); these are one series. It is held in September; ESSDERC, the European Solid-State Device Research Conference, is a separate venue. From 2024 the two were merged into a single IEEE European Solid-State Electronics Research Conference (ESSERC), Bruges 2024, Munich 2025, Palma de Mallorca 2026 (Crossref event records).
 """
 
 [[names]]
@@ -26,6 +26,8 @@ ordinal = 2
 start = 1976-09-21
 end = 1976-09-24
 place = { city = "Toulouse", country = "FR" }
+mode = "in-person"
+url = "unknown"
 
 [[event]]
 year = 1977
@@ -49,6 +51,8 @@ ordinal = 6
 start = 1980-09-22
 end = 1980-09-25
 place = { city = "Grenoble", country = "FR" }
+mode = "in-person"
+url = "unknown"
 
 [[event]]
 year = 1981
@@ -77,6 +81,8 @@ ordinal = 11
 start = 1985-09-16
 end = 1985-09-18
 place = { city = "Toulouse", country = "FR" }
+mode = "in-person"
+url = "unknown"
 
 [[event]]
 year = 1986
@@ -85,6 +91,8 @@ ordinal = 12
 start = 1986-09-16
 end = 1986-09-18
 place = { city = "Delft", country = "NL" }
+mode = "in-person"
+url = "unknown"
 
 [[event]]
 year = 1987
@@ -98,6 +106,8 @@ ordinal = 14
 start = 1988-09-21
 end = 1988-09-23
 place = { city = "Manchester", country = "GB" }
+mode = "in-person"
+url = "unknown"
 
 [[event]]
 year = 1989
@@ -106,6 +116,8 @@ ordinal = 15
 start = 1989-09-20
 end = 1989-09-22
 place = { city = "Vienna", country = "AT" }
+mode = "in-person"
+url = "unknown"
 
 [[event]]
 year = 1990
@@ -124,6 +136,8 @@ ordinal = 18
 start = 1992-09-21
 end = 1992-09-23
 place = { city = "Copenhagen", country = "DK" }
+mode = "in-person"
+url = "unknown"
 
 [[event]]
 year = 1993
@@ -157,6 +171,8 @@ ordinal = 24
 start = 1998-09-22
 end = 1998-09-24
 place = { city = "The Hague", country = "NL" }
+mode = "in-person"
+url = "unknown"
 
 [[event]]
 year = 1999
@@ -185,12 +201,16 @@ ordinal = 29
 start = 2003-09-16
 end = 2003-09-18
 place = { city = "Estoril", country = "PT" }
+mode = "in-person"
+url = "unknown"
 
 [[event]]
 year = 2004
 status = "held"
 ordinal = 30
 place = { city = "Leuven", country = "BE" }
+mode = "in-person"
+url = "unknown"
 
 [[event]]
 year = 2005
@@ -199,6 +219,8 @@ ordinal = 31
 start = 2005-09-12
 end = 2005-09-16
 place = { city = "Grenoble", country = "FR" }
+mode = "in-person"
+url = "unknown"
 
 [[event]]
 year = 2006
@@ -207,6 +229,8 @@ ordinal = 32
 start = 2006-09-19
 end = 2006-09-21
 place = { city = "Montreux", country = "CH" }
+mode = "in-person"
+url = "unknown"
 
 [[event]]
 year = 2007
@@ -215,6 +239,8 @@ ordinal = 33
 start = 2007-09-11
 end = 2007-09-13
 place = { city = "Munich", country = "DE" }
+mode = "in-person"
+url = "unknown"
 
 [[event]]
 year = 2008
@@ -223,21 +249,38 @@ ordinal = 34
 start = 2008-09-15
 end = 2008-09-19
 place = { city = "Edinburgh", country = "GB" }
+mode = "in-person"
+url = "unknown"
 
 [[event]]
 year = 2009
 status = "held"
 ordinal = 35
+start = 2009-09-14
+end = 2009-09-18
+place = { city = "Athens", country = "GR" }
+mode = "in-person"
+url = "unknown"
 
 [[event]]
 year = 2010
 status = "held"
 ordinal = 36
+start = 2010-09-14
+end = 2010-09-16
+place = { city = "Seville", country = "ES" }
+mode = "in-person"
+url = "unknown"
 
 [[event]]
 year = 2011
 status = "held"
 ordinal = 37
+start = 2011-09-12
+end = 2011-09-16
+place = { city = "Helsinki", country = "FI" }
+mode = "in-person"
+url = "unknown"
 
 [[event]]
 year = 2012
@@ -246,6 +289,8 @@ ordinal = 38
 start = 2012-09-17
 end = 2012-09-21
 place = { city = "Bordeaux", country = "FR" }
+mode = "in-person"
+url = "unknown"
 
 [[event]]
 year = 2013
@@ -254,6 +299,8 @@ ordinal = 39
 start = 2013-09-16
 end = 2013-09-20
 place = { city = "Bucharest", country = "RO" }
+mode = "in-person"
+url = "unknown"
 
 [[event]]
 year = 2014
@@ -262,6 +309,8 @@ ordinal = 40
 start = 2014-09-22
 end = 2014-09-26
 place = { city = "Venice Lido", country = "IT" }
+mode = "in-person"
+url = "unknown"
 
 [[event]]
 year = 2015
@@ -270,6 +319,8 @@ ordinal = 41
 start = 2015-09-14
 end = 2015-09-18
 place = { city = "Graz", country = "AT" }
+mode = "in-person"
+url = "unknown"
 
 [[event]]
 year = 2016
@@ -278,6 +329,8 @@ ordinal = 42
 start = 2016-09-12
 end = 2016-09-15
 place = { city = "Lausanne", country = "CH" }
+mode = "in-person"
+url = "unknown"
 
 [[event]]
 year = 2017
@@ -286,6 +339,8 @@ ordinal = 43
 start = 2017-09-11
 end = 2017-09-14
 place = { city = "Leuven", country = "BE" }
+mode = "in-person"
+url = "unknown"
 
 [[event]]
 year = 2018
@@ -294,6 +349,8 @@ ordinal = 44
 start = 2018-09-03
 end = 2018-09-06
 place = { city = "Dresden", country = "DE" }
+mode = "in-person"
+url = "unknown"
 
 [[event]]
 year = 2019
@@ -302,6 +359,8 @@ ordinal = 45
 start = 2019-09-23
 end = 2019-09-26
 place = { city = "Cracow", country = "PL" }
+mode = "in-person"
+url = "unknown"
 
 [[event]]
 year = 2021
